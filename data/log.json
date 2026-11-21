@@ -1,1934 +1,5 @@
 [
   {
-    "t": "2026-11-20T23:11:14+00:00",
-    "agent": "Risk",
-    "level": "info",
-    "msg": "Do not buy Trader (confidence 56/100). Cost gate: round-trip cost 10.53% > 10%; price impact 4.03% > 4%.",
-    "mint": "BYKQkHKMWHidNBLQXgt7NX4PLUtJZRYGLWQYkJzPGenX",
-    "symbol": "Trader",
-    "confidence": 56,
-    "size_usd": 0.0,
-    "checklist": {
-      "mint": "BYKQkHKMWHidNBLQXgt7NX4PLUtJZRYGLWQYkJzPGenX",
-      "symbol": "Trader",
-      "updated": "2026-11-20T23:11:14+00:00",
-      "confidence": 56,
-      "size_usd": 0.0,
-      "verdict": "Do not buy Trader (confidence 56/100). Cost gate: round-trip cost 10.53% > 10%; price impact 4.03% > 4%.",
-      "scan_verdict": "candidate",
-      "regime": {
-        "risk_off": false,
-        "reason": "risk-on",
-        "sol_chg1h": 0.38
-      },
-      "paused": false,
-      "cost": {
-        "ok": true,
-        "rt_cost_pct": 8.514,
-        "impact_pct": 2.0145,
-        "min_sensible_size": 3.64,
-        "reason": "passes cost gate",
-        "priority_fee": "n/a \u2014 Fomo pays network/priority fees itself",
-        "source": "lite-api.jup.ag"
-      },
-      "notes": [],
-      "checks": [
-        {
-          "id": "safety",
-          "label": "Safety checks",
-          "status": "warn",
-          "value": "mint/freeze closed, sell route, LP locked; empty-SOL holder check unavailable",
-          "pts": 15.75,
-          "max": 18.75
-        },
-        {
-          "id": "cluster",
-          "label": "Cluster / sniper hold",
-          "status": "warn",
-          "value": "launch block not measured",
-          "pts": 4.5,
-          "max": 11.25
-        },
-        {
-          "id": "liquidity",
-          "label": "Liquidity depth",
-          "status": "pass",
-          "value": "$105,916",
-          "pts": 11.25,
-          "max": 11.25
-        },
-        {
-          "id": "pressure",
-          "label": "Buy pressure",
-          "status": "warn",
-          "value": "55% buys in 5m",
-          "pts": 6.19,
-          "max": 11.25
-        },
-        {
-          "id": "chart",
-          "label": "Chart steadiness",
-          "status": "warn",
-          "value": "+17.5% in 5m",
-          "pts": 4.5,
-          "max": 7.5
-        },
-        {
-          "id": "caller",
-          "label": "Caller quality / first-call",
-          "status": "warn",
-          "value": "no caller / first-call data",
-          "pts": 3.75,
-          "max": 7.5
-        },
-        {
-          "id": "cost",
-          "label": "Cost gate",
-          "status": "fail",
-          "value": "round-trip cost 10.53% > 10%; price impact 4.03% > 4%",
-          "pts": 0.0,
-          "max": 7.5
-        },
-        {
-          "id": "chart_signals",
-          "label": "Chart signals (1m)",
-          "status": "warn",
-          "value": "40/100 but price above VWAP (most holders in profit, chasing), EMA9 above EMA20 and price above both (uptrend), long upper rejection wick at resistance (sell pressure) | timing: avoid entry",
-          "pts": 10.0,
-          "max": 25
-        },
-        {
-          "id": "pause",
-          "label": "Trading pause",
-          "status": "pass",
-          "value": "not paused"
-        },
-        {
-          "id": "regime",
-          "label": "Market regime",
-          "status": "pass",
-          "value": "risk-on"
-        },
-        {
-          "id": "organic",
-          "label": "Organic activity",
-          "status": "warn",
-          "value": "empty-SOL holder check unavailable"
-        },
-        {
-          "id": "theme",
-          "label": "Theme leader",
-          "status": "pass",
-          "value": "only mint or cluster leader"
-        },
-        {
-          "id": "buzz",
-          "label": "Buzz sources",
-          "status": "warn",
-          "value": "no independent 30m sources"
-        },
-        {
-          "id": "entry",
-          "label": "Entry timing",
-          "status": "fail",
-          "value": "entry needs buzz from 2+ independent sources in 30m or chart score >= 60"
-        },
-        {
-          "id": "exit_profile",
-          "label": "Exit profile",
-          "status": "pass",
-          "value": "standard exit: \u221212% stop, TP_HALF +40%, 15m time, 15% trail after +20%"
-        }
-      ],
-      "exit_profile": "standard",
-      "exit_plan": {
-        "profile": "standard",
-        "why": "standard exit: \u221212% stop, TP_HALF +40%, 15m time, 15% trail after +20%"
-      },
-      "chart": {
-        "score": 40,
-        "verdict": "neutral",
-        "timing": "avoid_entry",
-        "timing_why": [
-          "long upper rejection wick at resistance"
-        ],
-        "exit_hints": [],
-        "summary": "but price above VWAP (most holders in profit, chasing), EMA9 above EMA20 and price above both (uptrend), long upper rejection wick at resistance (sell pressure)",
-        "bars": 140,
-        "tf": "1m",
-        "signals": [
-          "price above VWAP (most holders in profit, chasing)",
-          "EMA9 above EMA20 and price above both (uptrend)",
-          "long upper rejection wick at resistance (sell pressure)"
-        ]
-      }
-    }
-  },
-  {
-    "t": "2026-11-20T23:11:23+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 started"
-  },
-  {
-    "t": "2026-11-20T23:11:32+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] curve_momentum: skip C9kB3r cash"
-  },
-  {
-    "t": "2026-11-20T23:11:32+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] curve_momentum: skip 8ub6dQ cash"
-  },
-  {
-    "t": "2026-11-20T23:11:32+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] curve_momentum: skip Bb4Nxj cash"
-  },
-  {
-    "t": "2026-11-20T23:11:32+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] curve_momentum: skip 6xS54Z cash"
-  },
-  {
-    "t": "2026-11-20T23:11:32+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] curve_momentum: skip Eiwexb cash"
-  },
-  {
-    "t": "2026-11-20T23:11:32+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] grad_pullback: skip 7DQQej cash"
-  },
-  {
-    "t": "2026-11-20T23:11:32+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] grad_pullback: skip CKhLon cash"
-  },
-  {
-    "t": "2026-11-20T23:11:37+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 done in 13833ms: 359 mints, 133 cheap rows, 60 moving"
-  },
-  {
-    "t": "2026-11-20T23:11:38+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "TRUMP 5m flow pressure None buyers 0 large-net $0 (0 large selling)",
-    "mint": "Eiwexb6mnYEqPnps4BxJrEbcc31qcYMqWR2fEd49KChr"
-  },
-  {
-    "t": "2026-11-20T23:11:43+00:00",
-    "agent": "Risk",
-    "level": "info",
-    "msg": "too bundled: 14.69% held by linked wallets",
-    "mint": "5kLah7PHaD6A4RmU2tdF7Tv3zXHGrkvxgfFtKUfApump",
-    "symbol": "MONKE",
-    "reason": "too bundled: 14.69% held by linked wallets",
-    "clustered_pct": 14.69,
-    "cluster_count": 1
-  },
-  {
-    "t": "2026-11-20T23:11:48+00:00",
-    "agent": "Risk",
-    "level": "info",
-    "msg": "Do not buy Trader (confidence 60/100). Safety checks: mint/freeze closed, sell route, LP locked; empty-SOL holder check unavailable.",
-    "mint": "BYKQkHKMWHidNBLQXgt7NX4PLUtJZRYGLWQYkJzPGenX",
-    "symbol": "Trader",
-    "confidence": 60,
-    "size_usd": 0.0,
-    "checklist": {
-      "mint": "BYKQkHKMWHidNBLQXgt7NX4PLUtJZRYGLWQYkJzPGenX",
-      "symbol": "Trader",
-      "updated": "2026-11-20T23:11:48+00:00",
-      "confidence": 60,
-      "size_usd": 0.0,
-      "verdict": "Do not buy Trader (confidence 60/100). Safety checks: mint/freeze closed, sell route, LP locked; empty-SOL holder check unavailable.",
-      "scan_verdict": "candidate",
-      "regime": {
-        "risk_off": false,
-        "reason": "risk-on",
-        "sol_chg1h": 0.36
-      },
-      "paused": false,
-      "cost": {
-        "ok": false,
-        "rt_cost_pct": 10.3,
-        "impact_pct": 3.8002,
-        "min_sensible_size": 3.64,
-        "reason": "round-trip cost 10.30% > 10%",
-        "priority_fee": "n/a \u2014 Fomo pays network/priority fees itself",
-        "source": "lite-api.jup.ag"
-      },
-      "notes": [],
-      "checks": [
-        {
-          "id": "safety",
-          "label": "Safety checks",
-          "status": "warn",
-          "value": "mint/freeze closed, sell route, LP locked; empty-SOL holder check unavailable",
-          "pts": 15.75,
-          "max": 18.75
-        },
-        {
-          "id": "cluster",
-          "label": "Cluster / sniper hold",
-          "status": "warn",
-          "value": "launch block not measured",
-          "pts": 4.5,
-          "max": 11.25
-        },
-        {
-          "id": "liquidity",
-          "label": "Liquidity depth",
-          "status": "pass",
-          "value": "$105,916",
-          "pts": 11.25,
-          "max": 11.25
-        },
-        {
-          "id": "pressure",
-          "label": "Buy pressure",
-          "status": "warn",
-          "value": "55% buys in 5m",
-          "pts": 6.19,
-          "max": 11.25
-        },
-        {
-          "id": "chart",
-          "label": "Chart steadiness",
-          "status": "warn",
-          "value": "+17.5% in 5m",
-          "pts": 4.5,
-          "max": 7.5
-        },
-        {
-          "id": "caller",
-          "label": "Caller quality / first-call",
-          "status": "warn",
-          "value": "no caller / first-call data",
-          "pts": 3.75,
-          "max": 7.5
-        },
-        {
-          "id": "cost",
-          "label": "Cost gate",
-          "status": "warn",
-          "value": "RT 8.36%, impact 1.86% (tight)",
-          "pts": 4.5,
-          "max": 7.5
-        },
-        {
-          "id": "chart_signals",
-          "label": "Chart signals (1m)",
-          "status": "warn",
-          "value": "40/100 but price above VWAP (most holders in profit, chasing), EMA9 above EMA20 and price above both (uptrend), long upper rejection wick at resistance (sell pressure) | timing: avoid entry",
-          "pts": 10.0,
-          "max": 25
-        },
-        {
-          "id": "pause",
-          "label": "Trading pause",
-          "status": "pass",
-          "value": "not paused"
-        },
-        {
-          "id": "regime",
-          "label": "Market regime",
-          "status": "pass",
-          "value": "risk-on"
-        },
-        {
-          "id": "organic",
-          "label": "Organic activity",
-          "status": "warn",
-          "value": "empty-SOL holder check unavailable"
-        },
-        {
-          "id": "theme",
-          "label": "Theme leader",
-          "status": "pass",
-          "value": "only mint or cluster leader"
-        },
-        {
-          "id": "buzz",
-          "label": "Buzz sources",
-          "status": "warn",
-          "value": "no independent 30m sources"
-        },
-        {
-          "id": "entry",
-          "label": "Entry timing",
-          "status": "fail",
-          "value": "entry needs buzz from 2+ independent sources in 30m or chart score >= 60"
-        },
-        {
-          "id": "exit_profile",
-          "label": "Exit profile",
-          "status": "pass",
-          "value": "standard exit: \u221212% stop, TP_HALF +40%, 15m time, 15% trail after +20%"
-        }
-      ],
-      "exit_profile": "standard",
-      "exit_plan": {
-        "profile": "standard",
-        "why": "standard exit: \u221212% stop, TP_HALF +40%, 15m time, 15% trail after +20%"
-      },
-      "chart": {
-        "score": 40,
-        "verdict": "neutral",
-        "timing": "avoid_entry",
-        "timing_why": [
-          "long upper rejection wick at resistance"
-        ],
-        "exit_hints": [],
-        "summary": "but price above VWAP (most holders in profit, chasing), EMA9 above EMA20 and price above both (uptrend), long upper rejection wick at resistance (sell pressure)",
-        "bars": 140,
-        "tf": "1m",
-        "signals": [
-          "price above VWAP (most holders in profit, chasing)",
-          "EMA9 above EMA20 and price above both (uptrend)",
-          "long upper rejection wick at resistance (sell pressure)"
-        ]
-      }
-    }
-  },
-  {
-    "t": "2026-11-20T23:11:53+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 started"
-  },
-  {
-    "t": "2026-11-20T23:12:02+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] curve_momentum: skip 8ub6dQ cash"
-  },
-  {
-    "t": "2026-11-20T23:12:02+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] curve_momentum: skip C9kB3r cash"
-  },
-  {
-    "t": "2026-11-20T23:12:02+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] curve_momentum: skip Bb4Nxj cash"
-  },
-  {
-    "t": "2026-11-20T23:12:02+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] curve_momentum: skip Epwrz3 cash"
-  },
-  {
-    "t": "2026-11-20T23:12:02+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] curve_momentum: skip 6xS54Z cash"
-  },
-  {
-    "t": "2026-11-20T23:12:02+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] grad_pullback: skip 7DQQej cash"
-  },
-  {
-    "t": "2026-11-20T23:12:02+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] grad_pullback: skip CKhLon cash"
-  },
-  {
-    "t": "2026-11-20T23:12:08+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 done in 14855ms: 365 mints, 135 cheap rows, 56 moving"
-  },
-  {
-    "t": "2026-11-20T23:12:10+00:00",
-    "agent": "Risk",
-    "level": "warn",
-    "msg": "snipers still hold 13.03% of supply",
-    "mint": "DBER9uMQnG8g5PKT4SarujL43tj3Ks6797LCjA9hpump",
-    "symbol": "CATECOIN",
-    "still_holding": 13.03,
-    "sniper_wallets": 2
-  },
-  {
-    "t": "2026-11-20T23:12:10+00:00",
-    "agent": "Risk",
-    "level": "warn",
-    "msg": "launch wallets still hold 13.03% of supply",
-    "mint": "DBER9uMQnG8g5PKT4SarujL43tj3Ks6797LCjA9hpump",
-    "symbol": "CATECOIN",
-    "launch_wallets_still_holding_pct": 13.03
-  },
-  {
-    "t": "2026-11-20T23:12:10+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "CATECOIN 5m flow pressure 0.835 buyers 12 large-net $0 (0 large selling)",
-    "mint": "DBER9uMQnG8g5PKT4SarujL43tj3Ks6797LCjA9hpump"
-  },
-  {
-    "t": "2026-11-20T23:12:11+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "Rasonque 5m flow pressure 0.0 buyers 0 large-net $0 (0 large selling)",
-    "mint": "GppaGZbvGFPMzq7etLKYtRG6HwNysr5qUfCQwUKpump"
-  },
-  {
-    "t": "2026-11-20T23:12:11+00:00",
-    "agent": "Risk",
-    "level": "warn",
-    "msg": "too bundled: 45.33% held by linked wallets",
-    "mint": "4dXAFK3eL6MSmNtxoSni1u9493bJ9wweJDqSRkijpump",
-    "symbol": "TITTYVERSE",
-    "reason": "too bundled: 45.33% held by linked wallets",
-    "clustered_pct": 45.33,
-    "cluster_count": 1
-  },
-  {
-    "t": "2026-11-20T23:12:11+00:00",
-    "agent": "Risk",
-    "level": "warn",
-    "msg": "too bundled: 33.26% held by linked wallets",
-    "mint": "CTerwsBK7QFQBJWgTTSKV9LUYYJhRUouHPd8ijKXpump",
-    "symbol": "FARM",
-    "reason": "too bundled: 33.26% held by linked wallets",
-    "clustered_pct": 33.26,
-    "cluster_count": 1
-  },
-  {
-    "t": "2026-11-20T23:12:16+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "BTC 5m flow pressure 0.81 buyers 49 large-net $0 (0 large selling)",
-    "mint": "CUfphqswgDK3VP3FX7CiShVCTdGQneFusYRFViABpump"
-  },
-  {
-    "t": "2026-11-20T23:12:16+00:00",
-    "agent": "Risk",
-    "level": "warn",
-    "msg": "too bundled: 30.5% held by linked wallets",
-    "mint": "CUfphqswgDK3VP3FX7CiShVCTdGQneFusYRFViABpump",
-    "symbol": "BTC",
-    "reason": "too bundled: 30.5% held by linked wallets",
-    "clustered_pct": 30.5,
-    "cluster_count": 1
-  },
-  {
-    "t": "2026-11-20T23:12:20+00:00",
-    "agent": "Risk",
-    "level": "info",
-    "msg": "Do not buy Trader (confidence 60/100). Safety checks: mint/freeze closed, sell route, LP locked; empty-SOL holder check unavailable.",
-    "mint": "BYKQkHKMWHidNBLQXgt7NX4PLUtJZRYGLWQYkJzPGenX",
-    "symbol": "Trader",
-    "confidence": 60,
-    "size_usd": 0.0,
-    "checklist": {
-      "mint": "BYKQkHKMWHidNBLQXgt7NX4PLUtJZRYGLWQYkJzPGenX",
-      "symbol": "Trader",
-      "updated": "2026-11-20T23:12:20+00:00",
-      "confidence": 60,
-      "size_usd": 0.0,
-      "verdict": "Do not buy Trader (confidence 60/100). Safety checks: mint/freeze closed, sell route, LP locked; empty-SOL holder check unavailable.",
-      "scan_verdict": "candidate",
-      "regime": {
-        "risk_off": false,
-        "reason": "risk-on",
-        "sol_chg1h": 0.4
-      },
-      "paused": false,
-      "cost": {
-        "ok": true,
-        "rt_cost_pct": 8.372,
-        "impact_pct": 1.8718,
-        "min_sensible_size": 3.64,
-        "reason": "passes cost gate",
-        "priority_fee": "n/a \u2014 Fomo pays network/priority fees itself",
-        "source": "lite-api.jup.ag"
-      },
-      "notes": [],
-      "checks": [
-        {
-          "id": "safety",
-          "label": "Safety checks",
-          "status": "warn",
-          "value": "mint/freeze closed, sell route, LP locked; empty-SOL holder check unavailable",
-          "pts": 15.75,
-          "max": 18.75
-        },
-        {
-          "id": "cluster",
-          "label": "Cluster / sniper hold",
-          "status": "warn",
-          "value": "launch block not measured",
-          "pts": 4.5,
-          "max": 11.25
-        },
-        {
-          "id": "liquidity",
-          "label": "Liquidity depth",
-          "status": "pass",
-          "value": "$106,774",
-          "pts": 11.25,
-          "max": 11.25
-        },
-        {
-          "id": "pressure",
-          "label": "Buy pressure",
-          "status": "warn",
-          "value": "57% buys in 5m",
-          "pts": 6.19,
-          "max": 11.25
-        },
-        {
-          "id": "chart",
-          "label": "Chart steadiness",
-          "status": "warn",
-          "value": "+17.7% in 5m",
-          "pts": 4.5,
-          "max": 7.5
-        },
-        {
-          "id": "caller",
-          "label": "Caller quality / first-call",
-          "status": "warn",
-          "value": "no caller / first-call data",
-          "pts": 3.75,
-          "max": 7.5
-        },
-        {
-          "id": "cost",
-          "label": "Cost gate",
-          "status": "warn",
-          "value": "RT 8.37%, impact 1.87% (tight)",
-          "pts": 4.5,
-          "max": 7.5
-        },
-        {
-          "id": "chart_signals",
-          "label": "Chart signals (1m)",
-          "status": "warn",
-          "value": "40/100 but price above VWAP (most holders in profit, chasing), EMA9 above EMA20 and price above both (uptrend), long upper rejection wick at resistance (sell pressure) | timing: avoid entry",
-          "pts": 10.0,
-          "max": 25
-        },
-        {
-          "id": "pause",
-          "label": "Trading pause",
-          "status": "pass",
-          "value": "not paused"
-        },
-        {
-          "id": "regime",
-          "label": "Market regime",
-          "status": "pass",
-          "value": "risk-on"
-        },
-        {
-          "id": "organic",
-          "label": "Organic activity",
-          "status": "warn",
-          "value": "empty-SOL holder check unavailable"
-        },
-        {
-          "id": "theme",
-          "label": "Theme leader",
-          "status": "pass",
-          "value": "only mint or cluster leader"
-        },
-        {
-          "id": "buzz",
-          "label": "Buzz sources",
-          "status": "warn",
-          "value": "no independent 30m sources"
-        },
-        {
-          "id": "entry",
-          "label": "Entry timing",
-          "status": "fail",
-          "value": "entry needs buzz from 2+ independent sources in 30m or chart score >= 60"
-        },
-        {
-          "id": "exit_profile",
-          "label": "Exit profile",
-          "status": "pass",
-          "value": "standard exit: \u221212% stop, TP_HALF +40%, 15m time, 15% trail after +20%"
-        }
-      ],
-      "exit_profile": "standard",
-      "exit_plan": {
-        "profile": "standard",
-        "why": "standard exit: \u221212% stop, TP_HALF +40%, 15m time, 15% trail after +20%"
-      },
-      "chart": {
-        "score": 40,
-        "verdict": "neutral",
-        "timing": "avoid_entry",
-        "timing_why": [
-          "long upper rejection wick at resistance"
-        ],
-        "exit_hints": [],
-        "summary": "but price above VWAP (most holders in profit, chasing), EMA9 above EMA20 and price above both (uptrend), long upper rejection wick at resistance (sell pressure)",
-        "bars": 140,
-        "tf": "1m",
-        "signals": [
-          "price above VWAP (most holders in profit, chasing)",
-          "EMA9 above EMA20 and price above both (uptrend)",
-          "long upper rejection wick at resistance (sell pressure)"
-        ]
-      }
-    }
-  },
-  {
-    "t": "2026-11-20T23:12:23+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 started"
-  },
-  {
-    "t": "2026-11-20T23:12:32+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] curve_momentum: skip 8ub6dQ cash"
-  },
-  {
-    "t": "2026-11-20T23:12:32+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] curve_momentum: skip C9kB3r cash"
-  },
-  {
-    "t": "2026-11-20T23:12:32+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] curve_momentum: skip Epwrz3 cash"
-  },
-  {
-    "t": "2026-11-20T23:12:32+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] curve_momentum: skip 6xS54Z cash"
-  },
-  {
-    "t": "2026-11-20T23:12:32+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] curve_momentum: skip ADfcd9 cash"
-  },
-  {
-    "t": "2026-11-20T23:12:32+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] grad_pullback: skip CKhLon cash"
-  },
-  {
-    "t": "2026-11-20T23:12:32+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] grad_pullback: skip 7DQQej cash"
-  },
-  {
-    "t": "2026-11-20T23:12:34+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 done in 10709ms: 366 mints, 137 cheap rows, 54 moving"
-  },
-  {
-    "t": "2026-11-20T23:12:35+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "PANIC 5m flow pressure 0.5 buyers 4 large-net $0 (0 large selling)",
-    "mint": "9HUtjDUzBiCpNpM5uWDkn4dD53sNtM2eC6LWXguypump"
-  },
-  {
-    "t": "2026-11-20T23:12:39+00:00",
-    "agent": "Risk",
-    "level": "warn",
-    "msg": "too bundled: 42.56% held by linked wallets",
-    "mint": "HMs3u6rx8DSruPMhXL7N2N5hciXTXa49e9LCoj1Apump",
-    "symbol": "JENSEN",
-    "reason": "too bundled: 42.56% held by linked wallets",
-    "clustered_pct": 42.56,
-    "cluster_count": 2
-  },
-  {
-    "t": "2026-11-20T23:12:43+00:00",
-    "agent": "Risk",
-    "level": "info",
-    "msg": "Do not buy Trader (confidence 61/100). Safety checks: mint/freeze closed, sell route, LP locked; empty-SOL holder check unavailable.",
-    "mint": "BYKQkHKMWHidNBLQXgt7NX4PLUtJZRYGLWQYkJzPGenX",
-    "symbol": "Trader",
-    "confidence": 61,
-    "size_usd": 0.0,
-    "checklist": {
-      "mint": "BYKQkHKMWHidNBLQXgt7NX4PLUtJZRYGLWQYkJzPGenX",
-      "symbol": "Trader",
-      "updated": "2026-11-20T23:12:43+00:00",
-      "confidence": 61,
-      "size_usd": 0.0,
-      "verdict": "Do not buy Trader (confidence 61/100). Safety checks: mint/freeze closed, sell route, LP locked; empty-SOL holder check unavailable.",
-      "scan_verdict": "candidate",
-      "regime": {
-        "risk_off": false,
-        "reason": "risk-on",
-        "sol_chg1h": 0.4
-      },
-      "paused": false,
-      "cost": {
-        "ok": true,
-        "rt_cost_pct": 8.511,
-        "impact_pct": 2.0107,
-        "min_sensible_size": 3.64,
-        "reason": "passes cost gate",
-        "priority_fee": "n/a \u2014 Fomo pays network/priority fees itself",
-        "source": "lite-api.jup.ag"
-      },
-      "notes": [],
-      "checks": [
-        {
-          "id": "safety",
-          "label": "Safety checks",
-          "status": "warn",
-          "value": "mint/freeze closed, sell route, LP locked; empty-SOL holder check unavailable",
-          "pts": 15.75,
-          "max": 18.75
-        },
-        {
-          "id": "cluster",
-          "label": "Cluster / sniper hold",
-          "status": "warn",
-          "value": "launch block not measured",
-          "pts": 4.5,
-          "max": 11.25
-        },
-        {
-          "id": "liquidity",
-          "label": "Liquidity depth",
-          "status": "pass",
-          "value": "$106,774",
-          "pts": 11.25,
-          "max": 11.25
-        },
-        {
-          "id": "pressure",
-          "label": "Buy pressure",
-          "status": "warn",
-          "value": "57% buys in 5m",
-          "pts": 6.19,
-          "max": 11.25
-        },
-        {
-          "id": "chart",
-          "label": "Chart steadiness",
-          "status": "warn",
-          "value": "+17.7% in 5m",
-          "pts": 4.5,
-          "max": 7.5
-        },
-        {
-          "id": "caller",
-          "label": "Caller quality / first-call",
-          "status": "warn",
-          "value": "no caller / first-call data",
-          "pts": 3.75,
-          "max": 7.5
-        },
-        {
-          "id": "cost",
-          "label": "Cost gate",
-          "status": "warn",
-          "value": "RT 8.64%, impact 2.14% (tight)",
-          "pts": 4.5,
-          "max": 7.5
-        },
-        {
-          "id": "chart_signals",
-          "label": "Chart signals (1m)",
-          "status": "warn",
-          "value": "44/100 spinning top (indecision) but price above VWAP (most holders in profit, chasing), EMA9 above EMA20 and price above both (uptrend) | timing: wait pullback",
-          "pts": 11.0,
-          "max": 25
-        },
-        {
-          "id": "pause",
-          "label": "Trading pause",
-          "status": "pass",
-          "value": "not paused"
-        },
-        {
-          "id": "regime",
-          "label": "Market regime",
-          "status": "pass",
-          "value": "risk-on"
-        },
-        {
-          "id": "organic",
-          "label": "Organic activity",
-          "status": "warn",
-          "value": "empty-SOL holder check unavailable"
-        },
-        {
-          "id": "theme",
-          "label": "Theme leader",
-          "status": "pass",
-          "value": "only mint or cluster leader"
-        },
-        {
-          "id": "buzz",
-          "label": "Buzz sources",
-          "status": "warn",
-          "value": "no independent 30m sources"
-        },
-        {
-          "id": "entry",
-          "label": "Entry timing",
-          "status": "fail",
-          "value": "entry needs buzz from 2+ independent sources in 30m or chart score >= 60"
-        },
-        {
-          "id": "exit_profile",
-          "label": "Exit profile",
-          "status": "pass",
-          "value": "standard exit: \u221212% stop, TP_HALF +40%, 15m time, 15% trail after +20%"
-        }
-      ],
-      "exit_profile": "standard",
-      "exit_plan": {
-        "profile": "standard",
-        "why": "standard exit: \u221212% stop, TP_HALF +40%, 15m time, 15% trail after +20%"
-      },
-      "chart": {
-        "score": 44,
-        "verdict": "neutral",
-        "timing": "wait_pullback",
-        "timing_why": [
-          "running: wait for a pullback toward EMA20/VWAP instead of chasing"
-        ],
-        "exit_hints": [],
-        "summary": "spinning top (indecision) but price above VWAP (most holders in profit, chasing), EMA9 above EMA20 and price above both (uptrend)",
-        "bars": 141,
-        "tf": "1m",
-        "signals": [
-          "price above VWAP (most holders in profit, chasing)",
-          "EMA9 above EMA20 and price above both (uptrend)",
-          "spinning top (indecision)"
-        ]
-      }
-    }
-  },
-  {
-    "t": "2026-11-20T23:12:53+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 started"
-  },
-  {
-    "t": "2026-11-20T23:12:53+00:00",
-    "agent": "Hype Meter",
-    "level": "info",
-    "msg": "feed refresh started"
-  },
-  {
-    "t": "2026-11-20T23:13:02+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] curve_momentum: skip 8ub6dQ cash"
-  },
-  {
-    "t": "2026-11-20T23:13:02+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] curve_momentum: skip C9kB3r cash"
-  },
-  {
-    "t": "2026-11-20T23:13:02+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] curve_momentum: skip C9fQ7T cash"
-  },
-  {
-    "t": "2026-11-20T23:13:02+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] curve_momentum: skip ADfcd9 cash"
-  },
-  {
-    "t": "2026-11-20T23:13:02+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] curve_momentum: skip Epwrz3 cash"
-  },
-  {
-    "t": "2026-11-20T23:13:02+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] grad_pullback: skip CKhLon cash"
-  },
-  {
-    "t": "2026-11-20T23:13:02+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] grad_pullback: skip 7DQQej cash"
-  },
-  {
-    "t": "2026-11-20T23:13:05+00:00",
-    "agent": "Hype Meter",
-    "level": "info",
-    "msg": "telegram: 8/8 channels, 111 mint mentions"
-  },
-  {
-    "t": "2026-11-20T23:13:06+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 done in 12718ms: 366 mints, 141 cheap rows, 58 moving"
-  },
-  {
-    "t": "2026-11-20T23:13:11+00:00",
-    "agent": "Hype Meter",
-    "level": "warn",
-    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/CryptoMoonShots/.rss; backing off 90s"
-  },
-  {
-    "t": "2026-11-20T23:13:14+00:00",
-    "agent": "Hype Meter",
-    "level": "warn",
-    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/SolanaMemeCoins/new/.rss; backing off 90s"
-  },
-  {
-    "t": "2026-11-20T23:13:15+00:00",
-    "agent": "Rug Check",
-    "level": "warn",
-    "msg": "tier 2 failed for Goyim: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
-    "mint": "Bb4Nxjiiw4Sw8ms3LJTeknMYRKZQLUph2bGYDXe8pump"
-  },
-  {
-    "t": "2026-11-20T23:13:15+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "ZOO 5m flow pressure 1.0 buyers 1 large-net $0 (0 large selling)",
-    "mint": "C9kB3rkbUNmCA2sVUCC8BpvjjjABciJEvZeva9bupump"
-  },
-  {
-    "t": "2026-11-20T23:13:16+00:00",
-    "agent": "Risk",
-    "level": "warn",
-    "msg": "snipers still hold 13.4% of supply",
-    "mint": "tzqY6xbCCtjACWsDnzrdzdh8g9bSUNG2ha3vhigpump",
-    "symbol": "GTAFK",
-    "still_holding": 13.4,
-    "sniper_wallets": 0
-  },
-  {
-    "t": "2026-11-20T23:13:16+00:00",
-    "agent": "Risk",
-    "level": "warn",
-    "msg": "launch wallets still hold 13.4% of supply",
-    "mint": "tzqY6xbCCtjACWsDnzrdzdh8g9bSUNG2ha3vhigpump",
-    "symbol": "GTAFK",
-    "launch_wallets_still_holding_pct": 13.4
-  },
-  {
-    "t": "2026-11-20T23:13:16+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "Bear 5m flow pressure 1.0 buyers 1 large-net $0 (0 large selling)",
-    "mint": "ESer26PVXziWeCJzkrs5SnS2F5uvrA5RiUGPxzfypump"
-  },
-  {
-    "t": "2026-11-20T23:13:16+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "SIG 5m flow pressure 1.0 buyers 1 large-net $0 (0 large selling)",
-    "mint": "HTKvhBR2SQ4KXowHy9cLGxgfFQhvxnhsdMz2diGZpump"
-  },
-  {
-    "t": "2026-11-20T23:13:16+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "GAK 5m flow pressure 0.887 buyers 15 large-net $262.15 (0 large selling)",
-    "mint": "DZSkBmSrf6WuLk7EVmouXCgrznJgrUGe46fqMNqBpump"
-  },
-  {
-    "t": "2026-11-20T23:13:16+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "GTAFK 5m flow pressure 0.705 buyers 30 large-net $216.99 (1 large selling)",
-    "mint": "tzqY6xbCCtjACWsDnzrdzdh8g9bSUNG2ha3vhigpump"
-  },
-  {
-    "t": "2026-11-20T23:13:16+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "Nom 5m flow pressure 1.0 buyers 4 large-net $0 (0 large selling)",
-    "mint": "8ub6dQZeMddwDJ9jHcRHhmx8GU5AJHxc7EAaDSvhSUWd"
-  },
-  {
-    "t": "2026-11-20T23:13:17+00:00",
-    "agent": "Hype Meter",
-    "level": "warn",
-    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/solana/new/.rss; backing off 90s"
-  },
-  {
-    "t": "2026-11-20T23:13:19+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "Nom 5m flow pressure 0.0 buyers 0 large-net $0 (0 large selling)",
-    "mint": "D2ReksYoLQo3P7AisDMh5aCDE2mQ2FEDLkj36MphozNN"
-  },
-  {
-    "t": "2026-11-20T23:13:20+00:00",
-    "agent": "Hype Meter",
-    "level": "warn",
-    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/memecoins/new/.rss; backing off 90s"
-  },
-  {
-    "t": "2026-11-20T23:13:23+00:00",
-    "agent": "Hype Meter",
-    "level": "warn",
-    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/CryptoCurrency/new/.rss; backing off 90s"
-  },
-  {
-    "t": "2026-11-20T23:13:26+00:00",
-    "agent": "Risk",
-    "level": "info",
-    "msg": "Do not buy Trader (confidence 61/100). Safety checks: mint/freeze closed, sell route, LP locked; empty-SOL holder check unavailable.",
-    "mint": "BYKQkHKMWHidNBLQXgt7NX4PLUtJZRYGLWQYkJzPGenX",
-    "symbol": "Trader",
-    "confidence": 61,
-    "size_usd": 0.0,
-    "checklist": {
-      "mint": "BYKQkHKMWHidNBLQXgt7NX4PLUtJZRYGLWQYkJzPGenX",
-      "symbol": "Trader",
-      "updated": "2026-11-20T23:13:26+00:00",
-      "confidence": 61,
-      "size_usd": 0.0,
-      "verdict": "Do not buy Trader (confidence 61/100). Safety checks: mint/freeze closed, sell route, LP locked; empty-SOL holder check unavailable.",
-      "scan_verdict": "candidate",
-      "regime": {
-        "risk_off": false,
-        "reason": "risk-on",
-        "sol_chg1h": 0.53
-      },
-      "paused": false,
-      "cost": {
-        "ok": true,
-        "rt_cost_pct": 8.519,
-        "impact_pct": 2.0189,
-        "min_sensible_size": 3.64,
-        "reason": "passes cost gate",
-        "priority_fee": "n/a \u2014 Fomo pays network/priority fees itself",
-        "source": "lite-api.jup.ag"
-      },
-      "notes": [],
-      "checks": [
-        {
-          "id": "safety",
-          "label": "Safety checks",
-          "status": "warn",
-          "value": "mint/freeze closed, sell route, LP locked; empty-SOL holder check unavailable",
-          "pts": 15.75,
-          "max": 18.75
-        },
-        {
-          "id": "cluster",
-          "label": "Cluster / sniper hold",
-          "status": "warn",
-          "value": "launch block not measured",
-          "pts": 4.5,
-          "max": 11.25
-        },
-        {
-          "id": "liquidity",
-          "label": "Liquidity depth",
-          "status": "pass",
-          "value": "$108,163",
-          "pts": 11.25,
-          "max": 11.25
-        },
-        {
-          "id": "pressure",
-          "label": "Buy pressure",
-          "status": "warn",
-          "value": "58% buys in 5m",
-          "pts": 6.19,
-          "max": 11.25
-        },
-        {
-          "id": "chart",
-          "label": "Chart steadiness",
-          "status": "warn",
-          "value": "+13.2% in 5m",
-          "pts": 4.5,
-          "max": 7.5
-        },
-        {
-          "id": "caller",
-          "label": "Caller quality / first-call",
-          "status": "warn",
-          "value": "no caller / first-call data",
-          "pts": 3.75,
-          "max": 7.5
-        },
-        {
-          "id": "cost",
-          "label": "Cost gate",
-          "status": "warn",
-          "value": "RT 8.47%, impact 1.97% (tight)",
-          "pts": 4.5,
-          "max": 7.5
-        },
-        {
-          "id": "chart_signals",
-          "label": "Chart signals (1m)",
-          "status": "warn",
-          "value": "44/100 spinning top (indecision) but price above VWAP (most holders in profit, chasing), EMA9 above EMA20 and price above both (uptrend) | timing: wait pullback",
-          "pts": 11.0,
-          "max": 25
-        },
-        {
-          "id": "pause",
-          "label": "Trading pause",
-          "status": "pass",
-          "value": "not paused"
-        },
-        {
-          "id": "regime",
-          "label": "Market regime",
-          "status": "pass",
-          "value": "risk-on"
-        },
-        {
-          "id": "organic",
-          "label": "Organic activity",
-          "status": "warn",
-          "value": "empty-SOL holder check unavailable"
-        },
-        {
-          "id": "theme",
-          "label": "Theme leader",
-          "status": "pass",
-          "value": "only mint or cluster leader"
-        },
-        {
-          "id": "buzz",
-          "label": "Buzz sources",
-          "status": "warn",
-          "value": "no independent 30m sources"
-        },
-        {
-          "id": "entry",
-          "label": "Entry timing",
-          "status": "fail",
-          "value": "entry needs buzz from 2+ independent sources in 30m or chart score >= 60"
-        },
-        {
-          "id": "exit_profile",
-          "label": "Exit profile",
-          "status": "pass",
-          "value": "standard exit: \u221212% stop, TP_HALF +40%, 15m time, 15% trail after +20%"
-        }
-      ],
-      "exit_profile": "standard",
-      "exit_plan": {
-        "profile": "standard",
-        "why": "standard exit: \u221212% stop, TP_HALF +40%, 15m time, 15% trail after +20%"
-      },
-      "chart": {
-        "score": 44,
-        "verdict": "neutral",
-        "timing": "wait_pullback",
-        "timing_why": [
-          "running: wait for a pullback toward EMA20/VWAP instead of chasing"
-        ],
-        "exit_hints": [],
-        "summary": "spinning top (indecision) but price above VWAP (most holders in profit, chasing), EMA9 above EMA20 and price above both (uptrend)",
-        "bars": 141,
-        "tf": "1m",
-        "signals": [
-          "price above VWAP (most holders in profit, chasing)",
-          "EMA9 above EMA20 and price above both (uptrend)",
-          "spinning top (indecision)"
-        ]
-      }
-    }
-  },
-  {
-    "t": "2026-11-20T23:13:26+00:00",
-    "agent": "Hype Meter",
-    "level": "warn",
-    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/pumpfun/new/.rss; backing off 90s"
-  },
-  {
-    "t": "2026-11-20T23:13:27+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 started"
-  },
-  {
-    "t": "2026-11-20T23:13:29+00:00",
-    "agent": "Hype Meter",
-    "level": "warn",
-    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/SatoshiStreetBets/new/.rss; backing off 90s"
-  },
-  {
-    "t": "2026-11-20T23:13:29+00:00",
-    "agent": "Hype Meter",
-    "level": "warn",
-    "msg": "reddit: public RSS/Atom also failed or was rate-limited from this machine; no workaround used. The only legitimate alternative is a Reddit OAuth API app on the user's own Reddit account."
-  },
-  {
-    "t": "2026-11-20T23:13:29+00:00",
-    "agent": "Hype Meter",
-    "level": "warn",
-    "msg": "x: no live X API in feeds.py; optional out/x_raw.jsonl not present"
-  },
-  {
-    "t": "2026-11-20T23:13:32+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] curve_momentum: skip DZSkBm cash"
-  },
-  {
-    "t": "2026-11-20T23:13:32+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] curve_momentum: skip HTKvhB cash"
-  },
-  {
-    "t": "2026-11-20T23:13:32+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] curve_momentum: skip 8ub6dQ cash"
-  },
-  {
-    "t": "2026-11-20T23:13:32+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] curve_momentum: skip C9kB3r cash"
-  },
-  {
-    "t": "2026-11-20T23:13:32+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] curve_momentum: skip C9fQ7T cash"
-  },
-  {
-    "t": "2026-11-20T23:13:32+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] grad_pullback: skip CKhLon cash"
-  },
-  {
-    "t": "2026-11-20T23:13:32+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] grad_pullback: skip 7DQQej cash"
-  },
-  {
-    "t": "2026-11-20T23:13:37+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "MONKE 5m flow: 40 buys / 26 sells, pressure 0.677, 33 unique buyers, large-wallet net $532.87",
-    "mint": "CKhLonB7wvi94op6XScJa8Y6jKEsw3VngbVNXB5Uik9M"
-  },
-  {
-    "t": "2026-11-20T23:13:39+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 done in 12149ms: 368 mints, 141 cheap rows, 58 moving"
-  },
-  {
-    "t": "2026-11-20T23:13:43+00:00",
-    "agent": "Hype Meter",
-    "level": "info",
-    "msg": "watchlist written: 69 mints, 0 under 30s, 0 coordinated, 66 early-vs-trending, 1 with flow"
-  },
-  {
-    "t": "2026-11-20T23:13:46+00:00",
-    "agent": "Risk",
-    "level": "info",
-    "msg": "too bundled: 14.33% held by linked wallets",
-    "mint": "5kLah7PHaD6A4RmU2tdF7Tv3zXHGrkvxgfFtKUfApump",
-    "symbol": "MONKE",
-    "reason": "too bundled: 14.33% held by linked wallets",
-    "clustered_pct": 14.33,
-    "cluster_count": 1
-  },
-  {
-    "t": "2026-11-20T23:13:50+00:00",
-    "agent": "Risk",
-    "level": "info",
-    "msg": "Do not buy Trader (confidence 61/100). Safety checks: mint/freeze closed, sell route, LP locked; empty-SOL holder check unavailable.",
-    "mint": "BYKQkHKMWHidNBLQXgt7NX4PLUtJZRYGLWQYkJzPGenX",
-    "symbol": "Trader",
-    "confidence": 61,
-    "size_usd": 0.0,
-    "checklist": {
-      "mint": "BYKQkHKMWHidNBLQXgt7NX4PLUtJZRYGLWQYkJzPGenX",
-      "symbol": "Trader",
-      "updated": "2026-11-20T23:13:50+00:00",
-      "confidence": 61,
-      "size_usd": 0.0,
-      "verdict": "Do not buy Trader (confidence 61/100). Safety checks: mint/freeze closed, sell route, LP locked; empty-SOL holder check unavailable.",
-      "scan_verdict": "candidate",
-      "regime": {
-        "risk_off": false,
-        "reason": "risk-on",
-        "sol_chg1h": 0.39
-      },
-      "paused": false,
-      "cost": {
-        "ok": true,
-        "rt_cost_pct": 8.511,
-        "impact_pct": 2.0105,
-        "min_sensible_size": 3.64,
-        "reason": "passes cost gate",
-        "priority_fee": "n/a \u2014 Fomo pays network/priority fees itself",
-        "source": "lite-api.jup.ag"
-      },
-      "notes": [],
-      "checks": [
-        {
-          "id": "safety",
-          "label": "Safety checks",
-          "status": "warn",
-          "value": "mint/freeze closed, sell route, LP locked; empty-SOL holder check unavailable",
-          "pts": 15.75,
-          "max": 18.75
-        },
-        {
-          "id": "cluster",
-          "label": "Cluster / sniper hold",
-          "status": "warn",
-          "value": "launch block not measured",
-          "pts": 4.5,
-          "max": 11.25
-        },
-        {
-          "id": "liquidity",
-          "label": "Liquidity depth",
-          "status": "pass",
-          "value": "$108,163",
-          "pts": 11.25,
-          "max": 11.25
-        },
-        {
-          "id": "pressure",
-          "label": "Buy pressure",
-          "status": "warn",
-          "value": "58% buys in 5m",
-          "pts": 6.19,
-          "max": 11.25
-        },
-        {
-          "id": "chart",
-          "label": "Chart steadiness",
-          "status": "warn",
-          "value": "+13.2% in 5m",
-          "pts": 4.5,
-          "max": 7.5
-        },
-        {
-          "id": "caller",
-          "label": "Caller quality / first-call",
-          "status": "warn",
-          "value": "no caller / first-call data",
-          "pts": 3.75,
-          "max": 7.5
-        },
-        {
-          "id": "cost",
-          "label": "Cost gate",
-          "status": "warn",
-          "value": "RT 8.51%, impact 2.01% (tight)",
-          "pts": 4.5,
-          "max": 7.5
-        },
-        {
-          "id": "chart_signals",
-          "label": "Chart signals (1m)",
-          "status": "warn",
-          "value": "44/100 spinning top (indecision) but price above VWAP (most holders in profit, chasing), EMA9 above EMA20 and price above both (uptrend) | timing: wait pullback",
-          "pts": 11.0,
-          "max": 25
-        },
-        {
-          "id": "pause",
-          "label": "Trading pause",
-          "status": "pass",
-          "value": "not paused"
-        },
-        {
-          "id": "regime",
-          "label": "Market regime",
-          "status": "pass",
-          "value": "risk-on"
-        },
-        {
-          "id": "organic",
-          "label": "Organic activity",
-          "status": "warn",
-          "value": "empty-SOL holder check unavailable"
-        },
-        {
-          "id": "theme",
-          "label": "Theme leader",
-          "status": "pass",
-          "value": "only mint or cluster leader"
-        },
-        {
-          "id": "buzz",
-          "label": "Buzz sources",
-          "status": "warn",
-          "value": "no independent 30m sources"
-        },
-        {
-          "id": "entry",
-          "label": "Entry timing",
-          "status": "fail",
-          "value": "entry needs buzz from 2+ independent sources in 30m or chart score >= 60"
-        },
-        {
-          "id": "exit_profile",
-          "label": "Exit profile",
-          "status": "pass",
-          "value": "standard exit: \u221212% stop, TP_HALF +40%, 15m time, 15% trail after +20%"
-        }
-      ],
-      "exit_profile": "standard",
-      "exit_plan": {
-        "profile": "standard",
-        "why": "standard exit: \u221212% stop, TP_HALF +40%, 15m time, 15% trail after +20%"
-      },
-      "chart": {
-        "score": 44,
-        "verdict": "neutral",
-        "timing": "wait_pullback",
-        "timing_why": [
-          "running: wait for a pullback toward EMA20/VWAP instead of chasing"
-        ],
-        "exit_hints": [],
-        "summary": "spinning top (indecision) but price above VWAP (most holders in profit, chasing), EMA9 above EMA20 and price above both (uptrend)",
-        "bars": 141,
-        "tf": "1m",
-        "signals": [
-          "price above VWAP (most holders in profit, chasing)",
-          "EMA9 above EMA20 and price above both (uptrend)",
-          "spinning top (indecision)"
-        ]
-      }
-    }
-  },
-  {
-    "t": "2026-11-20T23:13:57+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 started"
-  },
-  {
-    "t": "2026-11-20T23:14:02+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] curve_momentum: skip DZSkBm cash"
-  },
-  {
-    "t": "2026-11-20T23:14:02+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] curve_momentum: skip HTKvhB cash"
-  },
-  {
-    "t": "2026-11-20T23:14:02+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] curve_momentum: skip 8ub6dQ cash"
-  },
-  {
-    "t": "2026-11-20T23:14:02+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] curve_momentum: skip C9kB3r cash"
-  },
-  {
-    "t": "2026-11-20T23:14:02+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] curve_momentum: skip 9PqGYy cash"
-  },
-  {
-    "t": "2026-11-20T23:14:02+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] grad_pullback: skip CKhLon cash"
-  },
-  {
-    "t": "2026-11-20T23:14:02+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] grad_pullback: skip 7DQQej cash"
-  },
-  {
-    "t": "2026-11-20T23:14:11+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 done in 14428ms: 370 mints, 144 cheap rows, 59 moving"
-  },
-  {
-    "t": "2026-11-20T23:14:11+00:00",
-    "agent": "Rug Check",
-    "level": "warn",
-    "msg": "tier 2 failed for HI: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
-    "mint": "6VcKE1vhfQMUbVwHZk9aUggFy9ycM5bQrpEoZVGMpump"
-  },
-  {
-    "t": "2026-11-20T23:14:12+00:00",
-    "agent": "Risk",
-    "level": "warn",
-    "msg": "snipers still hold 13.03% of supply",
-    "mint": "DBER9uMQnG8g5PKT4SarujL43tj3Ks6797LCjA9hpump",
-    "symbol": "CATECOIN",
-    "still_holding": 13.03,
-    "sniper_wallets": 2
-  },
-  {
-    "t": "2026-11-20T23:14:12+00:00",
-    "agent": "Risk",
-    "level": "warn",
-    "msg": "launch wallets still hold 13.03% of supply",
-    "mint": "DBER9uMQnG8g5PKT4SarujL43tj3Ks6797LCjA9hpump",
-    "symbol": "CATECOIN",
-    "launch_wallets_still_holding_pct": 13.03
-  },
-  {
-    "t": "2026-11-20T23:14:13+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "FEEWIRE 5m flow pressure 0.5 buyers 9 large-net $0 (0 large selling)",
-    "mint": "Emvm8KKJodhpaWhckC4S6SwubhiMCEVFUsJoAX2Npump"
-  },
-  {
-    "t": "2026-11-20T23:14:13+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "SIG 5m flow pressure 0.5 buyers 1 large-net $0 (0 large selling)",
-    "mint": "CnRrmhBssa2hJt8ABcyVB3UKiEWiXtZ2W3Hk3Sf6pump"
-  },
-  {
-    "t": "2026-11-20T23:14:13+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "Chibi 5m flow pressure 1.0 buyers 1 large-net $0 (0 large selling)",
-    "mint": "Mjj6QKJ1yJk9to8V1UMuDaXX7AsBnWwXS3zsej3pump"
-  },
-  {
-    "t": "2026-11-20T23:14:13+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "CATECOIN 5m flow pressure 0.0 buyers 0 large-net $0 (0 large selling)",
-    "mint": "DBER9uMQnG8g5PKT4SarujL43tj3Ks6797LCjA9hpump"
-  },
-  {
-    "t": "2026-11-20T23:14:13+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "Rasonque 5m flow pressure 0.0 buyers 0 large-net $0 (0 large selling)",
-    "mint": "GppaGZbvGFPMzq7etLKYtRG6HwNysr5qUfCQwUKpump"
-  },
-  {
-    "t": "2026-11-20T23:14:13+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "PANIC 5m flow pressure 0.5 buyers 4 large-net $0 (0 large selling)",
-    "mint": "9HUtjDUzBiCpNpM5uWDkn4dD53sNtM2eC6LWXguypump"
-  },
-  {
-    "t": "2026-11-20T23:14:15+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "TITTYVERSE 5m flow pressure 0.644 buyers 261 large-net $-1236.3 (3 large selling)",
-    "mint": "4dXAFK3eL6MSmNtxoSni1u9493bJ9wweJDqSRkijpump"
-  },
-  {
-    "t": "2026-11-20T23:14:15+00:00",
-    "agent": "Risk",
-    "level": "warn",
-    "msg": "too bundled: 42.64% held by linked wallets",
-    "mint": "4dXAFK3eL6MSmNtxoSni1u9493bJ9wweJDqSRkijpump",
-    "symbol": "TITTYVERSE",
-    "reason": "too bundled: 42.64% held by linked wallets",
-    "clustered_pct": 42.64,
-    "cluster_count": 1
-  },
-  {
-    "t": "2026-11-20T23:14:17+00:00",
-    "agent": "Risk",
-    "level": "info",
-    "msg": "too bundled: 15.32% held by linked wallets",
-    "mint": "CTerwsBK7QFQBJWgTTSKV9LUYYJhRUouHPd8ijKXpump",
-    "symbol": "FARM",
-    "reason": "too bundled: 15.32% held by linked wallets",
-    "clustered_pct": 15.32,
-    "cluster_count": 1
-  },
-  {
-    "t": "2026-11-20T23:14:20+00:00",
-    "agent": "Risk",
-    "level": "info",
-    "msg": "Do not buy Trader (confidence 61/100). Safety checks: mint/freeze closed, sell route, LP locked; empty-SOL holder check unavailable.",
-    "mint": "BYKQkHKMWHidNBLQXgt7NX4PLUtJZRYGLWQYkJzPGenX",
-    "symbol": "Trader",
-    "confidence": 61,
-    "size_usd": 0.0,
-    "checklist": {
-      "mint": "BYKQkHKMWHidNBLQXgt7NX4PLUtJZRYGLWQYkJzPGenX",
-      "symbol": "Trader",
-      "updated": "2026-11-20T23:14:20+00:00",
-      "confidence": 61,
-      "size_usd": 0.0,
-      "verdict": "Do not buy Trader (confidence 61/100). Safety checks: mint/freeze closed, sell route, LP locked; empty-SOL holder check unavailable.",
-      "scan_verdict": "candidate",
-      "regime": {
-        "risk_off": false,
-        "reason": "risk-on",
-        "sol_chg1h": 0.41
-      },
-      "paused": false,
-      "cost": {
-        "ok": true,
-        "rt_cost_pct": 8.509,
-        "impact_pct": 2.0088,
-        "min_sensible_size": 3.64,
-        "reason": "passes cost gate",
-        "priority_fee": "n/a \u2014 Fomo pays network/priority fees itself",
-        "source": "lite-api.jup.ag"
-      },
-      "notes": [],
-      "checks": [
-        {
-          "id": "safety",
-          "label": "Safety checks",
-          "status": "warn",
-          "value": "mint/freeze closed, sell route, LP locked; empty-SOL holder check unavailable",
-          "pts": 15.75,
-          "max": 18.75
-        },
-        {
-          "id": "cluster",
-          "label": "Cluster / sniper hold",
-          "status": "warn",
-          "value": "launch block not measured",
-          "pts": 4.5,
-          "max": 11.25
-        },
-        {
-          "id": "liquidity",
-          "label": "Liquidity depth",
-          "status": "pass",
-          "value": "$115,401",
-          "pts": 11.25,
-          "max": 11.25
-        },
-        {
-          "id": "pressure",
-          "label": "Buy pressure",
-          "status": "warn",
-          "value": "56% buys in 5m",
-          "pts": 6.19,
-          "max": 11.25
-        },
-        {
-          "id": "chart",
-          "label": "Chart steadiness",
-          "status": "warn",
-          "value": "+22.9% in 5m",
-          "pts": 4.5,
-          "max": 7.5
-        },
-        {
-          "id": "caller",
-          "label": "Caller quality / first-call",
-          "status": "warn",
-          "value": "no caller / first-call data",
-          "pts": 3.75,
-          "max": 7.5
-        },
-        {
-          "id": "cost",
-          "label": "Cost gate",
-          "status": "warn",
-          "value": "RT 8.51%, impact 2.01% (tight)",
-          "pts": 4.5,
-          "max": 7.5
-        },
-        {
-          "id": "chart_signals",
-          "label": "Chart signals (1m)",
-          "status": "warn",
-          "value": "44/100 spinning top (indecision) but price above VWAP (most holders in profit, chasing), EMA9 above EMA20 and price above both (uptrend) | timing: wait pullback",
-          "pts": 11.0,
-          "max": 25
-        },
-        {
-          "id": "pause",
-          "label": "Trading pause",
-          "status": "pass",
-          "value": "not paused"
-        },
-        {
-          "id": "regime",
-          "label": "Market regime",
-          "status": "pass",
-          "value": "risk-on"
-        },
-        {
-          "id": "organic",
-          "label": "Organic activity",
-          "status": "warn",
-          "value": "empty-SOL holder check unavailable"
-        },
-        {
-          "id": "theme",
-          "label": "Theme leader",
-          "status": "pass",
-          "value": "only mint or cluster leader"
-        },
-        {
-          "id": "buzz",
-          "label": "Buzz sources",
-          "status": "warn",
-          "value": "no independent 30m sources"
-        },
-        {
-          "id": "entry",
-          "label": "Entry timing",
-          "status": "fail",
-          "value": "entry needs buzz from 2+ independent sources in 30m or chart score >= 60"
-        },
-        {
-          "id": "exit_profile",
-          "label": "Exit profile",
-          "status": "pass",
-          "value": "standard exit: \u221212% stop, TP_HALF +40%, 15m time, 15% trail after +20%"
-        }
-      ],
-      "exit_profile": "standard",
-      "exit_plan": {
-        "profile": "standard",
-        "why": "standard exit: \u221212% stop, TP_HALF +40%, 15m time, 15% trail after +20%"
-      },
-      "chart": {
-        "score": 44,
-        "verdict": "neutral",
-        "timing": "wait_pullback",
-        "timing_why": [
-          "running: wait for a pullback toward EMA20/VWAP instead of chasing"
-        ],
-        "exit_hints": [],
-        "summary": "spinning top (indecision) but price above VWAP (most holders in profit, chasing), EMA9 above EMA20 and price above both (uptrend)",
-        "bars": 141,
-        "tf": "1m",
-        "signals": [
-          "price above VWAP (most holders in profit, chasing)",
-          "EMA9 above EMA20 and price above both (uptrend)",
-          "spinning top (indecision)"
-        ]
-      }
-    }
-  },
-  {
-    "t": "2026-11-20T23:14:27+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 started"
-  },
-  {
-    "t": "2026-11-20T23:14:32+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] curve_momentum: skip DZSkBm cash"
-  },
-  {
-    "t": "2026-11-20T23:14:32+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] curve_momentum: skip 8AjYZE cash"
-  },
-  {
-    "t": "2026-11-20T23:14:32+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] curve_momentum: skip HTKvhB cash"
-  },
-  {
-    "t": "2026-11-20T23:14:32+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] curve_momentum: skip Mjj6QK cash"
-  },
-  {
-    "t": "2026-11-20T23:14:32+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] curve_momentum: skip C9kB3r cash"
-  },
-  {
-    "t": "2026-11-20T23:14:32+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] grad_pullback: skip CKhLon cash"
-  },
-  {
-    "t": "2026-11-20T23:14:32+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] grad_pullback: skip 7DQQej cash"
-  },
-  {
-    "t": "2026-11-20T23:14:40+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 done in 13548ms: 370 mints, 144 cheap rows, 62 moving"
-  },
-  {
-    "t": "2026-11-20T23:14:42+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "HI 5m flow pressure 0.521 buyers 19 large-net $-4.11 (1 large selling)",
-    "mint": "6VcKE1vhfQMUbVwHZk9aUggFy9ycM5bQrpEoZVGMpump"
-  },
-  {
-    "t": "2026-11-20T23:14:43+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "ROUTE 5m flow pressure None buyers 0 large-net $0 (0 large selling)",
-    "mint": "2W3j3rX8utEoA6GPVN8xwQNn6yVUCuwJR6sP1Sb2pump"
-  },
-  {
-    "t": "2026-11-20T23:14:47+00:00",
-    "agent": "Risk",
-    "level": "warn",
-    "msg": "too bundled: 42.56% held by linked wallets",
-    "mint": "HMs3u6rx8DSruPMhXL7N2N5hciXTXa49e9LCoj1Apump",
-    "symbol": "JENSEN",
-    "reason": "too bundled: 42.56% held by linked wallets",
-    "clustered_pct": 42.56,
-    "cluster_count": 2
-  },
-  {
     "t": "2026-11-20T23:14:51+00:00",
     "agent": "Risk",
     "level": "info",
@@ -27849,5 +25920,866 @@
     "level": "info",
     "msg": "SBS 5m flow pressure 0.446 buyers 83 large-net $312.4 (4 large selling)",
     "mint": "4mE8dPH1RTqQBT5EPim5Ubt2v2wXZ9zgEDDWmL1o1EYu"
+  },
+  {
+    "t": "2026-11-21T00:47:54+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "chud 5m flow pressure 0.621 buyers 7 large-net $236.11 (1 large selling)",
+    "mint": "EV7J2QaPXPytSkM1LD9GPRkgAbmSEr9R3kYiXBzbpump"
+  },
+  {
+    "t": "2026-11-21T00:47:58+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 started"
+  },
+  {
+    "t": "2026-11-21T00:47:58+00:00",
+    "agent": "Hype Meter",
+    "level": "info",
+    "msg": "feed refresh started"
+  },
+  {
+    "t": "2026-11-21T00:48:08+00:00",
+    "agent": "Hype Meter",
+    "level": "info",
+    "msg": "telegram: 8/8 channels, 110 mint mentions"
+  },
+  {
+    "t": "2026-11-21T00:48:14+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/CryptoMoonShots/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-21T00:48:14+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 done in 15652ms: 283 mints, 76 cheap rows, 44 moving"
+  },
+  {
+    "t": "2026-11-21T00:48:17+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/SolanaMemeCoins/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-21T00:48:19+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/solana/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-21T00:48:22+00:00",
+    "agent": "Rug Check",
+    "level": "warn",
+    "msg": "tier 2 failed for GESTALT: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
+    "mint": "C7Tfj9qFouNSC55YS6u8T9njgGGVQTyT6cWFiFZYswyC"
+  },
+  {
+    "t": "2026-11-21T00:48:22+00:00",
+    "agent": "Rug Check",
+    "level": "warn",
+    "msg": "tier 2 failed for JENSEN: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
+    "mint": "DkHsZ1kjd2Fua8sgKE6PhHhyCdXYscbDVN7mAfiGpump"
+  },
+  {
+    "t": "2026-11-21T00:48:22+00:00",
+    "agent": "Rug Check",
+    "level": "warn",
+    "msg": "tier 2 failed for LOOSY: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
+    "mint": "HF2RBPrfNBk9TxggL2cYZFEKSgirzh5HKCngLENTpump"
+  },
+  {
+    "t": "2026-11-21T00:48:23+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/memecoins/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-21T00:48:24+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "terk 5m flow pressure 0.0 buyers 0 large-net $0 (0 large selling)",
+    "mint": "DVGQ3chqCvLtBiDD7qCU3PY2yjhVnFDXFqNHzXwcpump"
+  },
+  {
+    "t": "2026-11-21T00:48:26+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "Raja 5m flow pressure 0.0 buyers 0 large-net $0 (0 large selling)",
+    "mint": "D9MDsaKxG55WWewtMhfixgWnCEqsmLeqKLYbfC5kpump"
+  },
+  {
+    "t": "2026-11-21T00:48:26+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/CryptoCurrency/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-21T00:48:27+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "BANDANA 5m flow pressure 0.586 buyers 42 large-net $138.23 (1 large selling)",
+    "mint": "2KRbMf4itijwsTHb5dQtiBpfptyNmhpVzmpdj4qqN2yx"
+  },
+  {
+    "t": "2026-11-21T00:48:28+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "Raja 5m flow pressure 1.0 buyers 1 large-net $0 (0 large selling)",
+    "mint": "FTg9UN4CTgoSecA6ZRPuggoXik1Vshfzphgkeff5pump"
+  },
+  {
+    "t": "2026-11-21T00:48:29+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "Zhaki 5m flow pressure 0.0 buyers 0 large-net $0 (0 large selling)",
+    "mint": "D8YeYEBHNrU8nJhr5naRbf9buFkJRVMtECy3g2kJpump"
+  },
+  {
+    "t": "2026-11-21T00:48:30+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/pumpfun/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-21T00:48:32+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/SatoshiStreetBets/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-21T00:48:32+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: public RSS/Atom also failed or was rate-limited from this machine; no workaround used. The only legitimate alternative is a Reddit OAuth API app on the user's own Reddit account."
+  },
+  {
+    "t": "2026-11-21T00:48:32+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "x: no live X API in feeds.py; optional out/x_raw.jsonl not present"
+  },
+  {
+    "t": "2026-11-21T00:48:35+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 started"
+  },
+  {
+    "t": "2026-11-21T00:48:46+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "enu 5m flow: 16 buys / 9 sells, pressure 0.582, 14 unique buyers, large-wallet net $215.71",
+    "mint": "9msLfYfXBrSbrApCZAPuPMCNmPqNtEL1VPKh1AEYpump"
+  },
+  {
+    "t": "2026-11-21T00:48:48+00:00",
+    "agent": "Hype Meter",
+    "level": "info",
+    "msg": "watchlist written: 69 mints, 0 under 30s, 0 coordinated, 66 early-vs-trending, 1 with flow"
+  },
+  {
+    "t": "2026-11-21T00:48:49+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 done in 14227ms: 279 mints, 73 cheap rows, 44 moving"
+  },
+  {
+    "t": "2026-11-21T00:48:50+00:00",
+    "agent": "Rug Check",
+    "level": "warn",
+    "msg": "tier 2 failed for Unbag: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
+    "mint": "7ieRAysSEZvfb19urpYJT8YE8YBU1bKmwVx1DKEypump"
+  },
+  {
+    "t": "2026-11-21T00:48:50+00:00",
+    "agent": "Rug Check",
+    "level": "warn",
+    "msg": "tier 2 failed for CUNAPE: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
+    "mint": "6siQLyu7Qqz1DDfcXscffXcLBtpZfr6Uhh47j6pDpump"
+  },
+  {
+    "t": "2026-11-21T00:48:56+00:00",
+    "agent": "Risk",
+    "level": "warn",
+    "msg": "too bundled: 46.7% held by linked wallets",
+    "mint": "DkHsZ1kjd2Fua8sgKE6PhHhyCdXYscbDVN7mAfiGpump",
+    "symbol": "JENSEN",
+    "reason": "too bundled: 46.7% held by linked wallets",
+    "clustered_pct": 46.7,
+    "cluster_count": 2
+  },
+  {
+    "t": "2026-11-21T00:48:56+00:00",
+    "agent": "Risk",
+    "level": "warn",
+    "msg": "too bundled: 29.42% held by linked wallets",
+    "mint": "CUfphqswgDK3VP3FX7CiShVCTdGQneFusYRFViABpump",
+    "symbol": "BTC",
+    "reason": "too bundled: 29.42% held by linked wallets",
+    "clustered_pct": 29.42,
+    "cluster_count": 1
+  },
+  {
+    "t": "2026-11-21T00:49:05+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 started"
+  },
+  {
+    "t": "2026-11-21T00:49:14+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 done in 9085ms: 299 mints, 70 cheap rows, 43 moving"
+  },
+  {
+    "t": "2026-11-21T00:49:15+00:00",
+    "agent": "Rug Check",
+    "level": "warn",
+    "msg": "tier 2 failed for GTA Link: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
+    "mint": "7d9zn73dayLusohbSC55EqRravo3DgeN2xZADa3Dpump"
+  },
+  {
+    "t": "2026-11-21T00:49:15+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "PATRICK 5m flow pressure None buyers 0 large-net $0 (0 large selling)",
+    "mint": "7PizDXbq2C6MhBMfrSo1zHQR8b4tev39QTQ53t5bpump"
+  },
+  {
+    "t": "2026-11-21T00:49:15+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "GTWINK 5m flow pressure None buyers 0 large-net $0 (0 large selling)",
+    "mint": "6h9p8ReLr9MN4sFE71ZKRqXrEsYWYeu722FQuTjfpump"
+  },
+  {
+    "t": "2026-11-21T00:49:16+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "CUNAPE 5m flow pressure 0.5 buyers 8 large-net $-2.48 (1 large selling)",
+    "mint": "6siQLyu7Qqz1DDfcXscffXcLBtpZfr6Uhh47j6pDpump"
+  },
+  {
+    "t": "2026-11-21T00:49:35+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 started"
+  },
+  {
+    "t": "2026-11-21T00:49:44+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 done in 9332ms: 298 mints, 68 cheap rows, 43 moving"
+  },
+  {
+    "t": "2026-11-21T00:49:45+00:00",
+    "agent": "Rug Check",
+    "level": "warn",
+    "msg": "tier 2 failed for Trader: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
+    "mint": "BYKQkHKMWHidNBLQXgt7NX4PLUtJZRYGLWQYkJzPGenX"
+  },
+  {
+    "t": "2026-11-21T00:49:45+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "GTA Link 5m flow pressure None buyers 0 large-net $0 (0 large selling)",
+    "mint": "7d9zn73dayLusohbSC55EqRravo3DgeN2xZADa3Dpump"
+  },
+  {
+    "t": "2026-11-21T00:49:50+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "SBS 5m flow pressure 0.425 buyers 85 large-net $255.43 (2 large selling)",
+    "mint": "4mE8dPH1RTqQBT5EPim5Ubt2v2wXZ9zgEDDWmL1o1EYu"
+  },
+  {
+    "t": "2026-11-21T00:50:05+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 started"
+  },
+  {
+    "t": "2026-11-21T00:52:11+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 done in 126227ms: 303 mints, 70 cheap rows, 41 moving"
+  },
+  {
+    "t": "2026-11-21T00:52:13+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "CLOWDIA 5m flow pressure 0.893 buyers 3 large-net $0 (0 large selling)",
+    "mint": "9TsEyv3njHuUi9h32cV7oByzJqeaamRfATGASRpgpump"
+  },
+  {
+    "t": "2026-11-21T00:52:13+00:00",
+    "agent": "Risk",
+    "level": "warn",
+    "msg": "snipers still hold 14.52% of supply",
+    "mint": "GugTyqERbJFnK6rFqFaMCmqJFQPdC3bWBuetMjS4pump",
+    "symbol": "Gestalt",
+    "still_holding": 14.52,
+    "sniper_wallets": 0
+  },
+  {
+    "t": "2026-11-21T00:52:13+00:00",
+    "agent": "Risk",
+    "level": "warn",
+    "msg": "launch wallets still hold 14.52% of supply",
+    "mint": "GugTyqERbJFnK6rFqFaMCmqJFQPdC3bWBuetMjS4pump",
+    "symbol": "Gestalt",
+    "launch_wallets_still_holding_pct": 14.52
+  },
+  {
+    "t": "2026-11-21T00:52:14+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "CRN 5m flow pressure 0.042 buyers 1 large-net $0 (0 large selling)",
+    "mint": "BQWxanNKxEJntpjHjHT7kQS9ghGZtiuGpHJtywkYpump"
+  },
+  {
+    "t": "2026-11-21T00:52:14+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "CUNAPE 5m flow pressure 0.0 buyers 0 large-net $0 (0 large selling)",
+    "mint": "6siQLyu7Qqz1DDfcXscffXcLBtpZfr6Uhh47j6pDpump"
+  },
+  {
+    "t": "2026-11-21T00:52:19+00:00",
+    "agent": "Risk",
+    "level": "warn",
+    "msg": "too bundled: 29.22% held by linked wallets",
+    "mint": "CUfphqswgDK3VP3FX7CiShVCTdGQneFusYRFViABpump",
+    "symbol": "BTC",
+    "reason": "too bundled: 29.22% held by linked wallets",
+    "clustered_pct": 29.22,
+    "cluster_count": 1
+  },
+  {
+    "t": "2026-11-21T00:52:19+00:00",
+    "agent": "Risk",
+    "level": "warn",
+    "msg": "too bundled: 46.7% held by linked wallets",
+    "mint": "DkHsZ1kjd2Fua8sgKE6PhHhyCdXYscbDVN7mAfiGpump",
+    "symbol": "JENSEN",
+    "reason": "too bundled: 46.7% held by linked wallets",
+    "clustered_pct": 46.7,
+    "cluster_count": 2
+  },
+  {
+    "t": "2026-11-21T00:53:13+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 started"
+  },
+  {
+    "t": "2026-11-21T00:53:31+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 done in 18253ms: 306 mints, 77 cheap rows, 36 moving"
+  },
+  {
+    "t": "2026-11-21T00:53:32+00:00",
+    "agent": "Rug Check",
+    "level": "warn",
+    "msg": "tier 2 failed for LOOSY: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
+    "mint": "HF2RBPrfNBk9TxggL2cYZFEKSgirzh5HKCngLENTpump"
+  },
+  {
+    "t": "2026-11-21T00:53:32+00:00",
+    "agent": "Rug Check",
+    "level": "warn",
+    "msg": "tier 2 failed for BANDANA: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
+    "mint": "2KRbMf4itijwsTHb5dQtiBpfptyNmhpVzmpdj4qqN2yx"
+  },
+  {
+    "t": "2026-11-21T00:53:32+00:00",
+    "agent": "Rug Check",
+    "level": "warn",
+    "msg": "tier 2 failed for BFC: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
+    "mint": "4TryDtgk4FV81gq8eXt9eBSkrXobdZWns536BhDLpump"
+  },
+  {
+    "t": "2026-11-21T00:53:33+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "terk 5m flow pressure None buyers 0 large-net $0 (0 large selling)",
+    "mint": "DVGQ3chqCvLtBiDD7qCU3PY2yjhVnFDXFqNHzXwcpump"
+  },
+  {
+    "t": "2026-11-21T00:53:55+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 started"
+  },
+  {
+    "t": "2026-11-21T00:53:55+00:00",
+    "agent": "Hype Meter",
+    "level": "info",
+    "msg": "feed refresh started"
+  },
+  {
+    "t": "2026-11-21T00:54:05+00:00",
+    "agent": "Hype Meter",
+    "level": "info",
+    "msg": "telegram: 8/8 channels, 110 mint mentions"
+  },
+  {
+    "t": "2026-11-21T00:54:08+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 done in 13034ms: 287 mints, 75 cheap rows, 37 moving"
+  },
+  {
+    "t": "2026-11-21T00:54:10+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/CryptoMoonShots/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-21T00:54:13+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/SolanaMemeCoins/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-21T00:54:16+00:00",
+    "agent": "Rug Check",
+    "level": "warn",
+    "msg": "tier 2 failed for GESTALT: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
+    "mint": "C7Tfj9qFouNSC55YS6u8T9njgGGVQTyT6cWFiFZYswyC"
+  },
+  {
+    "t": "2026-11-21T00:54:16+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/solana/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-21T00:54:17+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "CRN 5m flow pressure 0.0 buyers 0 large-net $0 (0 large selling)",
+    "mint": "BQWxanNKxEJntpjHjHT7kQS9ghGZtiuGpHJtywkYpump"
+  },
+  {
+    "t": "2026-11-21T00:54:18+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "NUT 5m flow pressure None buyers 0 large-net $0 (0 large selling)",
+    "mint": "6XaADo9vu41V2Xhe5nqcvHxmD55TXed1LqCdf1bBpump"
+  },
+  {
+    "t": "2026-11-21T00:54:18+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "BFC 5m flow pressure 0.481 buyers 28 large-net $-84.26 (2 large selling)",
+    "mint": "4TryDtgk4FV81gq8eXt9eBSkrXobdZWns536BhDLpump"
+  },
+  {
+    "t": "2026-11-21T00:54:19+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/memecoins/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-21T00:54:21+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "SBS 5m flow pressure 0.594 buyers 72 large-net $615.54 (2 large selling)",
+    "mint": "4mE8dPH1RTqQBT5EPim5Ubt2v2wXZ9zgEDDWmL1o1EYu"
+  },
+  {
+    "t": "2026-11-21T00:54:21+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "BANDANA 5m flow pressure 0.554 buyers 61 large-net $2607.28 (5 large selling)",
+    "mint": "2KRbMf4itijwsTHb5dQtiBpfptyNmhpVzmpdj4qqN2yx"
+  },
+  {
+    "t": "2026-11-21T00:54:21+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/CryptoCurrency/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-21T00:54:22+00:00",
+    "agent": "Risk",
+    "level": "warn",
+    "msg": "too bundled: 46.7% held by linked wallets",
+    "mint": "DkHsZ1kjd2Fua8sgKE6PhHhyCdXYscbDVN7mAfiGpump",
+    "symbol": "JENSEN",
+    "reason": "too bundled: 46.7% held by linked wallets",
+    "clustered_pct": 46.7,
+    "cluster_count": 2
+  },
+  {
+    "t": "2026-11-21T00:54:25+00:00",
+    "agent": "Risk",
+    "level": "warn",
+    "msg": "risk-off: risk-off: new-launch 5m vol $116,310 vs prior $417,850 (down 72%)",
+    "sol_chg1h": 0.2,
+    "launch_volume": {
+      "current": 116310.0,
+      "previous": 417850.0,
+      "drop_pct": 72.2,
+      "current_n": 71,
+      "previous_n": 73,
+      "reason": "new-launch 5m vol $116,310 vs prior $417,850 (down 72%)"
+    }
+  },
+  {
+    "t": "2026-11-21T00:54:25+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/pumpfun/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-21T00:54:26+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 started"
+  },
+  {
+    "t": "2026-11-21T00:54:28+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/SatoshiStreetBets/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-21T00:54:28+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: public RSS/Atom also failed or was rate-limited from this machine; no workaround used. The only legitimate alternative is a Reddit OAuth API app on the user's own Reddit account."
+  },
+  {
+    "t": "2026-11-21T00:54:28+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "x: no live X API in feeds.py; optional out/x_raw.jsonl not present"
+  },
+  {
+    "t": "2026-11-21T00:54:39+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 done in 12560ms: 308 mints, 82 cheap rows, 43 moving"
+  },
+  {
+    "t": "2026-11-21T00:54:39+00:00",
+    "agent": "Rug Check",
+    "level": "warn",
+    "msg": "tier 2 failed for S&P500: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
+    "mint": "ACVkPjBRHWMZEKExATPQaw6PwMZ7ED4wobxomeWGpump"
+  },
+  {
+    "t": "2026-11-21T00:54:39+00:00",
+    "agent": "Rug Check",
+    "level": "warn",
+    "msg": "tier 2 failed for Mandy: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
+    "mint": "GmkCxCPwr5VDUzWw3V6Avm9TvbqvgWxxXbFnVmXTpump"
+  },
+  {
+    "t": "2026-11-21T00:54:41+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "DACTY 5m flow pressure None buyers 0 large-net $0 (0 large selling)",
+    "mint": "gTbhj4uRpDVsrZNPRH529vn4J3ArwX2vzZ8xN6zpump"
+  },
+  {
+    "t": "2026-11-21T00:54:42+00:00",
+    "agent": "Hype Meter",
+    "level": "info",
+    "msg": "watchlist written: 69 mints, 0 under 30s, 0 coordinated, 66 early-vs-trending, 0 with flow"
+  },
+  {
+    "t": "2026-11-21T00:54:44+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "GESTALT 5m flow pressure 0.094 buyers 1 large-net $0 (0 large selling)",
+    "mint": "C7Tfj9qFouNSC55YS6u8T9njgGGVQTyT6cWFiFZYswyC"
+  },
+  {
+    "t": "2026-11-21T00:54:56+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 started"
+  },
+  {
+    "t": "2026-11-21T00:55:05+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 done in 9363ms: 311 mints, 85 cheap rows, 48 moving"
+  },
+  {
+    "t": "2026-11-21T00:55:05+00:00",
+    "agent": "Rug Check",
+    "level": "warn",
+    "msg": "tier 2 failed for terk: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
+    "mint": "DVGQ3chqCvLtBiDD7qCU3PY2yjhVnFDXFqNHzXwcpump"
+  },
+  {
+    "t": "2026-11-21T00:55:10+00:00",
+    "agent": "Risk",
+    "level": "info",
+    "msg": "too bundled: 10.88% held by linked wallets",
+    "mint": "HQq4MoNDd7Q6f21aBJGG1QeY9gifUtzsq6x86QNQPyei",
+    "symbol": "Gestalt",
+    "reason": "too bundled: 10.88% held by linked wallets",
+    "clustered_pct": 10.88,
+    "cluster_count": 1
+  },
+  {
+    "t": "2026-11-21T00:55:12+00:00",
+    "agent": "Risk",
+    "level": "warn",
+    "msg": "too bundled: 29.22% held by linked wallets",
+    "mint": "CUfphqswgDK3VP3FX7CiShVCTdGQneFusYRFViABpump",
+    "symbol": "BTC",
+    "reason": "too bundled: 29.22% held by linked wallets",
+    "clustered_pct": 29.22,
+    "cluster_count": 1
+  },
+  {
+    "t": "2026-11-21T00:55:49+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 started"
+  },
+  {
+    "t": "2026-11-21T00:56:02+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 done in 13876ms: 313 mints, 95 cheap rows, 53 moving"
+  },
+  {
+    "t": "2026-11-21T00:56:04+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "CLOWDIA 5m flow pressure 0.323 buyers 3 large-net $0 (0 large selling)",
+    "mint": "9TsEyv3njHuUi9h32cV7oByzJqeaamRfATGASRpgpump"
+  },
+  {
+    "t": "2026-11-21T00:56:04+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "PUMPGIVEN 5m flow pressure 0.876 buyers 6 large-net $0 (0 large selling)",
+    "mint": "DkGvgACCbXFQAKV1s6RbsQS6Uv9AS9u7p4JmKLn6pump"
+  },
+  {
+    "t": "2026-11-21T00:56:09+00:00",
+    "agent": "Risk",
+    "level": "warn",
+    "msg": "too bundled: 44.2% held by linked wallets",
+    "mint": "DkHsZ1kjd2Fua8sgKE6PhHhyCdXYscbDVN7mAfiGpump",
+    "symbol": "JENSEN",
+    "reason": "too bundled: 44.2% held by linked wallets",
+    "clustered_pct": 44.2,
+    "cluster_count": 2
+  },
+  {
+    "t": "2026-11-21T00:56:19+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 started"
+  },
+  {
+    "t": "2026-11-21T00:56:29+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 done in 10860ms: 300 mints, 93 cheap rows, 51 moving"
+  },
+  {
+    "t": "2026-11-21T00:56:30+00:00",
+    "agent": "Rug Check",
+    "level": "warn",
+    "msg": "tier 2 failed for Raja: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
+    "mint": "D9MDsaKxG55WWewtMhfixgWnCEqsmLeqKLYbfC5kpump"
+  },
+  {
+    "t": "2026-11-21T00:56:30+00:00",
+    "agent": "Rug Check",
+    "level": "warn",
+    "msg": "tier 2 failed for ICAT: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
+    "mint": "5Ym2uer3Y939pzFyNnpgNVD5VwvgaF3CpGjCufUfMhEN"
+  },
+  {
+    "t": "2026-11-21T00:56:30+00:00",
+    "agent": "Rug Check",
+    "level": "warn",
+    "msg": "tier 2 failed for ELON: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
+    "mint": "HXQZEryLCDQC6cqU9LTiP7yiQixTGDN7c5bziJk15VR6"
+  },
+  {
+    "t": "2026-11-21T00:56:30+00:00",
+    "agent": "Rug Check",
+    "level": "warn",
+    "msg": "tier 2 failed for BFC: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
+    "mint": "9Amgyj3Ri5NvUMihdLaFi7C11D76DCf8HuwBLLh2w1G1"
+  },
+  {
+    "t": "2026-11-21T00:56:30+00:00",
+    "agent": "Rug Check",
+    "level": "warn",
+    "msg": "tier 2 failed for DOIT: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
+    "mint": "Ee4tMArvDnkX38FAt6cARWEAdtK3TEMPyvWCQEEUTX1F"
+  },
+  {
+    "t": "2026-11-21T00:56:49+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 started"
+  },
+  {
+    "t": "2026-11-21T00:57:04+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 done in 14986ms: 292 mints, 94 cheap rows, 42 moving"
+  },
+  {
+    "t": "2026-11-21T00:57:04+00:00",
+    "agent": "Rug Check",
+    "level": "warn",
+    "msg": "tier 2 failed for PUMPGIVEN: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
+    "mint": "97TKE3fZ2FSZsCDeBZ7Q5zE2rWdyZSRAyhegSvrTpump"
+  },
+  {
+    "t": "2026-11-21T00:57:04+00:00",
+    "agent": "Rug Check",
+    "level": "warn",
+    "msg": "tier 2 failed for M.O.M.I.: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
+    "mint": "Hrau4KqKcK9DgvbdcGBXFFpoHFLrvb8PVccECkMRpump"
+  },
+  {
+    "t": "2026-11-21T00:57:05+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "ELON 5m flow pressure 0.626 buyers 8 large-net $-0.23 (1 large selling)",
+    "mint": "HXQZEryLCDQC6cqU9LTiP7yiQixTGDN7c5bziJk15VR6"
+  },
+  {
+    "t": "2026-11-21T00:57:05+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "ICAT 5m flow pressure 0.728 buyers 16 large-net $0 (0 large selling)",
+    "mint": "5Ym2uer3Y939pzFyNnpgNVD5VwvgaF3CpGjCufUfMhEN"
+  },
+  {
+    "t": "2026-11-21T00:57:05+00:00",
+    "agent": "Risk",
+    "level": "warn",
+    "msg": "snipers still hold 21.49% of supply",
+    "mint": "87gzdgUqCLP1jv6d9qoXSeCeMYDRcLekbsRL9vtFpump",
+    "symbol": "amogus",
+    "still_holding": 21.49,
+    "sniper_wallets": 1
+  },
+  {
+    "t": "2026-11-21T00:57:05+00:00",
+    "agent": "Risk",
+    "level": "warn",
+    "msg": "launch wallets still hold 21.49% of supply",
+    "mint": "87gzdgUqCLP1jv6d9qoXSeCeMYDRcLekbsRL9vtFpump",
+    "symbol": "amogus",
+    "launch_wallets_still_holding_pct": 21.49
+  },
+  {
+    "t": "2026-11-21T00:57:05+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "Rhison 5m flow pressure 0.876 buyers 4 large-net $0 (0 large selling)",
+    "mint": "9gBBHX6vVn5XaiseaRQZTG3BCHxb74JLUPtjy2RTpump"
+  },
+  {
+    "t": "2026-11-21T00:57:06+00:00",
+    "agent": "Risk",
+    "level": "info",
+    "msg": "too bundled: 10.88% held by linked wallets",
+    "mint": "HQq4MoNDd7Q6f21aBJGG1QeY9gifUtzsq6x86QNQPyei",
+    "symbol": "Gestalt",
+    "reason": "too bundled: 10.88% held by linked wallets",
+    "clustered_pct": 10.88,
+    "cluster_count": 1
+  },
+  {
+    "t": "2026-11-21T00:57:08+00:00",
+    "agent": "Risk",
+    "level": "warn",
+    "msg": "too bundled: 42.13% held by linked wallets",
+    "mint": "87gzdgUqCLP1jv6d9qoXSeCeMYDRcLekbsRL9vtFpump",
+    "symbol": "amogus",
+    "reason": "too bundled: 42.13% held by linked wallets",
+    "clustered_pct": 42.13,
+    "cluster_count": 3
+  },
+  {
+    "t": "2026-11-21T00:57:11+00:00",
+    "agent": "Risk",
+    "level": "warn",
+    "msg": "too bundled: 29.06% held by linked wallets",
+    "mint": "CUfphqswgDK3VP3FX7CiShVCTdGQneFusYRFViABpump",
+    "symbol": "BTC",
+    "reason": "too bundled: 29.06% held by linked wallets",
+    "clustered_pct": 29.06,
+    "cluster_count": 1
+  },
+  {
+    "t": "2026-11-21T00:57:19+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 started"
+  },
+  {
+    "t": "2026-11-21T00:57:28+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 done in 9227ms: 295 mints, 95 cheap rows, 44 moving"
+  },
+  {
+    "t": "2026-11-21T00:57:31+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "PUMPGIVEN 5m flow pressure 0.559 buyers 111 large-net $-891.75 (9 large selling)",
+    "mint": "97TKE3fZ2FSZsCDeBZ7Q5zE2rWdyZSRAyhegSvrTpump"
+  },
+  {
+    "t": "2026-11-21T00:57:49+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 started"
+  },
+  {
+    "t": "2026-11-21T00:57:59+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 done in 10366ms: 321 mints, 96 cheap rows, 43 moving"
+  },
+  {
+    "t": "2026-11-21T00:58:00+00:00",
+    "agent": "Rug Check",
+    "level": "warn",
+    "msg": "tier 2 failed for Trader: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
+    "mint": "BYKQkHKMWHidNBLQXgt7NX4PLUtJZRYGLWQYkJzPGenX"
+  },
+  {
+    "t": "2026-11-21T00:58:00+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "CLOWDIA 5m flow pressure 0.494 buyers 10 large-net $-131.79 (1 large selling)",
+    "mint": "9TsEyv3njHuUi9h32cV7oByzJqeaamRfATGASRpgpump"
+  },
+  {
+    "t": "2026-11-21T00:58:05+00:00",
+    "agent": "Risk",
+    "level": "warn",
+    "msg": "too bundled: 44.2% held by linked wallets",
+    "mint": "DkHsZ1kjd2Fua8sgKE6PhHhyCdXYscbDVN7mAfiGpump",
+    "symbol": "JENSEN",
+    "reason": "too bundled: 44.2% held by linked wallets",
+    "clustered_pct": 44.2,
+    "cluster_count": 2
   }
 ]
