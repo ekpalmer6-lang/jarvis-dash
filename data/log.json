@@ -1,1106 +1,5 @@
 [
   {
-    "t": "2026-11-21T00:11:00+00:00",
-    "agent": "Rug Check",
-    "level": "warn",
-    "msg": "tier 2 failed for FRIEND: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
-    "mint": "AFgmpGzxLgRJ4PfyY1FPjLUwiCS5z1otvS4T1yWApump"
-  },
-  {
-    "t": "2026-11-21T00:11:02+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "GTA6 5m flow pressure 0.94 buyers 3 large-net $0 (0 large selling)",
-    "mint": "EcZkpWVavwN7H81U17CzC9EqV6FjFESrwjqyW7a2pump"
-  },
-  {
-    "t": "2026-11-21T00:11:02+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "CP 5m flow pressure 0.524 buyers 13 large-net $34.05 (0 large selling)",
-    "mint": "ANtCJ9ShYmcoAXSKwwi8ZfzeUcYJgCGadDCUJp9cAxvi"
-  },
-  {
-    "t": "2026-11-21T00:11:02+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "oskkpu 5m flow pressure None buyers 0 large-net $0 (0 large selling)",
-    "mint": "7QgwrKj3uqCby1FMmvp17qSzTRT1EAEYFQgvvwVapump"
-  },
-  {
-    "t": "2026-11-21T00:11:03+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "35FISH 5m flow pressure 0.602 buyers 17 large-net $-62.28 (2 large selling)",
-    "mint": "AstejbJGKjt2GuAUbcp7zx2C1ECBrLKifS3FEJwGpump"
-  },
-  {
-    "t": "2026-11-21T00:11:16+00:00",
-    "agent": "Risk",
-    "level": "info",
-    "msg": "Do not buy Trader (confidence 68/100). Safety checks: mint/freeze closed, sell route, LP locked; empty-SOL holder check unavailable.",
-    "mint": "BYKQkHKMWHidNBLQXgt7NX4PLUtJZRYGLWQYkJzPGenX",
-    "symbol": "Trader",
-    "confidence": 68,
-    "size_usd": 0.0,
-    "checklist": {
-      "mint": "BYKQkHKMWHidNBLQXgt7NX4PLUtJZRYGLWQYkJzPGenX",
-      "symbol": "Trader",
-      "updated": "2026-11-21T00:11:16+00:00",
-      "confidence": 68,
-      "size_usd": 0.0,
-      "verdict": "Do not buy Trader (confidence 68/100). Safety checks: mint/freeze closed, sell route, LP locked; empty-SOL holder check unavailable.",
-      "scan_verdict": "candidate",
-      "regime": {
-        "risk_off": false,
-        "reason": "risk-on",
-        "sol_chg1h": -0.68
-      },
-      "paused": false,
-      "cost": {
-        "ok": true,
-        "rt_cost_pct": 8.514,
-        "impact_pct": 2.0137,
-        "min_sensible_size": 3.64,
-        "reason": "passes cost gate",
-        "priority_fee": "n/a \u2014 Fomo pays network/priority fees itself",
-        "source": "lite-api.jup.ag"
-      },
-      "notes": [],
-      "checks": [
-        {
-          "id": "safety",
-          "label": "Safety checks",
-          "status": "warn",
-          "value": "mint/freeze closed, sell route, LP locked; empty-SOL holder check unavailable",
-          "pts": 21.0,
-          "max": 25
-        },
-        {
-          "id": "cluster",
-          "label": "Cluster / sniper hold",
-          "status": "warn",
-          "value": "launch block not measured",
-          "pts": 6.0,
-          "max": 15
-        },
-        {
-          "id": "liquidity",
-          "label": "Liquidity depth",
-          "status": "pass",
-          "value": "$90,373",
-          "pts": 12.0,
-          "max": 15
-        },
-        {
-          "id": "pressure",
-          "label": "Buy pressure",
-          "status": "warn",
-          "value": "56% buys in 5m",
-          "pts": 8.25,
-          "max": 15
-        },
-        {
-          "id": "chart",
-          "label": "Chart steadiness",
-          "status": "pass",
-          "value": "-7.8% in 5m, steady",
-          "pts": 10.0,
-          "max": 10
-        },
-        {
-          "id": "caller",
-          "label": "Caller quality / first-call",
-          "status": "warn",
-          "value": "no caller / first-call data",
-          "pts": 5.0,
-          "max": 10
-        },
-        {
-          "id": "cost",
-          "label": "Cost gate",
-          "status": "warn",
-          "value": "RT 8.61%, impact 2.11% (tight)",
-          "pts": 6.0,
-          "max": 10
-        },
-        {
-          "id": "pause",
-          "label": "Trading pause",
-          "status": "pass",
-          "value": "not paused"
-        },
-        {
-          "id": "regime",
-          "label": "Market regime",
-          "status": "pass",
-          "value": "risk-on"
-        },
-        {
-          "id": "organic",
-          "label": "Organic activity",
-          "status": "warn",
-          "value": "empty-SOL holder check unavailable"
-        },
-        {
-          "id": "theme",
-          "label": "Theme leader",
-          "status": "pass",
-          "value": "only mint or cluster leader"
-        },
-        {
-          "id": "buzz",
-          "label": "Buzz sources",
-          "status": "warn",
-          "value": "telegram"
-        },
-        {
-          "id": "entry",
-          "label": "Entry timing",
-          "status": "fail",
-          "value": "entry needs buzz from 2+ independent sources in 30m or chart score >= 60"
-        },
-        {
-          "id": "exit_profile",
-          "label": "Exit profile",
-          "status": "pass",
-          "value": "standard exit: \u221212% stop, TP_HALF +40%, 15m time, 15% trail after +20%"
-        }
-      ],
-      "exit_profile": "standard",
-      "exit_plan": {
-        "profile": "standard",
-        "why": "standard exit: \u221212% stop, TP_HALF +40%, 15m time, 15% trail after +20%"
-      },
-      "chart": {
-        "score": 50,
-        "verdict": "no_data",
-        "timing": "wait",
-        "timing_why": null,
-        "exit_hints": [],
-        "summary": "no chart data",
-        "bars": 0,
-        "tf": "1m",
-        "signals": []
-      }
-    }
-  },
-  {
-    "t": "2026-11-21T00:11:17+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 started"
-  },
-  {
-    "t": "2026-11-21T00:11:33+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 done in 15559ms: 397 mints, 174 cheap rows, 92 moving"
-  },
-  {
-    "t": "2026-11-21T00:11:33+00:00",
-    "agent": "Rug Check",
-    "level": "warn",
-    "msg": "tier 2 failed for ORCHARD: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
-    "mint": "5bbi7M6EVBZSZheXqwaeedNbJfZGpDpGiQu4wng3pump"
-  },
-  {
-    "t": "2026-11-21T00:11:33+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "Lukas 5m flow pressure None buyers 0 large-net $0 (0 large selling)",
-    "mint": "5zuNR7iVFQpXbh1tsYGx1MdxxmmbQvPJtWcgeWXWpump"
-  },
-  {
-    "t": "2026-11-21T00:11:34+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "PETER 5m flow pressure 0.792 buyers 4 large-net $0 (0 large selling)",
-    "mint": "B8F3otP2Dis6o1uqzdYuw6tQ9ozNBXrM8RNsh6U3pump"
-  },
-  {
-    "t": "2026-11-21T00:11:37+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "B&B 5m flow pressure 0.543 buyers 141 large-net $-145.69 (2 large selling)",
-    "mint": "9iNRBbcNh6sMoGSxbe7AdfVUSQm7vDckEVJeDhSCpump"
-  },
-  {
-    "t": "2026-11-21T00:11:47+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 started"
-  },
-  {
-    "t": "2026-11-21T00:12:03+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 done in 15951ms: 396 mints, 174 cheap rows, 93 moving"
-  },
-  {
-    "t": "2026-11-21T00:12:04+00:00",
-    "agent": "Rug Check",
-    "level": "warn",
-    "msg": "tier 2 failed for purr: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
-    "mint": "FmCVFhcy4eoTV2dNvcPXZYgPGXfkAaG5UvZaBnvepump"
-  },
-  {
-    "t": "2026-11-21T00:12:09+00:00",
-    "agent": "Risk",
-    "level": "warn",
-    "msg": "too bundled: 51.14% held by linked wallets",
-    "mint": "DkHsZ1kjd2Fua8sgKE6PhHhyCdXYscbDVN7mAfiGpump",
-    "symbol": "JENSEN",
-    "reason": "too bundled: 51.14% held by linked wallets",
-    "clustered_pct": 51.14,
-    "cluster_count": 2
-  },
-  {
-    "t": "2026-11-21T00:12:17+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 started"
-  },
-  {
-    "t": "2026-11-21T00:12:17+00:00",
-    "agent": "Hype Meter",
-    "level": "info",
-    "msg": "feed refresh started"
-  },
-  {
-    "t": "2026-11-21T00:12:28+00:00",
-    "agent": "Hype Meter",
-    "level": "info",
-    "msg": "telegram: 8/8 channels, 110 mint mentions"
-  },
-  {
-    "t": "2026-11-21T00:12:31+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 done in 13753ms: 395 mints, 172 cheap rows, 93 moving"
-  },
-  {
-    "t": "2026-11-21T00:12:34+00:00",
-    "agent": "Hype Meter",
-    "level": "warn",
-    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/CryptoMoonShots/.rss; backing off 90s"
-  },
-  {
-    "t": "2026-11-21T00:12:38+00:00",
-    "agent": "Hype Meter",
-    "level": "warn",
-    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/SolanaMemeCoins/new/.rss; backing off 90s"
-  },
-  {
-    "t": "2026-11-21T00:12:40+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "purr 5m flow pressure 1.0 buyers 2 large-net $0 (0 large selling)",
-    "mint": "FmCVFhcy4eoTV2dNvcPXZYgPGXfkAaG5UvZaBnvepump"
-  },
-  {
-    "t": "2026-11-21T00:12:41+00:00",
-    "agent": "Hype Meter",
-    "level": "warn",
-    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/solana/new/.rss; backing off 90s"
-  },
-  {
-    "t": "2026-11-21T00:12:41+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "VGD 5m flow pressure 0.054 buyers 8 large-net $0 (0 large selling)",
-    "mint": "91PsdehPntFGxMvnfguRcJXTs378VFb1Y42Uz8cCpump"
-  },
-  {
-    "t": "2026-11-21T00:12:44+00:00",
-    "agent": "Hype Meter",
-    "level": "warn",
-    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/memecoins/new/.rss; backing off 90s"
-  },
-  {
-    "t": "2026-11-21T00:12:46+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "RUDY 5m flow pressure 0.266 buyers 6 large-net $0 (0 large selling)",
-    "mint": "GRMRQSkBGg2Cc8Y9GePNBcJVk49YepWkXUDQBXAMpump"
-  },
-  {
-    "t": "2026-11-21T00:12:47+00:00",
-    "agent": "Hype Meter",
-    "level": "warn",
-    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/CryptoCurrency/new/.rss; backing off 90s"
-  },
-  {
-    "t": "2026-11-21T00:12:50+00:00",
-    "agent": "Hype Meter",
-    "level": "warn",
-    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/pumpfun/new/.rss; backing off 90s"
-  },
-  {
-    "t": "2026-11-21T00:12:50+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 started"
-  },
-  {
-    "t": "2026-11-21T00:12:52+00:00",
-    "agent": "Hype Meter",
-    "level": "warn",
-    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/SatoshiStreetBets/new/.rss; backing off 90s"
-  },
-  {
-    "t": "2026-11-21T00:12:52+00:00",
-    "agent": "Hype Meter",
-    "level": "warn",
-    "msg": "reddit: public RSS/Atom also failed or was rate-limited from this machine; no workaround used. The only legitimate alternative is a Reddit OAuth API app on the user's own Reddit account."
-  },
-  {
-    "t": "2026-11-21T00:12:52+00:00",
-    "agent": "Hype Meter",
-    "level": "warn",
-    "msg": "x: no live X API in feeds.py; optional out/x_raw.jsonl not present"
-  },
-  {
-    "t": "2026-11-21T00:13:03+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 done in 12612ms: 389 mints, 164 cheap rows, 87 moving"
-  },
-  {
-    "t": "2026-11-21T00:13:06+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "GOBBLE 5m flow pressure 0.141 buyers 3 large-net $0 (0 large selling)",
-    "mint": "2U8LKHA7DuvhyocosqpWtqVGH611MFvcFtpKWcx8pump"
-  },
-  {
-    "t": "2026-11-21T00:13:07+00:00",
-    "agent": "Hype Meter",
-    "level": "info",
-    "msg": "watchlist written: 68 mints, 0 under 30s, 0 coordinated, 66 early-vs-trending, 0 with flow"
-  },
-  {
-    "t": "2026-11-21T00:13:10+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "LRS 5m flow pressure 0.533 buyers 3 large-net $0 (0 large selling)",
-    "mint": "7i8AXjBdKGjGpRo4Ex5aDKUaX55xed5Hrgoww1G9pump"
-  },
-  {
-    "t": "2026-11-21T00:13:20+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 started"
-  },
-  {
-    "t": "2026-11-21T00:13:34+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 done in 13554ms: 390 mints, 162 cheap rows, 81 moving"
-  },
-  {
-    "t": "2026-11-21T00:13:34+00:00",
-    "agent": "Rug Check",
-    "level": "warn",
-    "msg": "tier 2 failed for titcoin: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
-    "mint": "CbWVRB1moXi331kpoj9ypvj4517Bn7Sbe6qVn2bFpump"
-  },
-  {
-    "t": "2026-11-21T00:13:34+00:00",
-    "agent": "Rug Check",
-    "level": "warn",
-    "msg": "tier 2 failed for HMT: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
-    "mint": "7H3RmBYCr8beZ6FfWo81G4PzDTZwLv6o2mUKCPSGpump"
-  },
-  {
-    "t": "2026-11-21T00:13:35+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "HUSSHAO 5m flow pressure 0.0 buyers 0 large-net $0 (0 large selling)",
-    "mint": "4ArTjoWetk8TnEwXkHyHq2x2FYY2wFCcPXK1SxVwpump"
-  },
-  {
-    "t": "2026-11-21T00:13:35+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "FRIEND 5m flow pressure 1.0 buyers 1 large-net $0 (0 large selling)",
-    "mint": "AFgmpGzxLgRJ4PfyY1FPjLUwiCS5z1otvS4T1yWApump"
-  },
-  {
-    "t": "2026-11-21T00:13:38+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "B&B 5m flow pressure 0.524 buyers 128 large-net $-8.32 (6 large selling)",
-    "mint": "9iNRBbcNh6sMoGSxbe7AdfVUSQm7vDckEVJeDhSCpump"
-  },
-  {
-    "t": "2026-11-21T00:13:39+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "LOOSY 5m flow pressure 0.334 buyers 53 large-net $-730.36 (3 large selling)",
-    "mint": "HF2RBPrfNBk9TxggL2cYZFEKSgirzh5HKCngLENTpump"
-  },
-  {
-    "t": "2026-11-21T00:14:00+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 started"
-  },
-  {
-    "t": "2026-11-21T00:14:12+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 done in 12406ms: 383 mints, 161 cheap rows, 80 moving"
-  },
-  {
-    "t": "2026-11-21T00:14:12+00:00",
-    "agent": "Rug Check",
-    "level": "warn",
-    "msg": "tier 2 failed for purr: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
-    "mint": "FmCVFhcy4eoTV2dNvcPXZYgPGXfkAaG5UvZaBnvepump"
-  },
-  {
-    "t": "2026-11-21T00:14:12+00:00",
-    "agent": "Rug Check",
-    "level": "warn",
-    "msg": "tier 2 failed for BAGWORK: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
-    "mint": "7LB7Jx5sEqwLSpsQ9k9iw1JxjpRAqAK57NdFEF1epump"
-  },
-  {
-    "t": "2026-11-21T00:14:13+00:00",
-    "agent": "Rug Check",
-    "level": "warn",
-    "msg": "tier 2 failed for ORCHARD: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
-    "mint": "5bbi7M6EVBZSZheXqwaeedNbJfZGpDpGiQu4wng3pump"
-  },
-  {
-    "t": "2026-11-21T00:14:13+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "AURA 5m flow pressure 1.0 buyers 1 large-net $0 (0 large selling)",
-    "mint": "Gj6j7EJEoEzyc4sk8yhjm5UyzzSwcPygZ6ZbnPhkWKVA"
-  },
-  {
-    "t": "2026-11-21T00:14:13+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "HMT 5m flow pressure 0.004 buyers 1 large-net $-271.63 (1 large selling)",
-    "mint": "7H3RmBYCr8beZ6FfWo81G4PzDTZwLv6o2mUKCPSGpump"
-  },
-  {
-    "t": "2026-11-21T00:14:13+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "35FISH 5m flow pressure 0.0 buyers 0 large-net $0 (0 large selling)",
-    "mint": "AstejbJGKjt2GuAUbcp7zx2C1ECBrLKifS3FEJwGpump"
-  },
-  {
-    "t": "2026-11-21T00:14:14+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "MAPLY 5m flow pressure 0.633 buyers 22 large-net $-1.29 (1 large selling)",
-    "mint": "vqKibCWAvaD93G7JfjmxavmmSzVmuPVwGjDg9Yppump"
-  },
-  {
-    "t": "2026-11-21T00:14:18+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "chud 5m flow pressure 1.0 buyers 2 large-net $0 (0 large selling)",
-    "mint": "EV7J2QaPXPytSkM1LD9GPRkgAbmSEr9R3kYiXBzbpump"
-  },
-  {
-    "t": "2026-11-21T00:14:18+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "PATRICK 5m flow pressure 0.536 buyers 119 large-net $-5.57 (6 large selling)",
-    "mint": "8mnJZnxaNLqVwkaWWGH7dKmoEzyYzGJx5pHaCp7spump"
-  },
-  {
-    "t": "2026-11-21T00:14:18+00:00",
-    "agent": "Risk",
-    "level": "warn",
-    "msg": "too bundled: 49.64% held by linked wallets",
-    "mint": "DkHsZ1kjd2Fua8sgKE6PhHhyCdXYscbDVN7mAfiGpump",
-    "symbol": "JENSEN",
-    "reason": "too bundled: 49.64% held by linked wallets",
-    "clustered_pct": 49.64,
-    "cluster_count": 2
-  },
-  {
-    "t": "2026-11-21T00:14:35+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 started"
-  },
-  {
-    "t": "2026-11-21T00:14:49+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 done in 14684ms: 342 mints, 161 cheap rows, 80 moving"
-  },
-  {
-    "t": "2026-11-21T00:14:50+00:00",
-    "agent": "Rug Check",
-    "level": "warn",
-    "msg": "tier 2 failed for patcat: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
-    "mint": "nZKF6wNzETxQbZX9W7uSqiFKeGtA89PZdZiELABpump"
-  },
-  {
-    "t": "2026-11-21T00:14:50+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "purr 5m flow pressure 0.669 buyers 2 large-net $0 (0 large selling)",
-    "mint": "FmCVFhcy4eoTV2dNvcPXZYgPGXfkAaG5UvZaBnvepump"
-  },
-  {
-    "t": "2026-11-21T00:14:51+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "Hackinu 5m flow pressure 0.516 buyers 13 large-net $-21.46 (1 large selling)",
-    "mint": "HqvKnBRDdjUwec1x3uhoLN5FwzdhNvBa3Je5aZWCpump"
-  },
-  {
-    "t": "2026-11-21T00:14:51+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "Hackinu 5m flow pressure 0.5 buyers 7 large-net $-4.28 (1 large selling)",
-    "mint": "9mnpM34HYm9qfraVt29YpziApb85uzNb6i4bUUXdpump"
-  },
-  {
-    "t": "2026-11-21T00:14:51+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "Forecast 5m flow pressure 0.688 buyers 15 large-net $-0.0 (1 large selling)",
-    "mint": "AneCbt9W8ziRC5qd8yeUT3dk14K4BcWnKzruD2eSpump"
-  },
-  {
-    "t": "2026-11-21T00:14:51+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "titcoin 5m flow pressure 0.5 buyers 5 large-net $-0.21 (1 large selling)",
-    "mint": "CbWVRB1moXi331kpoj9ypvj4517Bn7Sbe6qVn2bFpump"
-  },
-  {
-    "t": "2026-11-21T00:15:05+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 started"
-  },
-  {
-    "t": "2026-11-21T00:15:22+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 done in 17557ms: 376 mints, 169 cheap rows, 77 moving"
-  },
-  {
-    "t": "2026-11-21T00:15:22+00:00",
-    "agent": "Rug Check",
-    "level": "warn",
-    "msg": "tier 2 failed for LOOSY: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
-    "mint": "HF2RBPrfNBk9TxggL2cYZFEKSgirzh5HKCngLENTpump"
-  },
-  {
-    "t": "2026-11-21T00:15:23+00:00",
-    "agent": "Rug Check",
-    "level": "warn",
-    "msg": "tier 2 failed for PETER: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
-    "mint": "B8F3otP2Dis6o1uqzdYuw6tQ9ozNBXrM8RNsh6U3pump"
-  },
-  {
-    "t": "2026-11-21T00:15:26+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "patcat 5m flow pressure 0.004 buyers 1 large-net $0 (0 large selling)",
-    "mint": "nZKF6wNzETxQbZX9W7uSqiFKeGtA89PZdZiELABpump"
-  },
-  {
-    "t": "2026-11-21T00:15:35+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 started"
-  },
-  {
-    "t": "2026-11-21T00:15:49+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 done in 13949ms: 344 mints, 161 cheap rows, 76 moving"
-  },
-  {
-    "t": "2026-11-21T00:15:49+00:00",
-    "agent": "Rug Check",
-    "level": "warn",
-    "msg": "tier 2 failed for PETER: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
-    "mint": "B8F3otP2Dis6o1uqzdYuw6tQ9ozNBXrM8RNsh6U3pump"
-  },
-  {
-    "t": "2026-11-21T00:15:50+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "HMT 5m flow pressure 0.004 buyers 1 large-net $-271.63 (1 large selling)",
-    "mint": "7H3RmBYCr8beZ6FfWo81G4PzDTZwLv6o2mUKCPSGpump"
-  },
-  {
-    "t": "2026-11-21T00:16:05+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 started"
-  },
-  {
-    "t": "2026-11-21T00:16:18+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 done in 12312ms: 378 mints, 168 cheap rows, 71 moving"
-  },
-  {
-    "t": "2026-11-21T00:16:18+00:00",
-    "agent": "Rug Check",
-    "level": "warn",
-    "msg": "tier 2 failed for ABYSS: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
-    "mint": "V8NyjwWvBts617wFconoju5YAgWbyHKFzzoJt1Cpump"
-  },
-  {
-    "t": "2026-11-21T00:16:19+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "REDHULK 5m flow pressure 1.0 buyers 4 large-net $0 (0 large selling)",
-    "mint": "DEReyNunFTVSPfWwRSqmXU6HfttRfcaCJ1J7vQStpump"
-  },
-  {
-    "t": "2026-11-21T00:16:19+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "PETER 5m flow pressure 0.0 buyers 0 large-net $0 (0 large selling)",
-    "mint": "B8F3otP2Dis6o1uqzdYuw6tQ9ozNBXrM8RNsh6U3pump"
-  },
-  {
-    "t": "2026-11-21T00:16:19+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "titcoin 5m flow pressure None buyers 0 large-net $0 (0 large selling)",
-    "mint": "FHQWYFXNJpCQxpgW9R8QSDSNA7wx346EKesnFXVG99Nu"
-  },
-  {
-    "t": "2026-11-21T00:16:19+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "MARKET 5m flow pressure None buyers 0 large-net $0 (0 large selling)",
-    "mint": "HtgTgo9FU3Ns4ZcSKp9UsNkKEK5C4udHoRDPqUF1pump"
-  },
-  {
-    "t": "2026-11-21T00:16:20+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "GTA67 5m flow pressure 0.528 buyers 7 large-net $177.53 (1 large selling)",
-    "mint": "4RoobjTZG7UCSSoctPgY52FRioa5uKNWq3ChJYcZjyoQ"
-  },
-  {
-    "t": "2026-11-21T00:16:21+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "Turkey 5m flow pressure 0.498 buyers 63 large-net $-193.46 (2 large selling)",
-    "mint": "aohZ7dGBnXiuRe6sDGDQgBEAawocutbZzj6tPtFpump"
-  },
-  {
-    "t": "2026-11-21T00:16:22+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "SNAP 5m flow pressure 0.0 buyers 0 large-net $0 (0 large selling)",
-    "mint": "4PbdtkHctd8DndVm6QkVa5aQwDjYv2dKXUitzSH4pump"
-  },
-  {
-    "t": "2026-11-21T00:16:25+00:00",
-    "agent": "Risk",
-    "level": "warn",
-    "msg": "too bundled: 49.64% held by linked wallets",
-    "mint": "DkHsZ1kjd2Fua8sgKE6PhHhyCdXYscbDVN7mAfiGpump",
-    "symbol": "JENSEN",
-    "reason": "too bundled: 49.64% held by linked wallets",
-    "clustered_pct": 49.64,
-    "cluster_count": 2
-  },
-  {
-    "t": "2026-11-21T00:16:35+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 started"
-  },
-  {
-    "t": "2026-11-21T00:16:51+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 done in 15242ms: 370 mints, 165 cheap rows, 73 moving"
-  },
-  {
-    "t": "2026-11-21T00:16:51+00:00",
-    "agent": "Rug Check",
-    "level": "warn",
-    "msg": "tier 2 failed for RUDY: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
-    "mint": "GRMRQSkBGg2Cc8Y9GePNBcJVk49YepWkXUDQBXAMpump"
-  },
-  {
-    "t": "2026-11-21T00:16:52+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "titcoin 5m flow pressure None buyers 0 large-net $0 (0 large selling)",
-    "mint": "CbWVRB1moXi331kpoj9ypvj4517Bn7Sbe6qVn2bFpump"
-  },
-  {
-    "t": "2026-11-21T00:16:53+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "Hackinu 5m flow pressure 0.0 buyers 0 large-net $0 (0 large selling)",
-    "mint": "HqvKnBRDdjUwec1x3uhoLN5FwzdhNvBa3Je5aZWCpump"
-  },
-  {
-    "t": "2026-11-21T00:16:53+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "PPW 5m flow pressure 0.472 buyers 81 large-net $86.92 (5 large selling)",
-    "mint": "3YPczdaNUJKuGtrBTyoXJeL85hRDz2qKSR9sC6vzpump"
-  },
-  {
-    "t": "2026-11-21T00:17:05+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 started"
-  },
-  {
-    "t": "2026-11-21T00:17:22+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 done in 16670ms: 388 mints, 167 cheap rows, 77 moving"
-  },
-  {
-    "t": "2026-11-21T00:17:22+00:00",
-    "agent": "Rug Check",
-    "level": "warn",
-    "msg": "tier 2 failed for SBS: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
-    "mint": "4mE8dPH1RTqQBT5EPim5Ubt2v2wXZ9zgEDDWmL1o1EYu"
-  },
-  {
-    "t": "2026-11-21T00:17:23+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "Mine 5m flow pressure None buyers 0 large-net $0 (0 large selling)",
-    "mint": "4vnKGoaES7C29bcJrF6HfmazDLf5wEei4kTidizzpump"
-  },
-  {
-    "t": "2026-11-21T00:17:23+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "BRKNG  5m flow pressure 0.5 buyers 5 large-net $0 (0 large selling)",
-    "mint": "CnTMjWRaBSCSSdYZitqoSZGCr5fyizau1Z9eiSfrpump"
-  },
-  {
-    "t": "2026-11-21T00:17:24+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "HMT 5m flow pressure 0.0 buyers 0 large-net $-271.63 (1 large selling)",
-    "mint": "7H3RmBYCr8beZ6FfWo81G4PzDTZwLv6o2mUKCPSGpump"
-  },
-  {
-    "t": "2026-11-21T00:17:27+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "Trader 5m flow pressure 0.455 buyers 68 large-net $-1213.85 (3 large selling)",
-    "mint": "BYKQkHKMWHidNBLQXgt7NX4PLUtJZRYGLWQYkJzPGenX"
-  },
-  {
-    "t": "2026-11-21T00:17:28+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "patcat 5m flow pressure 0.0 buyers 0 large-net $0 (0 large selling)",
-    "mint": "nZKF6wNzETxQbZX9W7uSqiFKeGtA89PZdZiELABpump"
-  },
-  {
-    "t": "2026-11-21T00:17:35+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 started"
-  },
-  {
-    "t": "2026-11-21T00:17:35+00:00",
-    "agent": "Hype Meter",
-    "level": "info",
-    "msg": "feed refresh started"
-  },
-  {
-    "t": "2026-11-21T00:17:46+00:00",
-    "agent": "Hype Meter",
-    "level": "info",
-    "msg": "telegram: 8/8 channels, 110 mint mentions"
-  },
-  {
-    "t": "2026-11-21T00:17:49+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 done in 13722ms: 378 mints, 165 cheap rows, 74 moving"
-  },
-  {
-    "t": "2026-11-21T00:17:52+00:00",
-    "agent": "Hype Meter",
-    "level": "warn",
-    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/CryptoMoonShots/.rss; backing off 90s"
-  },
-  {
-    "t": "2026-11-21T00:17:55+00:00",
-    "agent": "Hype Meter",
-    "level": "warn",
-    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/SolanaMemeCoins/new/.rss; backing off 90s"
-  },
-  {
-    "t": "2026-11-21T00:17:58+00:00",
-    "agent": "Hype Meter",
-    "level": "warn",
-    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/solana/new/.rss; backing off 90s"
-  },
-  {
-    "t": "2026-11-21T00:17:58+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "CAP 5m flow pressure 1.0 buyers 13 large-net $0 (0 large selling)",
-    "mint": "Dh853LpfwZrAhm5wv3Mkn2Btd5HhykHmybxQddxfpump"
-  },
-  {
-    "t": "2026-11-21T00:17:59+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "MAPLY 5m flow pressure 0.561 buyers 24 large-net $-1.29 (1 large selling)",
-    "mint": "vqKibCWAvaD93G7JfjmxavmmSzVmuPVwGjDg9Yppump"
-  },
-  {
-    "t": "2026-11-21T00:18:01+00:00",
-    "agent": "Hype Meter",
-    "level": "warn",
-    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/memecoins/new/.rss; backing off 90s"
-  },
-  {
-    "t": "2026-11-21T00:18:02+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "PATRICK 5m flow pressure 0.51 buyers 117 large-net $108.26 (7 large selling)",
-    "mint": "8mnJZnxaNLqVwkaWWGH7dKmoEzyYzGJx5pHaCp7spump"
-  },
-  {
-    "t": "2026-11-21T00:18:03+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "Turkey 5m flow pressure 0.243 buyers 13 large-net $11.79 (0 large selling)",
-    "mint": "aohZ7dGBnXiuRe6sDGDQgBEAawocutbZzj6tPtFpump"
-  },
-  {
-    "t": "2026-11-21T00:18:07+00:00",
-    "agent": "Hype Meter",
-    "level": "warn",
-    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/CryptoCurrency/.rss; backing off 90s"
-  },
-  {
-    "t": "2026-11-21T00:18:10+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 started"
-  },
-  {
-    "t": "2026-11-21T00:18:10+00:00",
-    "agent": "Hype Meter",
-    "level": "warn",
-    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/pumpfun/new/.rss; backing off 90s"
-  },
-  {
-    "t": "2026-11-21T00:18:13+00:00",
-    "agent": "Hype Meter",
-    "level": "warn",
-    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/SatoshiStreetBets/new/.rss; backing off 90s"
-  },
-  {
-    "t": "2026-11-21T00:18:13+00:00",
-    "agent": "Hype Meter",
-    "level": "warn",
-    "msg": "reddit: public RSS/Atom also failed or was rate-limited from this machine; no workaround used. The only legitimate alternative is a Reddit OAuth API app on the user's own Reddit account."
-  },
-  {
-    "t": "2026-11-21T00:18:13+00:00",
-    "agent": "Hype Meter",
-    "level": "warn",
-    "msg": "x: no live X API in feeds.py; optional out/x_raw.jsonl not present"
-  },
-  {
-    "t": "2026-11-21T00:18:19+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "Trader 5m flow: 170 buys / 130 sells, pressure 0.434, 98 unique buyers, large-wallet net $-4341.7",
-    "mint": "BYKQkHKMWHidNBLQXgt7NX4PLUtJZRYGLWQYkJzPGenX"
-  },
-  {
-    "t": "2026-11-21T00:18:21+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 done in 10908ms: 375 mints, 165 cheap rows, 80 moving"
-  },
-  {
-    "t": "2026-11-21T00:18:21+00:00",
-    "agent": "Rug Check",
-    "level": "warn",
-    "msg": "tier 2 failed for FARMED: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
-    "mint": "9Tuozzb5qK5mEqDEFQZWGhM6x37y1QHAffXbpXksPSgz"
-  },
-  {
-    "t": "2026-11-21T00:18:28+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "Singularity 5m flow: 42 buys / 45 sells, pressure 0.356, 30 unique buyers, large-wallet net $-529.4",
-    "mint": "7R4MP6VX7n3RMNhL9zsk5Zu5ibZvwq8npUYnRq7epump"
-  },
-  {
-    "t": "2026-11-21T00:18:28+00:00",
-    "agent": "Hype Meter",
-    "level": "info",
-    "msg": "watchlist written: 68 mints, 0 under 30s, 0 coordinated, 65 early-vs-trending, 2 with flow"
-  },
-  {
-    "t": "2026-11-21T00:18:31+00:00",
-    "agent": "Risk",
-    "level": "warn",
-    "msg": "too bundled: 48.43% held by linked wallets",
-    "mint": "DkHsZ1kjd2Fua8sgKE6PhHhyCdXYscbDVN7mAfiGpump",
-    "symbol": "JENSEN",
-    "reason": "too bundled: 48.43% held by linked wallets",
-    "clustered_pct": 48.43,
-    "cluster_count": 2
-  },
-  {
-    "t": "2026-11-21T00:18:40+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 started"
-  },
-  {
-    "t": "2026-11-21T00:18:51+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 done in 11019ms: 387 mints, 165 cheap rows, 76 moving"
-  },
-  {
-    "t": "2026-11-21T00:18:52+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "Hackinu 5m flow pressure None buyers 0 large-net $0 (0 large selling)",
-    "mint": "9mnpM34HYm9qfraVt29YpziApb85uzNb6i4bUUXdpump"
-  },
-  {
-    "t": "2026-11-21T00:18:52+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "Hackinu 5m flow pressure 0.0 buyers 0 large-net $0 (0 large selling)",
-    "mint": "HqvKnBRDdjUwec1x3uhoLN5FwzdhNvBa3Je5aZWCpump"
-  },
-  {
-    "t": "2026-11-21T00:18:52+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "DLD 5m flow pressure None buyers 0 large-net $0 (0 large selling)",
-    "mint": "FuqmadKZw8yY9YZ84qaBU1Ww1Pq8wnaU38Su33sLpump"
-  },
-  {
-    "t": "2026-11-21T00:19:10+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 started"
-  },
-  {
-    "t": "2026-11-21T00:19:21+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 done in 10955ms: 371 mints, 163 cheap rows, 79 moving"
-  },
-  {
-    "t": "2026-11-21T00:19:21+00:00",
-    "agent": "Rug Check",
-    "level": "warn",
-    "msg": "tier 2 failed for titcoin: [Errno 2] No such file or directory: '/workspace/memescan/state/status.json.tmp' -> '/workspace/memescan/state/status.json'",
-    "mint": "CbWVRB1moXi331kpoj9ypvj4517Bn7Sbe6qVn2bFpump"
-  },
-  {
-    "t": "2026-11-21T00:19:22+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "BUTTPILL 5m flow pressure 0.686 buyers 2 large-net $0 (0 large selling)",
-    "mint": "GqBfYNHzgA1uquUrYrsS7BehydxMQAroFpUSA6EfpXgs"
-  },
-  {
-    "t": "2026-11-21T00:19:22+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "LUCIA 5m flow pressure 0.473 buyers 4 large-net $0.06 (0 large selling)",
-    "mint": "G7eZuQHk7Gb7rjaF67Bvgdn66wn6eQ2fijCV7CZypump"
-  },
-  {
-    "t": "2026-11-21T00:19:23+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "BRKNG  5m flow pressure 0.0 buyers 0 large-net $0 (0 large selling)",
-    "mint": "CnTMjWRaBSCSSdYZitqoSZGCr5fyizau1Z9eiSfrpump"
-  },
-  {
-    "t": "2026-11-21T00:19:23+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "35FISH 5m flow pressure 0.0 buyers 0 large-net $0 (0 large selling)",
-    "mint": "AstejbJGKjt2GuAUbcp7zx2C1ECBrLKifS3FEJwGpump"
-  },
-  {
-    "t": "2026-11-21T00:19:23+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "Vickiisick 5m flow pressure 0.51 buyers 16 large-net $-61.81 (1 large selling)",
-    "mint": "487dK5TN8kXyxYrwQQSX7Sf8XZLvdCBaiQuctzRQpump"
-  },
-  {
-    "t": "2026-11-21T00:19:27+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "Trader 5m flow pressure 0.407 buyers 100 large-net $-4181.58 (8 large selling)",
-    "mint": "BYKQkHKMWHidNBLQXgt7NX4PLUtJZRYGLWQYkJzPGenX"
-  },
-  {
-    "t": "2026-11-21T00:19:27+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "patcat 5m flow pressure 0.0 buyers 0 large-net $0 (0 large selling)",
-    "mint": "nZKF6wNzETxQbZX9W7uSqiFKeGtA89PZdZiELABpump"
-  },
-  {
-    "t": "2026-11-21T00:19:27+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "enu 5m flow pressure 0.419 buyers 8 large-net $5.99 (0 large selling)",
-    "mint": "9msLfYfXBrSbrApCZAPuPMCNmPqNtEL1VPKh1AEYpump"
-  },
-  {
-    "t": "2026-11-21T00:24:13+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 started"
-  },
-  {
-    "t": "2026-11-21T00:24:13+00:00",
-    "agent": "Hype Meter",
-    "level": "info",
-    "msg": "feed refresh started"
-  },
-  {
-    "t": "2026-11-21T00:24:23+00:00",
-    "agent": "Hype Meter",
-    "level": "info",
-    "msg": "telegram: 8/8 channels, 110 mint mentions"
-  },
-  {
-    "t": "2026-11-21T00:24:32+00:00",
-    "agent": "Hype Meter",
-    "level": "warn",
-    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/CryptoMoonShots/.rss; backing off 90s"
-  },
-  {
     "t": "2026-11-21T00:24:35+00:00",
     "agent": "Scanner",
     "level": "info",
@@ -16075,5 +14974,1043 @@
     "agent": "Hype Meter",
     "level": "warn",
     "msg": "reddit: HTTP 429 on https://www.reddit.com/r/pumpfun/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-21T02:48:24+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/SatoshiStreetBets/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-21T02:48:24+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: public RSS/Atom also failed or was rate-limited from this machine; no workaround used. The only legitimate alternative is a Reddit OAuth API app on the user's own Reddit account."
+  },
+  {
+    "t": "2026-11-21T02:48:24+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "x: no live X API in feeds.py; optional out/x_raw.jsonl not present"
+  },
+  {
+    "t": "2026-11-21T02:48:27+00:00",
+    "agent": "Executor",
+    "level": "info",
+    "msg": "routine check: 0 open, 0 exit req, 0 rug alerts, 1 buy-ready (preflight ok)"
+  },
+  {
+    "t": "2026-11-21T02:48:28+00:00",
+    "agent": "Paper",
+    "level": "info",
+    "msg": "[PAPER-LOOP] grad_pullback: skip 5kqi4k cash (need $9.75, have $4.57)"
+  },
+  {
+    "t": "2026-11-21T02:48:39+00:00",
+    "agent": "Hype Meter",
+    "level": "info",
+    "msg": "watchlist written: 69 mints, 0 under 30s, 0 coordinated, 68 early-vs-trending, 0 with flow"
+  },
+  {
+    "t": "2026-11-21T02:48:43+00:00",
+    "agent": "Paper",
+    "level": "info",
+    "msg": "[PAPER-LOOP] scalp: SELL 60% BTC: lock-in +20.5% sell 60% ($3.28)"
+  },
+  {
+    "t": "2026-11-21T02:48:50+00:00",
+    "agent": "Risk",
+    "level": "info",
+    "msg": "styles: 0 scalp(s); risk shot CoT",
+    "floor_usd": 9.75
+  },
+  {
+    "t": "2026-11-21T02:48:51+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 started"
+  },
+  {
+    "t": "2026-11-21T02:48:55.669636+00:00",
+    "kind": "live_skip",
+    "mints": [
+      "5kqi4kDq56H9UfHq14jXtmy189zpyxaYdXCQ4qHvDtHW"
+    ],
+    "why": "CoT risk_shot conf 74 came from 2 trades (100% buys); 1h vol $277, dead pool; written by pre-restart scanloop"
+  },
+  {
+    "t": "2026-11-21T02:48:58+00:00",
+    "agent": "Paper",
+    "level": "info",
+    "msg": "[PAPER-LOOP] grad_pullback: skip 5kqi4k cash (need $9.75, have $4.57)"
+  },
+  {
+    "t": "2026-11-21T02:49:09+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 done in 17963ms: 306 mints, 118 cheap rows, 65 moving"
+  },
+  {
+    "t": "2026-11-21T02:49:11+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "COLBY 5m flow pressure 0.625 buyers 12 large-net $84.7 (1 large selling)",
+    "mint": "AHzmFevbwNwkGUxJHKf4131bU5rHEgaDC9AQwREDpump"
+  },
+  {
+    "t": "2026-11-21T02:49:11+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "CYAT 5m flow pressure 0.504 buyers 24 large-net $-23.06 (1 large selling)",
+    "mint": "FNYUuE6e5c1DCHR7RPfDPCvuAwN6yFu9NRWzDAehpump"
+  },
+  {
+    "t": "2026-11-21T02:49:14+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "SI 5m flow pressure 0.0 buyers 1 large-net $-202.83 (1 large selling)",
+    "mint": "55V5dtTL4pmH35qWUuHWthJo2jXaCuVwa7TDze7qpump"
+  },
+  {
+    "t": "2026-11-21T02:49:16+00:00",
+    "agent": "Risk",
+    "level": "info",
+    "msg": "too bundled: 13.01% held by linked wallets",
+    "mint": "GwRU4wwh6A9njT2QPDHtmxBrQnkVogBBLdU7eAXqpump",
+    "symbol": "SBS",
+    "reason": "too bundled: 13.01% held by linked wallets",
+    "clustered_pct": 13.01,
+    "cluster_count": 1
+  },
+  {
+    "t": "2026-11-21T02:49:16+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "Trader 5m flow pressure 0.734 buyers 39 large-net $203.02 (0 large selling)",
+    "mint": "BYKQkHKMWHidNBLQXgt7NX4PLUtJZRYGLWQYkJzPGenX"
+  },
+  {
+    "t": "2026-11-21T02:49:16+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "SBS 5m flow pressure 0.461 buyers 73 large-net $-323.72 (3 large selling)",
+    "mint": "4mE8dPH1RTqQBT5EPim5Ubt2v2wXZ9zgEDDWmL1o1EYu"
+  },
+  {
+    "t": "2026-11-21T02:49:28+00:00",
+    "agent": "Risk",
+    "level": "info",
+    "msg": "styles: 0 scalp(s); risk shot CoT",
+    "floor_usd": 9.75
+  },
+  {
+    "t": "2026-11-21T02:49:28+00:00",
+    "agent": "Paper",
+    "level": "info",
+    "msg": "[PAPER-LOOP] grad_pullback: skip 5kqi4k cash (need $9.75, have $4.57)"
+  },
+  {
+    "t": "2026-11-21T02:49:29+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 started"
+  },
+  {
+    "t": "2026-11-21T02:49:40+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 done in 11632ms: 327 mints, 123 cheap rows, 68 moving"
+  },
+  {
+    "t": "2026-11-21T02:49:43+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "BOOM 5m flow pressure 0.5 buyers 10 large-net $-358.65 (2 large selling)",
+    "mint": "2wSwLqJF2o5sRsPW1HntojpH96Tp8YFfBbdwojs3pump"
+  },
+  {
+    "t": "2026-11-21T02:49:43+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "STARGING 5m flow pressure 0.669 buyers 13 large-net $262.33 (1 large selling)",
+    "mint": "A9w8tkLCx8AJJYYAVsTRt5eCUqmQUE6nvRTtVAzGpump"
+  },
+  {
+    "t": "2026-11-21T02:49:43+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "Hooman 5m flow pressure 0.5 buyers 1 large-net $0.08 (0 large selling)",
+    "mint": "6ai7bpWuMyWBZhJT26QHjZpQLZRpXeR5m5KJMFjXpump"
+  },
+  {
+    "t": "2026-11-21T02:49:46+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "SPONGEBOB 5m flow pressure 0.538 buyers 111 large-net $-335.12 (1 large selling)",
+    "mint": "7WCR1tjR5XHYn5xX7d6rXPh1B8RrBkLnJnPwN7bxpump"
+  },
+  {
+    "t": "2026-11-21T02:49:46+00:00",
+    "agent": "Risk",
+    "level": "info",
+    "msg": "too bundled: 13.61% held by linked wallets",
+    "mint": "7WCR1tjR5XHYn5xX7d6rXPh1B8RrBkLnJnPwN7bxpump",
+    "symbol": "SPONGEBOB",
+    "reason": "too bundled: 13.61% held by linked wallets",
+    "clustered_pct": 13.61,
+    "cluster_count": 1
+  },
+  {
+    "t": "2026-11-21T02:49:58+00:00",
+    "agent": "Paper",
+    "level": "info",
+    "msg": "[PAPER-LOOP] grad_pullback: skip 5kqi4k cash (need $9.75, have $4.57)"
+  },
+  {
+    "t": "2026-11-21T02:50:10+00:00",
+    "agent": "Risk",
+    "level": "info",
+    "msg": "styles: 0 scalp(s); risk shot CoT",
+    "floor_usd": 9.75
+  },
+  {
+    "t": "2026-11-21T02:50:11+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 started"
+  },
+  {
+    "t": "2026-11-21T02:50:18+00:00",
+    "agent": "Paper",
+    "level": "info",
+    "msg": "[PAPER-LOOP] scalp: SELL 100% CoT: time stop 20m ($4.58)"
+  },
+  {
+    "t": "2026-11-21T02:50:24+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 done in 13124ms: 324 mints, 128 cheap rows, 70 moving"
+  },
+  {
+    "t": "2026-11-21T02:50:25+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "GYAT 5m flow pressure 0.5 buyers 12 large-net $-626.02 (2 large selling)",
+    "mint": "87hXFHwpRTPRtJ4SJZeDGiRzWEdG8CDRTPQV6YxVpump"
+  },
+  {
+    "t": "2026-11-21T02:50:26+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "HACK 5m flow pressure 1.0 buyers 1 large-net $0 (0 large selling)",
+    "mint": "3vgF2Wi91JonVSHLT1hz1QhNvzUVcsmSK34sciLHpump"
+  },
+  {
+    "t": "2026-11-21T02:50:26+00:00",
+    "agent": "Risk",
+    "level": "warn",
+    "msg": "snipers still hold 19.08% of supply",
+    "mint": "GQz8FuVzKoJrn2mu9VxLY2uUK672U9GUsvEXfcropump",
+    "symbol": "SOLRAIDERS",
+    "still_holding": 19.08,
+    "sniper_wallets": 14
+  },
+  {
+    "t": "2026-11-21T02:50:26+00:00",
+    "agent": "Risk",
+    "level": "warn",
+    "msg": "launch wallets still hold 19.08% of supply",
+    "mint": "GQz8FuVzKoJrn2mu9VxLY2uUK672U9GUsvEXfcropump",
+    "symbol": "SOLRAIDERS",
+    "launch_wallets_still_holding_pct": 19.08
+  },
+  {
+    "t": "2026-11-21T02:50:27+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "GREG 5m flow pressure 0.514 buyers 5 large-net $-2.68 (1 large selling)",
+    "mint": "4a4Txx3h75wzjKzFMFDf8G3sYCAJJGYkr2tLeHMq4PQv"
+  },
+  {
+    "t": "2026-11-21T02:50:27+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "FBI 5m flow pressure 0.542 buyers 24 large-net $52.62 (1 large selling)",
+    "mint": "FiopJaLzUq6qf2CxXou8ShWTDzcjjdA7gLL4MebTpump"
+  },
+  {
+    "t": "2026-11-21T02:50:28+00:00",
+    "agent": "Risk",
+    "level": "info",
+    "msg": "too bundled: 10.57% held by linked wallets",
+    "mint": "GQz8FuVzKoJrn2mu9VxLY2uUK672U9GUsvEXfcropump",
+    "symbol": "SOLRAIDERS",
+    "reason": "too bundled: 10.57% held by linked wallets",
+    "clustered_pct": 10.57,
+    "cluster_count": 1
+  },
+  {
+    "t": "2026-11-21T02:50:28+00:00",
+    "agent": "Paper",
+    "level": "info",
+    "msg": "[PAPER-LOOP] grad_pullback: skip 5kqi4k cash (need $9.75, have $4.57)"
+  },
+  {
+    "t": "2026-11-21T02:50:29+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "Cyber 5m flow pressure 0.385 buyers 19 large-net $-22.29 (1 large selling)",
+    "mint": "J92ywrF6yWMsnKVi8XbK96eY56zPERzTn1cVfAbdpump"
+  },
+  {
+    "t": "2026-11-21T02:50:30+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "JENSEN 5m flow pressure 0.589 buyers 97 large-net $405.61 (3 large selling)",
+    "mint": "DkHsZ1kjd2Fua8sgKE6PhHhyCdXYscbDVN7mAfiGpump"
+  },
+  {
+    "t": "2026-11-21T02:50:30+00:00",
+    "agent": "Risk",
+    "level": "warn",
+    "msg": "too bundled: 44.2% held by linked wallets",
+    "mint": "DkHsZ1kjd2Fua8sgKE6PhHhyCdXYscbDVN7mAfiGpump",
+    "symbol": "JENSEN",
+    "reason": "too bundled: 44.2% held by linked wallets",
+    "clustered_pct": 44.2,
+    "cluster_count": 2
+  },
+  {
+    "t": "2026-11-21T02:50:30+00:00",
+    "agent": "Risk",
+    "level": "warn",
+    "msg": "too bundled: 25.67% held by linked wallets",
+    "mint": "CUfphqswgDK3VP3FX7CiShVCTdGQneFusYRFViABpump",
+    "symbol": "BTC",
+    "reason": "too bundled: 25.67% held by linked wallets",
+    "clustered_pct": 25.67,
+    "cluster_count": 1
+  },
+  {
+    "t": "2026-11-21T02:50:43+00:00",
+    "agent": "Risk",
+    "level": "info",
+    "msg": "styles: 0 scalp(s); risk shot CoT",
+    "floor_usd": 9.75
+  },
+  {
+    "t": "2026-11-21T02:50:44+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 started"
+  },
+  {
+    "t": "2026-11-21T02:50:53+00:00",
+    "agent": "Scanner",
+    "level": "warn",
+    "msg": "live buy blocked CoT: volume fade: 1h vol $277 is < 25% of 6h hourly avg $4,690 (6h $28,139) and 1h price -0.7%",
+    "mint": "5kqi4kDq56H9UfHq14jXtmy189zpyxaYdXCQ4qHvDtHW",
+    "symbol": "CoT",
+    "strategy": "risk_shot",
+    "confidence": 74
+  },
+  {
+    "t": "2026-11-21T02:50:55+00:00",
+    "agent": "Scanner",
+    "level": "warn",
+    "msg": "live buy blocked PATRICK: chart timing avoid_entry (right under resistance)",
+    "mint": "8mnJZnxaNLqVwkaWWGH7dKmoEzyYzGJx5pHaCp7spump",
+    "symbol": "PATRICK",
+    "strategy": "scalp",
+    "confidence": 55
+  },
+  {
+    "t": "2026-11-21T02:50:55+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "buy-ready SHOT: size $9.75, confidence 62, exit standard",
+    "mint": "MintShot111111111111111111111111111111111111",
+    "symbol": "SHOT",
+    "size_usd": 9.75,
+    "confidence": 62,
+    "exit_profile": "standard"
+  },
+  {
+    "t": "2026-11-21T02:50:55+00:00",
+    "agent": "Scanner",
+    "level": "warn",
+    "msg": "live buy blocked Trader: narrative hard NO: listed website is someone else's tweet, not a project site (borrowed socials); official X/social link is someone else's tweet, not a project account (borrowed socials); DexScreener 'website' and 'X' links are other people's tweets (@json1444, @TheApophenoth) that never name this contract. Those posts are about a callout club and 'traders need to be valued,' not this coin. Borrowed socials.",
+    "mint": "BYKQkHKMWHidNBLQXgt7NX4PLUtJZRYGLWQYkJzPGenX",
+    "symbol": "Trader",
+    "strategy": "scalp",
+    "confidence": 53
+  },
+  {
+    "t": "2026-11-21T02:50:55+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "buy-ready TEST: size $4.87, confidence 72, exit standard",
+    "mint": "Mint111111111111111111111111111111111111111",
+    "symbol": "TEST",
+    "size_usd": 4.87,
+    "confidence": 72,
+    "exit_profile": "standard"
+  },
+  {
+    "t": "2026-11-21T02:50:55+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "buy-ready TEST: size $4.87, confidence 72, exit standard",
+    "mint": "Mint111111111111111111111111111111111111111",
+    "symbol": "TEST",
+    "size_usd": 4.87,
+    "confidence": 72,
+    "exit_profile": "standard"
+  },
+  {
+    "t": "2026-11-21T02:50:55+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "paper signal MOON $5",
+    "mint": "MoonMint111111111111111111111111111111111",
+    "symbol": "MOON",
+    "live": false,
+    "size_usd": 5
+  },
+  {
+    "t": "2026-11-21T02:50:58+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 done in 14086ms: 326 mints, 132 cheap rows, 73 moving"
+  },
+  {
+    "t": "2026-11-21T02:50:58+00:00",
+    "agent": "Paper",
+    "level": "info",
+    "msg": "[PAPER-LOOP] grad_pullback: skip 5kqi4k cash (need $9.75, have $4.57)"
+  },
+  {
+    "t": "2026-11-21T02:51:03+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "SBS 5m flow pressure 0.585 buyers 48 large-net $974.79 (1 large selling)",
+    "mint": "4mE8dPH1RTqQBT5EPim5Ubt2v2wXZ9zgEDDWmL1o1EYu"
+  },
+  {
+    "t": "2026-11-21T02:51:09+00:00",
+    "agent": "Risk",
+    "level": "info",
+    "msg": "Buy-ratio / buys% confidence boosts now require a 5m sample of >=20 txns and >=$2k volume; otherwise pressure pts=0 and the verdict does not treat '100% buys in 5m' as a reason to buy (CoT 02:45 UTC was 2 trades / $28 vol5m / $277 vol1h). Fresh CoT conf would be 57, below the 60 risk_shot bar. Single-writer live gate dead-pool also blocks that replay. Hard rules unchanged."
+  },
+  {
+    "t": "2026-11-21T02:51:10+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "scanloop started (24/7)"
+  },
+  {
+    "t": "2026-11-21T02:51:10+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 started"
+  },
+  {
+    "t": "2026-11-21T02:51:10+00:00",
+    "agent": "Hype Meter",
+    "level": "info",
+    "msg": "feed refresh started"
+  },
+  {
+    "t": "2026-11-21T02:51:20+00:00",
+    "agent": "Hype Meter",
+    "level": "info",
+    "msg": "telegram: 8/8 channels, 108 mint mentions"
+  },
+  {
+    "t": "2026-11-21T02:51:24+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 done in 13771ms: 321 mints, 113 cheap rows, 68 moving"
+  },
+  {
+    "t": "2026-11-21T02:51:26+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/CryptoMoonShots/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-21T02:51:28+00:00",
+    "agent": "Paper",
+    "level": "info",
+    "msg": "[PAPER-LOOP] grad_pullback: skip 5kqi4k cash (need $9.75, have $4.57)"
+  },
+  {
+    "t": "2026-11-21T02:51:29+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/SolanaMemeCoins/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-21T02:51:31+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/solana/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-21T02:51:32+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "COLBY 5m flow pressure 0.5 buyers 12 large-net $-23.31 (2 large selling)",
+    "mint": "AHzmFevbwNwkGUxJHKf4131bU5rHEgaDC9AQwREDpump"
+  },
+  {
+    "t": "2026-11-21T02:51:33+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "STARGING 5m flow pressure 0.678 buyers 17 large-net $262.33 (1 large selling)",
+    "mint": "A9w8tkLCx8AJJYYAVsTRt5eCUqmQUE6nvRTtVAzGpump"
+  },
+  {
+    "t": "2026-11-21T02:51:33+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "Hooman 5m flow pressure 0.5 buyers 1 large-net $0.08 (0 large selling)",
+    "mint": "6ai7bpWuMyWBZhJT26QHjZpQLZRpXeR5m5KJMFjXpump"
+  },
+  {
+    "t": "2026-11-21T02:51:34+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/memecoins/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-21T02:51:37+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/CryptoCurrency/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-21T02:51:39+00:00",
+    "agent": "Risk",
+    "level": "info",
+    "msg": "too bundled: 10.28% held by linked wallets",
+    "mint": "GwRU4wwh6A9njT2QPDHtmxBrQnkVogBBLdU7eAXqpump",
+    "symbol": "SBS",
+    "reason": "too bundled: 10.28% held by linked wallets",
+    "clustered_pct": 10.28,
+    "cluster_count": 1
+  },
+  {
+    "t": "2026-11-21T02:51:40+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/pumpfun/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-21T02:51:44+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/SatoshiStreetBets/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-21T02:51:44+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: public RSS/Atom also failed or was rate-limited from this machine; no workaround used. The only legitimate alternative is a Reddit OAuth API app on the user's own Reddit account."
+  },
+  {
+    "t": "2026-11-21T02:51:44+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "x: no live X API in feeds.py; optional out/x_raw.jsonl not present"
+  },
+  {
+    "t": "2026-11-21T02:51:58+00:00",
+    "agent": "Hype Meter",
+    "level": "info",
+    "msg": "watchlist written: 69 mints, 0 under 30s, 0 coordinated, 68 early-vs-trending, 0 with flow"
+  },
+  {
+    "t": "2026-11-21T02:51:58+00:00",
+    "agent": "Paper",
+    "level": "info",
+    "msg": "[PAPER-LOOP] grad_pullback: skip 5kqi4k cash (need $9.75, have $4.57)"
+  },
+  {
+    "t": "2026-11-21T02:52:08+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 started"
+  },
+  {
+    "t": "2026-11-21T02:52:23+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 done in 15231ms: 327 mints, 118 cheap rows, 73 moving"
+  },
+  {
+    "t": "2026-11-21T02:52:24+00:00",
+    "agent": "Risk",
+    "level": "warn",
+    "msg": "snipers still hold 19.08% of supply",
+    "mint": "GQz8FuVzKoJrn2mu9VxLY2uUK672U9GUsvEXfcropump",
+    "symbol": "SOLRAIDERS",
+    "still_holding": 19.08,
+    "sniper_wallets": 14
+  },
+  {
+    "t": "2026-11-21T02:52:24+00:00",
+    "agent": "Risk",
+    "level": "warn",
+    "msg": "launch wallets still hold 19.08% of supply",
+    "mint": "GQz8FuVzKoJrn2mu9VxLY2uUK672U9GUsvEXfcropump",
+    "symbol": "SOLRAIDERS",
+    "launch_wallets_still_holding_pct": 19.08
+  },
+  {
+    "t": "2026-11-21T02:52:25+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "SOLRAIDERS 5m flow pressure 0.721 buyers 126 large-net $-234.08 (3 large selling)",
+    "mint": "GQz8FuVzKoJrn2mu9VxLY2uUK672U9GUsvEXfcropump"
+  },
+  {
+    "t": "2026-11-21T02:52:25+00:00",
+    "agent": "Risk",
+    "level": "info",
+    "msg": "too bundled: 10.57% held by linked wallets",
+    "mint": "GQz8FuVzKoJrn2mu9VxLY2uUK672U9GUsvEXfcropump",
+    "symbol": "SOLRAIDERS",
+    "reason": "too bundled: 10.57% held by linked wallets",
+    "clustered_pct": 10.57,
+    "cluster_count": 1
+  },
+  {
+    "t": "2026-11-21T02:52:29+00:00",
+    "agent": "Risk",
+    "level": "warn",
+    "msg": "too bundled: 44.2% held by linked wallets",
+    "mint": "DkHsZ1kjd2Fua8sgKE6PhHhyCdXYscbDVN7mAfiGpump",
+    "symbol": "JENSEN",
+    "reason": "too bundled: 44.2% held by linked wallets",
+    "clustered_pct": 44.2,
+    "cluster_count": 2
+  },
+  {
+    "t": "2026-11-21T02:52:46+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 started"
+  },
+  {
+    "t": "2026-11-21T02:52:57+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 done in 11174ms: 306 mints, 120 cheap rows, 78 moving"
+  },
+  {
+    "t": "2026-11-21T02:53:03+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "Cyber 5m flow pressure 0.001 buyers 1 large-net $0 (0 large selling)",
+    "mint": "J92ywrF6yWMsnKVi8XbK96eY56zPERzTn1cVfAbdpump"
+  },
+  {
+    "t": "2026-11-21T02:53:18+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 started"
+  },
+  {
+    "t": "2026-11-21T02:53:33+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 done in 14483ms: 325 mints, 126 cheap rows, 76 moving"
+  },
+  {
+    "t": "2026-11-21T02:53:34+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "gay 5m flow pressure 0.504 buyers 5 large-net $0 (0 large selling)",
+    "mint": "2V1yy3TGucfrpTPNRUQFf6KzwhbtyQbQ6a8R5umopump"
+  },
+  {
+    "t": "2026-11-21T02:53:34+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "DCTY2 5m flow pressure 0.579 buyers 33 large-net $0 (0 large selling)",
+    "mint": "GUARNHKQ6JLwPvFmZE8mzcKxXUYBdU2qBBq28E1sVLtP"
+  },
+  {
+    "t": "2026-11-21T02:53:35+00:00",
+    "agent": "Risk",
+    "level": "info",
+    "msg": "too bundled: 12.41% held by linked wallets",
+    "mint": "A9w8tkLCx8AJJYYAVsTRt5eCUqmQUE6nvRTtVAzGpump",
+    "symbol": "STARGING",
+    "reason": "too bundled: 12.41% held by linked wallets",
+    "clustered_pct": 12.41,
+    "cluster_count": 1
+  },
+  {
+    "t": "2026-11-21T02:53:38+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "Bug 5m flow pressure 0.59 buyers 86 large-net $-187.73 (5 large selling)",
+    "mint": "3RbXsdoHjUQjApiCKrVSpJWmauYfMf8s2PEhGR4pd9tj"
+  },
+  {
+    "t": "2026-11-21T02:53:38+00:00",
+    "agent": "Risk",
+    "level": "warn",
+    "msg": "too bundled: 24.64% held by linked wallets",
+    "mint": "9HKCuE3xpMeSUCDRy1b9RQwqyJWVJGFshe6WdUm9pump",
+    "symbol": "GTA 6 Coin",
+    "reason": "too bundled: 24.64% held by linked wallets",
+    "clustered_pct": 24.64,
+    "cluster_count": 1
+  },
+  {
+    "t": "2026-11-21T02:53:39+00:00",
+    "agent": "Risk",
+    "level": "warn",
+    "msg": "too bundled: 25.67% held by linked wallets",
+    "mint": "CUfphqswgDK3VP3FX7CiShVCTdGQneFusYRFViABpump",
+    "symbol": "BTC",
+    "reason": "too bundled: 25.67% held by linked wallets",
+    "clustered_pct": 25.67,
+    "cluster_count": 1
+  },
+  {
+    "t": "2026-11-21T02:53:59+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 started"
+  },
+  {
+    "t": "2026-11-21T02:54:10+00:00",
+    "agent": "Paper",
+    "level": "info",
+    "msg": "[PAPER-LOOP] grad_pullback: SELL 100% BTC: time stop 15m ($4.48)"
+  },
+  {
+    "t": "2026-11-21T02:54:10+00:00",
+    "agent": "Paper",
+    "level": "info",
+    "msg": "[PAPER-LOOP] scalp: SELL 40% BTC: breakeven+fees stop after partial ($1.78)"
+  },
+  {
+    "t": "2026-11-21T02:54:12+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 done in 12699ms: 321 mints, 126 cheap rows, 79 moving"
+  },
+  {
+    "t": "2026-11-21T02:54:14+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "GREG 5m flow pressure 0.5 buyers 10 large-net $-533.06 (2 large selling)",
+    "mint": "HCHJhRtbrADj7CJkYwUJ91ssmZVuqVasUL8YKHZSpump"
+  },
+  {
+    "t": "2026-11-21T02:54:14+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "COLBY 5m flow pressure 0.0 buyers 0 large-net $0 (0 large selling)",
+    "mint": "AHzmFevbwNwkGUxJHKf4131bU5rHEgaDC9AQwREDpump"
+  },
+  {
+    "t": "2026-11-21T02:54:33+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 started"
+  },
+  {
+    "t": "2026-11-21T02:54:49+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 done in 16331ms: 320 mints, 131 cheap rows, 80 moving"
+  },
+  {
+    "t": "2026-11-21T02:54:50+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "OFFLINU 5m flow pressure 0.5 buyers 14 large-net $-565.21 (2 large selling)",
+    "mint": "BQgLZN5jtgCJsmSf6NGQXhAWd8CmUqe4oXiEer5Bpump"
+  },
+  {
+    "t": "2026-11-21T02:54:51+00:00",
+    "agent": "Risk",
+    "level": "warn",
+    "msg": "snipers still hold 19.08% of supply",
+    "mint": "GQz8FuVzKoJrn2mu9VxLY2uUK672U9GUsvEXfcropump",
+    "symbol": "SOLRAIDERS",
+    "still_holding": 19.08,
+    "sniper_wallets": 14
+  },
+  {
+    "t": "2026-11-21T02:54:51+00:00",
+    "agent": "Risk",
+    "level": "warn",
+    "msg": "launch wallets still hold 19.08% of supply",
+    "mint": "GQz8FuVzKoJrn2mu9VxLY2uUK672U9GUsvEXfcropump",
+    "symbol": "SOLRAIDERS",
+    "launch_wallets_still_holding_pct": 19.08
+  },
+  {
+    "t": "2026-11-21T02:54:52+00:00",
+    "agent": "Risk",
+    "level": "info",
+    "msg": "too bundled: 10.57% held by linked wallets",
+    "mint": "GQz8FuVzKoJrn2mu9VxLY2uUK672U9GUsvEXfcropump",
+    "symbol": "SOLRAIDERS",
+    "reason": "too bundled: 10.57% held by linked wallets",
+    "clustered_pct": 10.57,
+    "cluster_count": 1
+  },
+  {
+    "t": "2026-11-21T02:54:55+00:00",
+    "agent": "Risk",
+    "level": "warn",
+    "msg": "too bundled: 44.2% held by linked wallets",
+    "mint": "DkHsZ1kjd2Fua8sgKE6PhHhyCdXYscbDVN7mAfiGpump",
+    "symbol": "JENSEN",
+    "reason": "too bundled: 44.2% held by linked wallets",
+    "clustered_pct": 44.2,
+    "cluster_count": 2
+  },
+  {
+    "t": "2026-11-21T02:55:17+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 started"
+  },
+  {
+    "t": "2026-11-21T02:55:33+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 done in 16248ms: 345 mints, 137 cheap rows, 78 moving"
+  },
+  {
+    "t": "2026-11-21T02:55:34+00:00",
+    "agent": "Risk",
+    "level": "info",
+    "msg": "too bundled: 12.41% held by linked wallets",
+    "mint": "A9w8tkLCx8AJJYYAVsTRt5eCUqmQUE6nvRTtVAzGpump",
+    "symbol": "STARGING",
+    "reason": "too bundled: 12.41% held by linked wallets",
+    "clustered_pct": 12.41,
+    "cluster_count": 1
+  },
+  {
+    "t": "2026-11-21T02:55:37+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "SPONGEBOB 5m flow pressure 0.432 buyers 114 large-net $-1915.64 (4 large selling)",
+    "mint": "7WCR1tjR5XHYn5xX7d6rXPh1B8RrBkLnJnPwN7bxpump"
+  },
+  {
+    "t": "2026-11-21T02:55:56+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 started"
+  },
+  {
+    "t": "2026-11-21T02:56:08+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 done in 12015ms: 329 mints, 141 cheap rows, 76 moving"
+  },
+  {
+    "t": "2026-11-21T02:56:14+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "Cyber 5m flow pressure None buyers 0 large-net $0 (0 large selling)",
+    "mint": "J92ywrF6yWMsnKVi8XbK96eY56zPERzTn1cVfAbdpump"
+  },
+  {
+    "t": "2026-11-21T02:56:50+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 started"
+  },
+  {
+    "t": "2026-11-21T02:56:50+00:00",
+    "agent": "Hype Meter",
+    "level": "info",
+    "msg": "feed refresh started"
+  },
+  {
+    "t": "2026-11-21T02:57:00+00:00",
+    "agent": "Hype Meter",
+    "level": "info",
+    "msg": "telegram: 8/8 channels, 108 mint mentions"
+  },
+  {
+    "t": "2026-11-21T02:57:05+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 done in 15139ms: 365 mints, 149 cheap rows, 75 moving"
+  },
+  {
+    "t": "2026-11-21T02:57:06+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/CryptoMoonShots/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-21T02:57:08+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/SolanaMemeCoins/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-21T02:57:11+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/solana/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-21T02:57:15+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/memecoins/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-21T02:57:15+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "OFFLINU 5m flow pressure 0.0 buyers 0 large-net $0 (0 large selling)",
+    "mint": "BQgLZN5jtgCJsmSf6NGQXhAWd8CmUqe4oXiEer5Bpump"
+  },
+  {
+    "t": "2026-11-21T02:57:15+00:00",
+    "agent": "Risk",
+    "level": "warn",
+    "msg": "snipers still hold 19.08% of supply",
+    "mint": "GQz8FuVzKoJrn2mu9VxLY2uUK672U9GUsvEXfcropump",
+    "symbol": "SOLRAIDERS",
+    "still_holding": 19.08,
+    "sniper_wallets": 14
+  },
+  {
+    "t": "2026-11-21T02:57:15+00:00",
+    "agent": "Risk",
+    "level": "warn",
+    "msg": "launch wallets still hold 19.08% of supply",
+    "mint": "GQz8FuVzKoJrn2mu9VxLY2uUK672U9GUsvEXfcropump",
+    "symbol": "SOLRAIDERS",
+    "launch_wallets_still_holding_pct": 19.08
+  },
+  {
+    "t": "2026-11-21T02:57:15+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "HI 5m flow pressure 0.528 buyers 23 large-net $-41.46 (2 large selling)",
+    "mint": "55Aj8g6nipAGLzZjMGjhBq6E2uDdgyeR4yYeBSP9pump"
+  },
+  {
+    "t": "2026-11-21T02:57:16+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "SOLRAIDERS 5m flow pressure 0.227 buyers 12 large-net $-454.44 (1 large selling)",
+    "mint": "GQz8FuVzKoJrn2mu9VxLY2uUK672U9GUsvEXfcropump"
+  },
+  {
+    "t": "2026-11-21T02:57:16+00:00",
+    "agent": "Risk",
+    "level": "info",
+    "msg": "too bundled: 10.57% held by linked wallets",
+    "mint": "GQz8FuVzKoJrn2mu9VxLY2uUK672U9GUsvEXfcropump",
+    "symbol": "SOLRAIDERS",
+    "reason": "too bundled: 10.57% held by linked wallets",
+    "clustered_pct": 10.57,
+    "cluster_count": 1
+  },
+  {
+    "t": "2026-11-21T02:57:18+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/CryptoCurrency/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-21T02:57:20+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/pumpfun/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-21T02:57:23+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/SatoshiStreetBets/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-21T02:57:23+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: public RSS/Atom also failed or was rate-limited from this machine; no workaround used. The only legitimate alternative is a Reddit OAuth API app on the user's own Reddit account."
+  },
+  {
+    "t": "2026-11-21T02:57:23+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "x: no live X API in feeds.py; optional out/x_raw.jsonl not present"
+  },
+  {
+    "t": "2026-11-21T02:57:29+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "Gestalt 5m flow: 1 buys / 0 sells, pressure 1.0, 1 unique buyers, large-wallet net $0",
+    "mint": "CGH5y96ToZjReNBzznCXys3aohQXiZc6B7bZ26UPpump"
+  },
+  {
+    "t": "2026-11-21T02:57:37+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 started"
+  },
+  {
+    "t": "2026-11-21T02:57:38+00:00",
+    "agent": "Hype Meter",
+    "level": "info",
+    "msg": "watchlist written: 69 mints, 0 under 30s, 0 coordinated, 65 early-vs-trending, 1 with flow"
+  },
+  {
+    "t": "2026-11-21T02:57:52+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 done in 15428ms: 375 mints, 152 cheap rows, 70 moving"
+  },
+  {
+    "t": "2026-11-21T02:57:53+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "OTC 5m flow pressure 0.5 buyers 10 large-net $-532.15 (2 large selling)",
+    "mint": "3KmCCrjxbWxpu25Rv3BH2WJBTJBHyaGRD7dBEvB8pump"
+  },
+  {
+    "t": "2026-11-21T02:57:58+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "Trader 5m flow pressure 0.623 buyers 68 large-net $1153.65 (4 large selling)",
+    "mint": "BYKQkHKMWHidNBLQXgt7NX4PLUtJZRYGLWQYkJzPGenX"
+  },
+  {
+    "t": "2026-11-21T02:57:59+00:00",
+    "agent": "Risk",
+    "level": "warn",
+    "msg": "too bundled: 43.98% held by linked wallets",
+    "mint": "DkHsZ1kjd2Fua8sgKE6PhHhyCdXYscbDVN7mAfiGpump",
+    "symbol": "JENSEN",
+    "reason": "too bundled: 43.98% held by linked wallets",
+    "clustered_pct": 43.98,
+    "cluster_count": 2
+  },
+  {
+    "t": "2026-11-21T02:58:19+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 started"
   }
 ]
