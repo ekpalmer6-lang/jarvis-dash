@@ -1,1235 +1,5 @@
 [
   {
-    "t": "2026-11-22T01:27:08+00:00",
-    "agent": "Risk",
-    "level": "info",
-    "msg": "too bundled: 15.49% held by linked wallets",
-    "mint": "B1oGtkaVAVZkdtWV7SXrHnFkcWC1Kd45sYpy6RYTpump",
-    "symbol": "GRAUDIA",
-    "reason": "too bundled: 15.49% held by linked wallets",
-    "clustered_pct": 15.49,
-    "cluster_count": 1
-  },
-  {
-    "t": "2026-11-22T01:27:12+00:00",
-    "agent": "Risk",
-    "level": "info",
-    "msg": "too bundled: 11.39% held by linked wallets",
-    "mint": "Ak8pAMMeiqbu3tyE2MU33o8W2RfhLk1hXYsscnFkpump",
-    "symbol": "time",
-    "reason": "too bundled: 11.39% held by linked wallets",
-    "clustered_pct": 11.39,
-    "cluster_count": 1
-  },
-  {
-    "t": "2026-11-22T01:27:15+00:00",
-    "agent": "Risk",
-    "level": "info",
-    "msg": "Do not buy MAYA (confidence 49/100). Chart steadiness: -9.3% in 5m, steady; -65% in 1h.",
-    "mint": "FJKt1LxbWBpTRt9BaDEB6Wr2qL5LZzjFF5sx8rXnpump",
-    "symbol": "MAYA",
-    "confidence": 49,
-    "size_usd": 0.0,
-    "checklist": {
-      "mint": "FJKt1LxbWBpTRt9BaDEB6Wr2qL5LZzjFF5sx8rXnpump",
-      "symbol": "MAYA",
-      "updated": "2026-11-22T01:27:15+00:00",
-      "confidence": 49,
-      "size_usd": 0.0,
-      "verdict": "Do not buy MAYA (confidence 49/100). Chart steadiness: -9.3% in 5m, steady; -65% in 1h.",
-      "scan_verdict": "candidate",
-      "regime": {
-        "risk_off": false,
-        "reason": "risk-on",
-        "sol_chg1h": -0.14
-      },
-      "paused": false,
-      "cost": {
-        "ok": true,
-        "rt_cost_pct": 8.734,
-        "impact_pct": 2.2341,
-        "min_sensible_size": 3.64,
-        "reason": "passes cost gate",
-        "priority_fee": "n/a \u2014 Fomo pays network/priority fees itself",
-        "source": "lite-api.jup.ag"
-      },
-      "notes": [
-        "buzz +5 from 2 sources in 30m (cap +10)",
-        "narrative caution: -10 confidence (website domain is brand-new (0 days old); buzz is entirely paid DexScreener boosts, with no organic Telegram/Reddit/X mentions)",
-        "choppy-chart cap 55"
-      ],
-      "checks": [
-        {
-          "id": "safety",
-          "label": "Safety checks",
-          "status": "warn",
-          "value": "mint/freeze closed, sell route, LP locked; empty-SOL holder check unavailable",
-          "pts": 15.75,
-          "max": 18.75
-        },
-        {
-          "id": "cluster",
-          "label": "Cluster / sniper hold",
-          "status": "warn",
-          "value": "launch block not measured",
-          "pts": 4.5,
-          "max": 11.25
-        },
-        {
-          "id": "liquidity",
-          "label": "Liquidity depth",
-          "status": "warn",
-          "value": "$34,682 below $60k rule",
-          "pts": 5.06,
-          "max": 11.25
-        },
-        {
-          "id": "pressure",
-          "label": "Buy pressure",
-          "status": "warn",
-          "value": "66% buys in 5m",
-          "pts": 6.19,
-          "max": 11.25
-        },
-        {
-          "id": "chart",
-          "label": "Chart steadiness",
-          "status": "fail",
-          "value": "-9.3% in 5m, steady; -65% in 1h",
-          "pts": 0.0,
-          "max": 7.5
-        },
-        {
-          "id": "caller",
-          "label": "Caller quality / first-call",
-          "status": "warn",
-          "value": "no caller / first-call data",
-          "pts": 3.75,
-          "max": 7.5
-        },
-        {
-          "id": "cost",
-          "label": "Cost gate",
-          "status": "warn",
-          "value": "RT 8.73%, impact 2.23% (tight)",
-          "pts": 4.5,
-          "max": 7.5
-        },
-        {
-          "id": "chart_signals",
-          "label": "Chart signals (1m)",
-          "status": "warn",
-          "value": "57/100 price below VWAP (cooled off, not chasing) + lower highs but long upper rejection wick at resistance (sell pressure) | timing: avoid entry",
-          "pts": 14.25,
-          "max": 25
-        },
-        {
-          "id": "pause",
-          "label": "Trading pause",
-          "status": "pass",
-          "value": "not paused"
-        },
-        {
-          "id": "regime",
-          "label": "Market regime",
-          "status": "pass",
-          "value": "risk-on"
-        },
-        {
-          "id": "organic",
-          "label": "Organic activity",
-          "status": "warn",
-          "value": "empty-SOL holder check unavailable"
-        },
-        {
-          "id": "theme",
-          "label": "Theme leader",
-          "status": "pass",
-          "value": "only mint or cluster leader"
-        },
-        {
-          "id": "buzz",
-          "label": "Buzz sources",
-          "status": "pass",
-          "value": "dexscreener, geckoterminal (+5 conf)"
-        },
-        {
-          "id": "entry",
-          "label": "Entry timing",
-          "status": "warn",
-          "value": "chart timing: avoid entry (long upper rejection wick at resistance)"
-        },
-        {
-          "id": "exit_profile",
-          "label": "Exit profile",
-          "status": "pass",
-          "value": "standard exit: \u221212% stop, TP_HALF +40%, 15m time, 15% trail after +20%"
-        }
-      ],
-      "exit_profile": "standard",
-      "exit_plan": {
-        "profile": "standard",
-        "why": "standard exit: \u221212% stop, TP_HALF +40%, 15m time, 15% trail after +20%"
-      },
-      "chart": {
-        "score": 57,
-        "verdict": "neutral",
-        "timing": "avoid_entry",
-        "timing_why": [
-          "long upper rejection wick at resistance"
-        ],
-        "exit_hints": [],
-        "summary": "price below VWAP (cooled off, not chasing) + lower highs but long upper rejection wick at resistance (sell pressure)",
-        "bars": 239,
-        "tf": "1m",
-        "signals": [
-          "price below VWAP (cooled off, not chasing)",
-          "lower highs",
-          "long upper rejection wick at resistance (sell pressure)",
-          "EMA9 below EMA20 and price below EMA20 (downtrend)",
-          "inverted hammer after a drop"
-        ]
-      },
-      "wicks": {
-        "last": [
-          {
-            "t": 1795310100,
-            "upper_ratio": 0.35,
-            "lower_ratio": 0.28,
-            "v": 873.4816076864338,
-            "near_recent_high": false,
-            "near_support": false,
-            "upper_rejection_near_high": false,
-            "lower_defense": false
-          },
-          {
-            "t": 1795310160,
-            "upper_ratio": 0.24,
-            "lower_ratio": 0.56,
-            "v": 2151.1220413635283,
-            "near_recent_high": false,
-            "near_support": false,
-            "upper_rejection_near_high": false,
-            "lower_defense": false
-          },
-          {
-            "t": 1795310220,
-            "upper_ratio": 0.06,
-            "lower_ratio": 0.15,
-            "v": 1867.1171564800459,
-            "near_recent_high": false,
-            "near_support": false,
-            "upper_rejection_near_high": false,
-            "lower_defense": false
-          },
-          {
-            "t": 1795310280,
-            "upper_ratio": 0.04,
-            "lower_ratio": 0.25,
-            "v": 689.5020077532389,
-            "near_recent_high": false,
-            "near_support": false,
-            "upper_rejection_near_high": false,
-            "lower_defense": false
-          },
-          {
-            "t": 1795310340,
-            "upper_ratio": 4.63,
-            "lower_ratio": 11.19,
-            "v": 1719.5301688201178,
-            "near_recent_high": false,
-            "near_support": false,
-            "upper_rejection_near_high": false,
-            "lower_defense": false
-          },
-          {
-            "t": 1795310400,
-            "upper_ratio": 0.04,
-            "lower_ratio": 0.29,
-            "v": 689.8476613793202,
-            "near_recent_high": false,
-            "near_support": false,
-            "upper_rejection_near_high": false,
-            "lower_defense": false
-          },
-          {
-            "t": 1795310460,
-            "upper_ratio": 0.01,
-            "lower_ratio": 0.27,
-            "v": 1819.4136056536847,
-            "near_recent_high": false,
-            "near_support": false,
-            "upper_rejection_near_high": false,
-            "lower_defense": false
-          },
-          {
-            "t": 1795310520,
-            "upper_ratio": 2.96,
-            "lower_ratio": 2.43,
-            "v": 624.8611313083501,
-            "near_recent_high": false,
-            "near_support": false,
-            "upper_rejection_near_high": false,
-            "lower_defense": false
-          },
-          {
-            "t": 1795310580,
-            "upper_ratio": 0.49,
-            "lower_ratio": 0.23,
-            "v": 1391.4783830199915,
-            "near_recent_high": false,
-            "near_support": false,
-            "upper_rejection_near_high": false,
-            "lower_defense": false
-          },
-          {
-            "t": 1795310640,
-            "upper_ratio": 7.22,
-            "lower_ratio": 0.41,
-            "v": 4867.403523473143,
-            "near_recent_high": false,
-            "near_support": false,
-            "upper_rejection_near_high": false,
-            "lower_defense": false
-          }
-        ],
-        "upper_rejection_near_high_last5": 0,
-        "lower_defense_last5": 0,
-        "defending_low": null,
-        "wick_noise": "medium",
-        "wick_noise_low_volume": true,
-        "size_halve": false,
-        "block_upper_rejection": false,
-        "favor_lower_defense": false,
-        "read": "no strong rejection wicks in the last 5 bars; wick noise is medium on below-average volume.",
-        "recent_high": 0.00048107491626017625,
-        "recent_low": 0.00014080665280380647
-      },
-      "narrative": {
-        "claimed": {
-          "name": "Maya The Samoyed",
-          "symbol": "MAYA",
-          "description": null,
-          "telegram_call_text": [],
-          "news_hooks": [],
-          "brands": [],
-          "hype_phrases": [],
-          "fomo_url": "https://dexscreener.com/solana/51edmriyson7mwtgqxaysog4z9nnvhvuupbuyy1epcbo",
-          "pump_url": null,
-          "dexscreener_url": "https://dexscreener.com/solana/51edmriyson7mwtgqxaysog4z9nnvhvuupbuyy1epcbo",
-          "websites": [
-            {
-              "label": "Website",
-              "url": "https://mayadog.fit"
-            }
-          ],
-          "socials": [
-            {
-              "type": "twitter",
-              "url": "https://x.com/MayaDogCoinSol"
-            },
-            {
-              "type": "telegram",
-              "url": "https://t.me/MayaDogCoinSol"
-            }
-          ]
-        },
-        "reality": {
-          "website_resolves": [
-            {
-              "url": "https://mayadog.fit",
-              "host": "mayadog.fit",
-              "ok": true,
-              "status": 200,
-              "age_days": 0,
-              "age_note": "registered 0d ago (2026-11-21)",
-              "error": null
-            }
-          ],
-          "domain_age": [],
-          "x_handle": "MayaDogCoinSol",
-          "x_handle_resolves": {
-            "ok": true,
-            "status": 200,
-            "error": null,
-            "url": "https://x.com/MayaDogCoinSol"
-          },
-          "x_posts": 0,
-          "x_posts_checked": "x_social.json",
-          "telegram_mentions": 0,
-          "reddit_mentions": 0,
-          "buzz_kinds": [
-            "dexscreener",
-            "geckoterminal"
-          ],
-          "dexscreener_boosts": 100,
-          "paid_promotion": true,
-          "notes": [
-            "X URL responded; existence still confirmed via x_results when available",
-            "DexScreener shows 100 active boost(s) \u2014 paid promotion, not organic"
-          ],
-          "x_authors": 0,
-          "x_impressions": 0
-        },
-        "flags": [
-          "website domain is brand-new (0 days old)",
-          "buzz is entirely paid DexScreener boosts, with no organic Telegram/Reddit/X mentions"
-        ],
-        "severe": [],
-        "narrative_match": 44,
-        "severity": "caution",
-        "penalty": -10,
-        "hard_no": false,
-        "hard_no_reason": null,
-        "updated": "2026-11-22T01:27:15+00:00"
-      },
-      "x_social": {
-        "quality_posts": 0,
-        "authors": 0,
-        "impressions": 0,
-        "buzz_ok": false,
-        "trend": null,
-        "copycat": {
-          "copycat": false,
-          "reason": null,
-          "x_cas": [],
-          "official": null
-        }
-      }
-    }
-  },
-  {
-    "t": "2026-11-22T01:28:06+00:00",
-    "agent": "Risk",
-    "level": "info",
-    "msg": "styles: 1 scalp(s); no risk shot",
-    "floor_usd": 9.75
-  },
-  {
-    "t": "2026-11-22T01:28:07+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 started"
-  },
-  {
-    "t": "2026-11-22T01:28:07+00:00",
-    "agent": "Hype Meter",
-    "level": "info",
-    "msg": "feed refresh started"
-  },
-  {
-    "t": "2026-11-22T01:28:18+00:00",
-    "agent": "Hype Meter",
-    "level": "info",
-    "msg": "telegram: 8/8 channels, 94 mint mentions"
-  },
-  {
-    "t": "2026-11-22T01:28:20+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 done in 13249ms: 311 mints, 102 cheap rows, 60 moving"
-  },
-  {
-    "t": "2026-11-22T01:28:24+00:00",
-    "agent": "Hype Meter",
-    "level": "warn",
-    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/CryptoMoonShots/.rss; backing off 90s"
-  },
-  {
-    "t": "2026-11-22T01:28:26+00:00",
-    "agent": "Hype Meter",
-    "level": "warn",
-    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/SolanaMemeCoins/new/.rss; backing off 90s"
-  },
-  {
-    "t": "2026-11-22T01:28:29+00:00",
-    "agent": "Hype Meter",
-    "level": "warn",
-    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/solana/new/.rss; backing off 90s"
-  },
-  {
-    "t": "2026-11-22T01:28:30+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "1000X 5m flow pressure 0.996 buyers 6 large-net $0 (0 large selling)",
-    "mint": "HhLv8kxbNwmwpYyJmpmwUn8kV96nSuD8E5wbzABLpump"
-  },
-  {
-    "t": "2026-11-22T01:28:31+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "Tots 5m flow pressure 0.277 buyers 77 large-net $0 (0 large selling)",
-    "mint": "zgkwaSrAmhEnHT84cH6ddvgoZahp7YrPCCVEATepump"
-  },
-  {
-    "t": "2026-11-22T01:28:33+00:00",
-    "agent": "Hype Meter",
-    "level": "warn",
-    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/memecoins/new/.rss; backing off 90s"
-  },
-  {
-    "t": "2026-11-22T01:28:35+00:00",
-    "agent": "Hype Meter",
-    "level": "warn",
-    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/CryptoCurrency/new/.rss; backing off 90s"
-  },
-  {
-    "t": "2026-11-22T01:28:38+00:00",
-    "agent": "Hype Meter",
-    "level": "warn",
-    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/pumpfun/new/.rss; backing off 90s"
-  },
-  {
-    "t": "2026-11-22T01:28:41+00:00",
-    "agent": "Hype Meter",
-    "level": "warn",
-    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/SatoshiStreetBets/new/.rss; backing off 90s"
-  },
-  {
-    "t": "2026-11-22T01:28:41+00:00",
-    "agent": "Hype Meter",
-    "level": "warn",
-    "msg": "reddit: public RSS/Atom also failed or was rate-limited from this machine; no workaround used. The only legitimate alternative is a Reddit OAuth API app on the user's own Reddit account."
-  },
-  {
-    "t": "2026-11-22T01:28:41+00:00",
-    "agent": "Hype Meter",
-    "level": "warn",
-    "msg": "x: no live X API in feeds.py; optional out/x_raw.jsonl not present"
-  },
-  {
-    "t": "2026-11-22T01:28:48+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "SIDOOR 5m flow: 0 buys / 0 sells, pressure None, 0 unique buyers, large-wallet net $0",
-    "mint": "zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor"
-  },
-  {
-    "t": "2026-11-22T01:28:53+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "Singularity 5m flow: 27 buys / 19 sells, pressure 0.417, 20 unique buyers, large-wallet net $-590.48",
-    "mint": "7R4MP6VX7n3RMNhL9zsk5Zu5ibZvwq8npUYnRq7epump"
-  },
-  {
-    "t": "2026-11-22T01:28:57+00:00",
-    "agent": "Hype Meter",
-    "level": "info",
-    "msg": "watchlist written: 55 mints, 0 under 30s, 0 coordinated, 52 early-vs-trending, 2 with flow"
-  },
-  {
-    "t": "2026-11-22T01:29:04+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] scalp: SELL 100% STREETS: time stop 20m ($4.49)"
-  },
-  {
-    "t": "2026-11-22T01:29:27+00:00",
-    "agent": "Risk",
-    "level": "info",
-    "msg": "styles: 1 scalp(s); no risk shot",
-    "floor_usd": 9.75
-  },
-  {
-    "t": "2026-11-22T01:29:28+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 started"
-  },
-  {
-    "t": "2026-11-22T01:29:42+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 done in 14305ms: 289 mints, 105 cheap rows, 64 moving"
-  },
-  {
-    "t": "2026-11-22T01:29:43+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "CI 5m flow pressure 1.0 buyers 1 large-net $0 (0 large selling)",
-    "mint": "467xGg15z7iGxJqkwSpWHduEGtTDSbMyzSNHMB3Zpump"
-  },
-  {
-    "t": "2026-11-22T01:29:47+00:00",
-    "agent": "Risk",
-    "level": "info",
-    "msg": "too bundled: 15.49% held by linked wallets",
-    "mint": "B1oGtkaVAVZkdtWV7SXrHnFkcWC1Kd45sYpy6RYTpump",
-    "symbol": "GRAUDIA",
-    "reason": "too bundled: 15.49% held by linked wallets",
-    "clustered_pct": 15.49,
-    "cluster_count": 1
-  },
-  {
-    "t": "2026-11-22T01:29:48+00:00",
-    "agent": "Risk",
-    "level": "warn",
-    "msg": "too bundled: 37.02% held by linked wallets",
-    "mint": "82mseLFauphc2yutbaDGgViahquJ1jGVLpyof99xpump",
-    "symbol": "STREETS",
-    "reason": "too bundled: 37.02% held by linked wallets",
-    "clustered_pct": 37.02,
-    "cluster_count": 2
-  },
-  {
-    "t": "2026-11-22T01:29:51+00:00",
-    "agent": "Risk",
-    "level": "info",
-    "msg": "Do not buy MAYA (confidence 46/100). Chart steadiness: +3.0% in 5m, steady; -63% in 1h.",
-    "mint": "FJKt1LxbWBpTRt9BaDEB6Wr2qL5LZzjFF5sx8rXnpump",
-    "symbol": "MAYA",
-    "confidence": 46,
-    "size_usd": 0.0,
-    "checklist": {
-      "mint": "FJKt1LxbWBpTRt9BaDEB6Wr2qL5LZzjFF5sx8rXnpump",
-      "symbol": "MAYA",
-      "updated": "2026-11-22T01:29:51+00:00",
-      "confidence": 46,
-      "size_usd": 0.0,
-      "verdict": "Do not buy MAYA (confidence 46/100). Chart steadiness: +3.0% in 5m, steady; -63% in 1h.",
-      "scan_verdict": "candidate",
-      "regime": {
-        "risk_off": false,
-        "reason": "risk-on",
-        "sol_chg1h": -0.21
-      },
-      "paused": false,
-      "cost": {
-        "ok": true,
-        "rt_cost_pct": 8.628,
-        "impact_pct": 2.1275,
-        "min_sensible_size": 3.64,
-        "reason": "passes cost gate",
-        "priority_fee": "n/a \u2014 Fomo pays network/priority fees itself",
-        "source": "lite-api.jup.ag"
-      },
-      "notes": [
-        "buzz +5 from 2 sources in 30m (cap +10)",
-        "narrative caution: -10 confidence (website domain is brand-new (0 days old); buzz is entirely paid DexScreener boosts, with no organic Telegram/Reddit/X mentions)",
-        "choppy-chart cap 55"
-      ],
-      "checks": [
-        {
-          "id": "safety",
-          "label": "Safety checks",
-          "status": "warn",
-          "value": "mint/freeze closed, sell route, LP locked; empty-SOL holder check unavailable",
-          "pts": 15.75,
-          "max": 18.75
-        },
-        {
-          "id": "cluster",
-          "label": "Cluster / sniper hold",
-          "status": "warn",
-          "value": "launch block not measured",
-          "pts": 4.5,
-          "max": 11.25
-        },
-        {
-          "id": "liquidity",
-          "label": "Liquidity depth",
-          "status": "warn",
-          "value": "$36,672 below $60k rule",
-          "pts": 5.06,
-          "max": 11.25
-        },
-        {
-          "id": "pressure",
-          "label": "Buy pressure",
-          "status": "warn",
-          "value": "69% buys in 5m",
-          "pts": 6.19,
-          "max": 11.25
-        },
-        {
-          "id": "chart",
-          "label": "Chart steadiness",
-          "status": "fail",
-          "value": "+3.0% in 5m, steady; -63% in 1h",
-          "pts": 0.0,
-          "max": 7.5
-        },
-        {
-          "id": "caller",
-          "label": "Caller quality / first-call",
-          "status": "warn",
-          "value": "no caller / first-call data",
-          "pts": 3.75,
-          "max": 7.5
-        },
-        {
-          "id": "cost",
-          "label": "Cost gate",
-          "status": "warn",
-          "value": "RT 8.63%, impact 2.13% (tight)",
-          "pts": 4.5,
-          "max": 7.5
-        },
-        {
-          "id": "chart_signals",
-          "label": "Chart signals (1m)",
-          "status": "warn",
-          "value": "43/100 price below VWAP (cooled off, not chasing) but just under resistance (swing high / round MC), bearish RSI divergence (higher high, RSI lower high) | timing: avoid entry",
-          "pts": 10.75,
-          "max": 25
-        },
-        {
-          "id": "pause",
-          "label": "Trading pause",
-          "status": "pass",
-          "value": "not paused"
-        },
-        {
-          "id": "regime",
-          "label": "Market regime",
-          "status": "pass",
-          "value": "risk-on"
-        },
-        {
-          "id": "organic",
-          "label": "Organic activity",
-          "status": "warn",
-          "value": "empty-SOL holder check unavailable"
-        },
-        {
-          "id": "theme",
-          "label": "Theme leader",
-          "status": "pass",
-          "value": "only mint or cluster leader"
-        },
-        {
-          "id": "buzz",
-          "label": "Buzz sources",
-          "status": "pass",
-          "value": "dexscreener, geckoterminal (+5 conf)"
-        },
-        {
-          "id": "entry",
-          "label": "Entry timing",
-          "status": "warn",
-          "value": "chart timing: avoid entry (right under resistance, topping signal (hanging man / bearish divergence))"
-        },
-        {
-          "id": "exit_profile",
-          "label": "Exit profile",
-          "status": "pass",
-          "value": "standard exit: \u221212% stop, TP_HALF +40%, 15m time, 15% trail after +20%"
-        }
-      ],
-      "exit_profile": "standard",
-      "exit_plan": {
-        "profile": "standard",
-        "why": "standard exit: \u221212% stop, TP_HALF +40%, 15m time, 15% trail after +20%"
-      },
-      "chart": {
-        "score": 43,
-        "verdict": "neutral",
-        "timing": "avoid_entry",
-        "timing_why": [
-          "right under resistance",
-          "topping signal (hanging man / bearish divergence)"
-        ],
-        "exit_hints": [
-          "bearish RSI divergence: momentum fading at the high"
-        ],
-        "summary": "price below VWAP (cooled off, not chasing) but just under resistance (swing high / round MC), bearish RSI divergence (higher high, RSI lower high)",
-        "bars": 240,
-        "tf": "1m",
-        "signals": [
-          "just under resistance (swing high / round MC)",
-          "price below VWAP (cooled off, not chasing)",
-          "bearish RSI divergence (higher high, RSI lower high)",
-          "EMA9 below EMA20 and price below EMA20 (downtrend)"
-        ]
-      },
-      "wicks": {
-        "last": [
-          {
-            "t": 1795310280,
-            "upper_ratio": 0.04,
-            "lower_ratio": 0.25,
-            "v": 689.5020077532389,
-            "near_recent_high": false,
-            "near_support": false,
-            "upper_rejection_near_high": false,
-            "lower_defense": false
-          },
-          {
-            "t": 1795310340,
-            "upper_ratio": 4.63,
-            "lower_ratio": 11.19,
-            "v": 1719.5301688201178,
-            "near_recent_high": false,
-            "near_support": false,
-            "upper_rejection_near_high": false,
-            "lower_defense": false
-          },
-          {
-            "t": 1795310400,
-            "upper_ratio": 0.04,
-            "lower_ratio": 0.29,
-            "v": 689.8476613793202,
-            "near_recent_high": false,
-            "near_support": false,
-            "upper_rejection_near_high": false,
-            "lower_defense": false
-          },
-          {
-            "t": 1795310460,
-            "upper_ratio": 0.01,
-            "lower_ratio": 0.27,
-            "v": 1819.4136056536847,
-            "near_recent_high": false,
-            "near_support": false,
-            "upper_rejection_near_high": false,
-            "lower_defense": false
-          },
-          {
-            "t": 1795310520,
-            "upper_ratio": 2.96,
-            "lower_ratio": 2.43,
-            "v": 624.8611313083501,
-            "near_recent_high": false,
-            "near_support": false,
-            "upper_rejection_near_high": false,
-            "lower_defense": false
-          },
-          {
-            "t": 1795310580,
-            "upper_ratio": 0.49,
-            "lower_ratio": 0.23,
-            "v": 1391.4783830199915,
-            "near_recent_high": false,
-            "near_support": false,
-            "upper_rejection_near_high": false,
-            "lower_defense": false
-          },
-          {
-            "t": 1795310640,
-            "upper_ratio": 7.22,
-            "lower_ratio": 0.41,
-            "v": 4867.403523473143,
-            "near_recent_high": false,
-            "near_support": false,
-            "upper_rejection_near_high": false,
-            "lower_defense": false
-          },
-          {
-            "t": 1795310700,
-            "upper_ratio": 5.33,
-            "lower_ratio": 1.15,
-            "v": 1789.5739860617882,
-            "near_recent_high": false,
-            "near_support": false,
-            "upper_rejection_near_high": false,
-            "lower_defense": false
-          },
-          {
-            "t": 1795310760,
-            "upper_ratio": 0.16,
-            "lower_ratio": 0.44,
-            "v": 1960.2490057561665,
-            "near_recent_high": false,
-            "near_support": true,
-            "upper_rejection_near_high": false,
-            "lower_defense": false
-          },
-          {
-            "t": 1795310820,
-            "upper_ratio": 0.01,
-            "lower_ratio": 0.28,
-            "v": 559.4299531016044,
-            "near_recent_high": false,
-            "near_support": false,
-            "upper_rejection_near_high": false,
-            "lower_defense": false
-          }
-        ],
-        "upper_rejection_near_high_last5": 0,
-        "lower_defense_last5": 0,
-        "defending_low": null,
-        "wick_noise": "medium",
-        "wick_noise_low_volume": true,
-        "size_halve": false,
-        "block_upper_rejection": false,
-        "favor_lower_defense": false,
-        "read": "no strong rejection wicks in the last 5 bars; wick noise is medium on below-average volume.",
-        "recent_high": 0.00048107491626017625,
-        "recent_low": 0.00014080665280380647
-      },
-      "narrative": {
-        "claimed": {
-          "name": "Maya The Samoyed",
-          "symbol": "MAYA",
-          "description": null,
-          "telegram_call_text": [],
-          "news_hooks": [],
-          "brands": [],
-          "hype_phrases": [],
-          "fomo_url": "https://dexscreener.com/solana/51edmriyson7mwtgqxaysog4z9nnvhvuupbuyy1epcbo",
-          "pump_url": null,
-          "dexscreener_url": "https://dexscreener.com/solana/51edmriyson7mwtgqxaysog4z9nnvhvuupbuyy1epcbo",
-          "websites": [
-            {
-              "label": "Website",
-              "url": "https://mayadog.fit"
-            }
-          ],
-          "socials": [
-            {
-              "type": "twitter",
-              "url": "https://x.com/MayaDogCoinSol"
-            },
-            {
-              "type": "telegram",
-              "url": "https://t.me/MayaDogCoinSol"
-            }
-          ]
-        },
-        "reality": {
-          "website_resolves": [
-            {
-              "url": "https://mayadog.fit",
-              "host": "mayadog.fit",
-              "ok": true,
-              "status": 200,
-              "age_days": 0,
-              "age_note": "registered 0d ago (2026-11-21)",
-              "error": null
-            }
-          ],
-          "domain_age": [],
-          "x_handle": "MayaDogCoinSol",
-          "x_handle_resolves": {
-            "ok": true,
-            "status": 200,
-            "error": null,
-            "url": "https://x.com/MayaDogCoinSol"
-          },
-          "x_posts": 0,
-          "x_posts_checked": "x_social.json",
-          "telegram_mentions": 0,
-          "reddit_mentions": 0,
-          "buzz_kinds": [
-            "dexscreener",
-            "geckoterminal"
-          ],
-          "dexscreener_boosts": 100,
-          "paid_promotion": true,
-          "notes": [
-            "X URL responded; existence still confirmed via x_results when available",
-            "DexScreener shows 100 active boost(s) \u2014 paid promotion, not organic"
-          ],
-          "x_authors": 0,
-          "x_impressions": 0
-        },
-        "flags": [
-          "website domain is brand-new (0 days old)",
-          "buzz is entirely paid DexScreener boosts, with no organic Telegram/Reddit/X mentions"
-        ],
-        "severe": [],
-        "narrative_match": 44,
-        "severity": "caution",
-        "penalty": -10,
-        "hard_no": false,
-        "hard_no_reason": null,
-        "updated": "2026-11-22T01:29:51+00:00"
-      },
-      "x_social": {
-        "quality_posts": 0,
-        "authors": 0,
-        "impressions": 0,
-        "buzz_ok": false,
-        "trend": null,
-        "copycat": {
-          "copycat": false,
-          "reason": null,
-          "x_cas": [],
-          "official": null
-        }
-      }
-    }
-  },
-  {
-    "t": "2026-11-22T01:30:06+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-22T01:30:07+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-22T01:30:09+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-22T01:30:10+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-22T01:30:12+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-22T01:30:13+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-22T01:30:15+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-22T01:30:16+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-22T01:30:18+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-22T01:30:19+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-22T01:30:21+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-22T01:30:22+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-22T01:30:24+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-22T01:30:25+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-22T01:30:27+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-22T01:30:28+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-22T01:30:30+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-22T01:30:31+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-22T01:30:33+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-22T01:30:34+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-22T01:30:36+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-22T01:30:37+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-22T01:30:39+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-22T01:30:40+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-22T01:30:42+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-22T01:30:42+00:00",
-    "agent": "Risk",
-    "level": "info",
-    "msg": "styles: 1 scalp(s); no risk shot",
-    "floor_usd": 9.75
-  },
-  {
-    "t": "2026-11-22T01:30:43+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 started"
-  },
-  {
-    "t": "2026-11-22T01:30:43+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-22T01:30:45+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-22T01:30:46+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-22T01:30:48+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-22T01:30:49+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-22T01:30:51+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-22T01:30:52+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-22T01:30:54+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-22T01:30:55+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-22T01:30:57+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-22T01:30:58+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-22T01:31:00+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-22T01:31:01+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-22T01:31:03+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-22T01:31:03+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 done in 19971ms: 307 mints, 110 cheap rows, 59 moving"
-  },
-  {
-    "t": "2026-11-22T01:31:04+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-22T01:31:04+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "1000X 5m flow pressure 0.5 buyers 6 large-net $0 (0 large selling)",
-    "mint": "HhLv8kxbNwmwpYyJmpmwUn8kV96nSuD8E5wbzABLpump"
-  },
-  {
-    "t": "2026-11-22T01:31:06+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "Arimo 5m flow pressure 0.498 buyers 34 large-net $-603.13 (2 large selling)",
-    "mint": "J7AQGgru7k1EVh1QdsazRTFtFwCh41FKQzyuo4Wxpump"
-  },
-  {
-    "t": "2026-11-22T01:31:06+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
     "t": "2026-11-22T01:31:06+00:00",
     "agent": "Wallet Watch",
     "level": "info",
@@ -15217,5 +13987,512 @@
     "reason": "too bundled: 38.84% held by linked wallets",
     "clustered_pct": 38.84,
     "cluster_count": 1
+  },
+  {
+    "t": "2026-11-22T03:55:43+00:00",
+    "agent": "Risk",
+    "level": "info",
+    "msg": "styles: 1 scalp(s); no risk shot",
+    "floor_usd": 9.75
+  },
+  {
+    "t": "2026-11-22T03:55:44+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 started"
+  },
+  {
+    "t": "2026-11-22T03:55:44+00:00",
+    "agent": "Hype Meter",
+    "level": "info",
+    "msg": "feed refresh started"
+  },
+  {
+    "t": "2026-11-22T03:55:55+00:00",
+    "agent": "Hype Meter",
+    "level": "info",
+    "msg": "telegram: 8/8 channels, 96 mint mentions"
+  },
+  {
+    "t": "2026-11-22T03:56:01+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/CryptoMoonShots/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-22T03:56:03+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 done in 18779ms: 264 mints, 77 cheap rows, 36 moving"
+  },
+  {
+    "t": "2026-11-22T03:56:07+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/SolanaMemeCoins/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-22T03:56:10+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/solana/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-22T03:56:13+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "SCAT 5m flow pressure 0.615 buyers 15 large-net $0 (0 large selling)",
+    "mint": "ujDGtj628jQUrCbgyn5SxJhbLLBNrD7QgB8neZKe4KP"
+  },
+  {
+    "t": "2026-11-22T03:56:13+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/memecoins/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-22T03:56:13+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "CLAUDEMAS 5m flow pressure 0.035 buyers 1 large-net $-498.51 (1 large selling)",
+    "mint": "F8yMeurtiymyzvQsztnvAeF6rQh9TugmqnsYm6Ynpump"
+  },
+  {
+    "t": "2026-11-22T03:56:16+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/CryptoCurrency/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-22T03:56:18+00:00",
+    "agent": "Risk",
+    "level": "info",
+    "msg": "too bundled: 11.43% held by linked wallets",
+    "mint": "9Jo1Q8fZod3dW7WnpehvcCcAS2fMn2vaq3U8yTFupump",
+    "symbol": "WINTER",
+    "reason": "too bundled: 11.43% held by linked wallets",
+    "clustered_pct": 11.43,
+    "cluster_count": 2
+  },
+  {
+    "t": "2026-11-22T03:56:18+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/pumpfun/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-22T03:56:19+00:00",
+    "agent": "Risk",
+    "level": "warn",
+    "msg": "too bundled: 37.8% held by linked wallets",
+    "mint": "82mseLFauphc2yutbaDGgViahquJ1jGVLpyof99xpump",
+    "symbol": "STREETS",
+    "reason": "too bundled: 37.8% held by linked wallets",
+    "clustered_pct": 37.8,
+    "cluster_count": 2
+  },
+  {
+    "t": "2026-11-22T03:56:24+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/SatoshiStreetBets/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-22T03:56:24+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: public RSS/Atom also failed or was rate-limited from this machine; no workaround used. The only legitimate alternative is a Reddit OAuth API app on the user's own Reddit account."
+  },
+  {
+    "t": "2026-11-22T03:56:24+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "x: no live X API in feeds.py; optional out/x_raw.jsonl not present"
+  },
+  {
+    "t": "2026-11-22T03:56:38+00:00",
+    "agent": "Hype Meter",
+    "level": "info",
+    "msg": "watchlist written: 55 mints, 0 under 30s, 0 coordinated, 52 early-vs-trending, 0 with flow"
+  },
+  {
+    "t": "2026-11-22T03:56:56+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 started"
+  },
+  {
+    "t": "2026-11-22T03:57:06+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 done in 10083ms: 276 mints, 82 cheap rows, 40 moving"
+  },
+  {
+    "t": "2026-11-22T03:57:07+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "Ferrari 5m flow pressure None buyers 0 large-net $0 (0 large selling)",
+    "mint": "3QAwqP4WT1bpUBk6BmqccExVPUdTAHkBSQkpYCz5BMAm"
+  },
+  {
+    "t": "2026-11-22T03:57:40+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 started"
+  },
+  {
+    "t": "2026-11-22T03:57:50+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 done in 9737ms: 271 mints, 82 cheap rows, 41 moving"
+  },
+  {
+    "t": "2026-11-22T03:57:51+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "SCAT 5m flow pressure 0.0 buyers 0 large-net $0 (0 large selling)",
+    "mint": "ujDGtj628jQUrCbgyn5SxJhbLLBNrD7QgB8neZKe4KP"
+  },
+  {
+    "t": "2026-11-22T03:57:56+00:00",
+    "agent": "Risk",
+    "level": "warn",
+    "msg": "too bundled: 38.79% held by linked wallets",
+    "mint": "3N6Mp8YQuVDfEtyuyJS72s4MRrgQuKY34gvYZD5Kpump",
+    "symbol": "PushCoin",
+    "reason": "too bundled: 38.79% held by linked wallets",
+    "clustered_pct": 38.79,
+    "cluster_count": 1
+  },
+  {
+    "t": "2026-11-22T03:58:01+00:00",
+    "agent": "Paper",
+    "level": "info",
+    "msg": "[PAPER-LOOP] scalp: SELL 100% NOHR: time stop 20m ($4.58)"
+  },
+  {
+    "t": "2026-11-22T03:58:24+00:00",
+    "agent": "Risk",
+    "level": "info",
+    "msg": "styles: 1 scalp(s); no risk shot",
+    "floor_usd": 9.75
+  },
+  {
+    "t": "2026-11-22T03:58:25+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 started"
+  },
+  {
+    "t": "2026-11-22T03:58:35+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 done in 9723ms: 274 mints, 88 cheap rows, 45 moving"
+  },
+  {
+    "t": "2026-11-22T03:58:37+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "SUPERGOON 5m flow pressure 0.837 buyers 4 large-net $0 (0 large selling)",
+    "mint": "4TDSMdmcaAuq4Wr8yWCxJD2WgUvA7QRvQs7vHeC7pump"
+  },
+  {
+    "t": "2026-11-22T03:58:40+00:00",
+    "agent": "Risk",
+    "level": "warn",
+    "msg": "too bundled: 37.8% held by linked wallets",
+    "mint": "82mseLFauphc2yutbaDGgViahquJ1jGVLpyof99xpump",
+    "symbol": "STREETS",
+    "reason": "too bundled: 37.8% held by linked wallets",
+    "clustered_pct": 37.8,
+    "cluster_count": 2
+  },
+  {
+    "t": "2026-11-22T03:58:53+00:00",
+    "agent": "Paper",
+    "level": "info",
+    "msg": "[PAPER-LOOP] scalp: watching Jd3NCa for 15s ($5, tier 1 only; not promoted to deep checks; scalp default $4.90 (Fomo fee $0.10/side); scalp let-winners-run: first partial 60% at +20%, stop to BE+fees, runner trails 12% from peak, exit on hesitation)"
+  },
+  {
+    "t": "2026-11-22T03:59:02+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-22T03:59:04+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-22T03:59:05+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-22T03:59:07+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-22T03:59:08+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-22T03:59:09+00:00",
+    "agent": "Paper",
+    "level": "info",
+    "msg": "[PAPER-LOOP] scalp: BUY NOHR $5 at 0.0018 (tier 1 only; not promoted to deep checks; scalp default $4.90 (Fomo fee $0.10/side); scalp let-winners-run: first partial 60% at +20%, stop to BE+fees, runner trails 12% from peak, exit on hesitation; held up over 15s (price +0.0%, 9/4 buys/sells 5m))"
+  },
+  {
+    "t": "2026-11-22T03:59:10+00:00",
+    "agent": "Risk",
+    "level": "info",
+    "msg": "styles: 1 scalp(s); no risk shot",
+    "floor_usd": 9.75
+  },
+  {
+    "t": "2026-11-22T03:59:11+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 started"
+  },
+  {
+    "t": "2026-11-22T03:59:25+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 done in 13821ms: 274 mints, 90 cheap rows, 43 moving"
+  },
+  {
+    "t": "2026-11-22T03:59:57+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 started"
+  },
+  {
+    "t": "2026-11-22T04:00:08+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 done in 11263ms: 279 mints, 93 cheap rows, 47 moving"
+  },
+  {
+    "t": "2026-11-22T04:00:09+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "Buddy 5m flow pressure 0.5 buyers 4 large-net $0 (0 large selling)",
+    "mint": "4FbPMwBu4LWA1VRXxcwg5zm1VGP54xZEUE9kV9Z3pump"
+  },
+  {
+    "t": "2026-11-22T04:00:10+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "der 5m flow pressure None buyers 0 large-net $0 (0 large selling)",
+    "mint": "FffMX5rF4q3BBMuoxrBdmSjiSZqL8b39wwqfrQjaquKc"
+  },
+  {
+    "t": "2026-11-22T04:00:11+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "VISIONARIES 5m flow pressure 0.504 buyers 94 large-net $-376.5 (7 large selling)",
+    "mint": "8RN68fGxnTLzjrJLnoNC5yGU9KoyhQFddFyh5bM6pump"
+  },
+  {
+    "t": "2026-11-22T04:00:14+00:00",
+    "agent": "Risk",
+    "level": "warn",
+    "msg": "too bundled: 38.79% held by linked wallets",
+    "mint": "3N6Mp8YQuVDfEtyuyJS72s4MRrgQuKY34gvYZD5Kpump",
+    "symbol": "PushCoin",
+    "reason": "too bundled: 38.79% held by linked wallets",
+    "clustered_pct": 38.79,
+    "cluster_count": 1
+  },
+  {
+    "t": "2026-11-22T04:01:05+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 started"
+  },
+  {
+    "t": "2026-11-22T04:01:05+00:00",
+    "agent": "Hype Meter",
+    "level": "info",
+    "msg": "feed refresh started"
+  },
+  {
+    "t": "2026-11-22T04:01:15+00:00",
+    "agent": "Hype Meter",
+    "level": "info",
+    "msg": "telegram: 8/8 channels, 96 mint mentions"
+  },
+  {
+    "t": "2026-11-22T04:01:19+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 done in 13782ms: 281 mints, 96 cheap rows, 53 moving"
+  },
+  {
+    "t": "2026-11-22T04:01:21+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/CryptoMoonShots/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-22T04:01:24+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/SolanaMemeCoins/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-22T04:01:26+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/solana/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-22T04:01:28+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "SI 5m flow pressure 0.666 buyers 10 large-net $-4.11 (1 large selling)",
+    "mint": "ZaxpaFZ1Xcz1NPeJz4gpj7LxjHSXJZ2C9j6SDkFpump"
+  },
+  {
+    "t": "2026-11-22T04:01:29+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/memecoins/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-22T04:01:29+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "VISIONAIRIES 5m flow pressure 0.501 buyers 67 large-net $-2543.28 (6 large selling)",
+    "mint": "HKtetaXpUcfdgRmoiPL9zzN6YQYCiw4AwTxe5GB1pump"
+  },
+  {
+    "t": "2026-11-22T04:01:30+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "PWEASEMAS 5m flow pressure 0.408 buyers 110 large-net $-118.59 (2 large selling)",
+    "mint": "32r8wdw19ETPVBf94MRHceibJJUHvXRmY4fGB1mipump"
+  },
+  {
+    "t": "2026-11-22T04:01:30+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "SI 5m flow pressure 0.507 buyers 42 large-net $-144.24 (5 large selling)",
+    "mint": "3SJEqqpxWczXbz32ETqttkJKcucVEkk47m5kmVW5pump"
+  },
+  {
+    "t": "2026-11-22T04:01:31+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "Sorry 5m flow pressure 0.516 buyers 37 large-net $3.84 (2 large selling)",
+    "mint": "6pRnAS4aHjYWP4VSAQV8JVZXKrQRvviHnabNvoPupump"
+  },
+  {
+    "t": "2026-11-22T04:01:32+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/CryptoCurrency/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-22T04:01:33+00:00",
+    "agent": "Risk",
+    "level": "warn",
+    "msg": "too bundled: 39.17% held by linked wallets",
+    "mint": "82mseLFauphc2yutbaDGgViahquJ1jGVLpyof99xpump",
+    "symbol": "STREETS",
+    "reason": "too bundled: 39.17% held by linked wallets",
+    "clustered_pct": 39.17,
+    "cluster_count": 2
+  },
+  {
+    "t": "2026-11-22T04:01:35+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/pumpfun/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-22T04:01:37+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/SatoshiStreetBets/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-22T04:01:37+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: public RSS/Atom also failed or was rate-limited from this machine; no workaround used. The only legitimate alternative is a Reddit OAuth API app on the user's own Reddit account."
+  },
+  {
+    "t": "2026-11-22T04:01:37+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "x: no live X API in feeds.py; optional out/x_raw.jsonl not present"
+  },
+  {
+    "t": "2026-11-22T04:01:52+00:00",
+    "agent": "Hype Meter",
+    "level": "info",
+    "msg": "watchlist written: 55 mints, 0 under 30s, 0 coordinated, 52 early-vs-trending, 0 with flow"
+  },
+  {
+    "t": "2026-11-22T04:01:58+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 started"
+  },
+  {
+    "t": "2026-11-22T04:02:12+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 done in 13453ms: 287 mints, 102 cheap rows, 58 moving"
+  },
+  {
+    "t": "2026-11-22T04:02:13+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "Buddy 5m flow pressure 0.5 buyers 4 large-net $0 (0 large selling)",
+    "mint": "4FbPMwBu4LWA1VRXxcwg5zm1VGP54xZEUE9kV9Z3pump"
+  },
+  {
+    "t": "2026-11-22T04:02:13+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "Snowman 5m flow pressure 1.0 buyers 2 large-net $0 (0 large selling)",
+    "mint": "HgRxGt6YqcRB3F8Fbqg92dQ5ooXQsfj8PYEeHUcwafWd"
+  },
+  {
+    "t": "2026-11-22T04:02:15+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "STF 5m flow pressure 0.512 buyers 28 large-net $37.84 (1 large selling)",
+    "mint": "A5e8vUGVqwhEoqPoeP9yFUbH9VnZpdRguPbxdorTpump"
+  },
+  {
+    "t": "2026-11-22T04:02:16+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "OPIUMBIRD 5m flow pressure None buyers 0 large-net $0 (0 large selling)",
+    "mint": "4xzVq7R8KV7ooA6iiWsbySL6xDPTxRY92wrxdGETpump"
+  },
+  {
+    "t": "2026-11-22T04:02:50+00:00",
+    "agent": "Risk",
+    "level": "info",
+    "msg": "styles: 1 scalp(s); no risk shot",
+    "floor_usd": 9.75
+  },
+  {
+    "t": "2026-11-22T04:02:51+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 started"
   }
 ]
