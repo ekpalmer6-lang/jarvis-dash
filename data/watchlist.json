@@ -1,13 +1,15 @@
 {
-  "updated": "2026-11-22T22:12:21+00:00",
+  "updated": "2026-11-22T22:22:11+00:00",
   "partial": false,
   "sources": {
     "telegram": {
       "ok": true,
-      "channels_ok": 8,
+      "channels_ok": 7,
       "channels": 8,
-      "mentions": 103,
-      "errors": {}
+      "mentions": 83,
+      "errors": {
+        "minibangcall": "TimeoutError: The read operation timed out"
+      }
     },
     "reddit": {
       "ok": false,
@@ -43,16 +45,16 @@
     },
     "onchain_flow": {
       "ok": true,
-      "mints_measured": 1
+      "mints_measured": 4
     },
-    "dex_trending_count": 26
+    "dex_trending_count": 46
   },
   "counts": {
-    "calls": 67,
+    "calls": 58,
     "fresh_under_30s": 0,
-    "stale_over_30s": 67,
+    "stale_over_30s": 58,
     "coordinated": 0,
-    "early_before_dex_trending": 65
+    "early_before_dex_trending": 52
   },
   "calls": [
     {
@@ -60,7 +62,7 @@
       "ticker": null,
       "first_seen": "2026-11-22T22:02:37+00:00",
       "last_seen": "2026-11-22T22:02:37+00:00",
-      "age_sec": 571,
+      "age_sec": 1159,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -90,7 +92,7 @@
       "ticker": null,
       "first_seen": "2026-11-22T18:31:38+00:00",
       "last_seen": "2026-11-22T18:31:38+00:00",
-      "age_sec": 13230,
+      "age_sec": 13818,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -118,22 +120,14 @@
     {
       "mint": "BzPyyYCTmQNq2BcfQ4ANAvCYk54rnmQEXMFvFT8RhWMi",
       "ticker": "$MCAT",
-      "first_seen": "2026-11-22T18:00:08+00:00",
-      "last_seen": "2026-11-22T20:07:12+00:00",
-      "age_sec": 15120,
-      "n_sources": 2,
+      "first_seen": "2026-11-22T18:14:12+00:00",
+      "last_seen": "2026-11-22T18:14:12+00:00",
+      "age_sec": 14864,
+      "n_sources": 1,
       "flags": [
-        "stale_over_30s",
-        "early_before_dex_trending"
+        "stale_over_30s"
       ],
       "sources": [
-        {
-          "kind": "telegram",
-          "source": "minibangcall",
-          "url": "https://t.me/minibangcall",
-          "t": "2026-11-22T18:00:08+00:00",
-          "ticker": "$MCAT"
-        },
         {
           "kind": "telegram",
           "source": "brodycalls",
@@ -142,11 +136,9 @@
           "ticker": "$MCAT"
         },
         {
-          "kind": "telegram",
-          "source": "minibangcall",
-          "url": "https://t.me/minibangcall",
-          "t": "2026-11-22T20:07:12+00:00",
-          "ticker": "$MCAT"
+          "kind": "geckoterminal",
+          "source": "trending_pools",
+          "t": "2026-11-22T22:21:52+00:00"
         }
       ],
       "symbol": "MCAT",
@@ -155,29 +147,72 @@
       "flow": {
         "pair": "9pqo6WVjKvYNnRgvPVaoTe1zZvnhtB248ChKnUmKfHH4",
         "source": "api.geckoterminal.com/pools/.../trades",
-        "windows": {},
-        "error": "HTTP 429"
+        "windows": {
+          "1m": {
+            "trades": 0,
+            "buys": 0,
+            "sells": 0,
+            "buy_usd": 0,
+            "sell_usd": 0,
+            "buy_pressure": null,
+            "unique_buyers": 0,
+            "unique_sellers": 0,
+            "large_wallets": 0,
+            "large_wallets_buying": 0,
+            "large_wallets_selling": 0,
+            "large_wallet_net_usd": 0,
+            "max_buyer_share": null,
+            "window_complete": true
+          },
+          "5m": {
+            "trades": 176,
+            "buys": 102,
+            "sells": 74,
+            "buy_usd": 6149.81,
+            "sell_usd": 3308.02,
+            "buy_pressure": 0.65,
+            "unique_buyers": 63,
+            "unique_sellers": 55,
+            "large_wallets": 7,
+            "large_wallets_buying": 5,
+            "large_wallets_selling": 2,
+            "large_wallet_net_usd": 2389.88,
+            "max_buyer_share": 0.398,
+            "window_complete": true
+          },
+          "15m": {
+            "trades": 300,
+            "buys": 165,
+            "sells": 135,
+            "buy_usd": 7418.67,
+            "sell_usd": 5823.89,
+            "buy_pressure": 0.56,
+            "unique_buyers": 94,
+            "unique_sellers": 99,
+            "large_wallets": 9,
+            "large_wallets_buying": 5,
+            "large_wallets_selling": 4,
+            "large_wallet_net_usd": 1559.83,
+            "max_buyer_share": 0.357,
+            "window_complete": false
+          }
+        },
+        "error": null,
+        "trades_returned": 300
       }
     },
     {
       "mint": "9pqo6wvjkvynnrgvpvaote1zzvnhtb248chknumkfhh4",
       "ticker": "$MCAT",
-      "first_seen": "2026-11-22T18:00:08+00:00",
+      "first_seen": "2026-11-22T18:14:12+00:00",
       "last_seen": "2026-11-22T18:14:12+00:00",
-      "age_sec": 15120,
-      "n_sources": 2,
+      "age_sec": 14864,
+      "n_sources": 1,
       "flags": [
         "stale_over_30s",
         "early_before_dex_trending"
       ],
       "sources": [
-        {
-          "kind": "telegram",
-          "source": "minibangcall",
-          "url": "https://t.me/minibangcall",
-          "t": "2026-11-22T18:00:08+00:00",
-          "ticker": "$MCAT"
-        },
         {
           "kind": "telegram",
           "source": "brodycalls",
@@ -192,7 +227,7 @@
       "ticker": null,
       "first_seen": "2026-11-22T17:30:46+00:00",
       "last_seen": "2026-11-22T17:30:46+00:00",
-      "age_sec": 16882,
+      "age_sec": 17470,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -213,8 +248,58 @@
       "flow": {
         "pair": "71PSCdZSrjUx9gG9Popgqqzn4v6zcKgpPvPh5DvcbK8Z",
         "source": "api.geckoterminal.com/pools/.../trades",
-        "windows": {},
-        "error": "HTTP 429"
+        "windows": {
+          "1m": {
+            "trades": 0,
+            "buys": 0,
+            "sells": 0,
+            "buy_usd": 0,
+            "sell_usd": 0,
+            "buy_pressure": null,
+            "unique_buyers": 0,
+            "unique_sellers": 0,
+            "large_wallets": 0,
+            "large_wallets_buying": 0,
+            "large_wallets_selling": 0,
+            "large_wallet_net_usd": 0,
+            "max_buyer_share": null,
+            "window_complete": true
+          },
+          "5m": {
+            "trades": 0,
+            "buys": 0,
+            "sells": 0,
+            "buy_usd": 0,
+            "sell_usd": 0,
+            "buy_pressure": null,
+            "unique_buyers": 0,
+            "unique_sellers": 0,
+            "large_wallets": 0,
+            "large_wallets_buying": 0,
+            "large_wallets_selling": 0,
+            "large_wallet_net_usd": 0,
+            "max_buyer_share": null,
+            "window_complete": true
+          },
+          "15m": {
+            "trades": 0,
+            "buys": 0,
+            "sells": 0,
+            "buy_usd": 0,
+            "sell_usd": 0,
+            "buy_pressure": null,
+            "unique_buyers": 0,
+            "unique_sellers": 0,
+            "large_wallets": 0,
+            "large_wallets_buying": 0,
+            "large_wallets_selling": 0,
+            "large_wallet_net_usd": 0,
+            "max_buyer_share": null,
+            "window_complete": true
+          }
+        },
+        "error": null,
+        "trades_returned": 177
       }
     },
     {
@@ -222,7 +307,7 @@
       "ticker": "$TREMP",
       "first_seen": "2026-11-22T17:19:36+00:00",
       "last_seen": "2026-11-22T17:23:20+00:00",
-      "age_sec": 17552,
+      "age_sec": 18140,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -252,51 +337,51 @@
         "source": "api.geckoterminal.com/pools/.../trades",
         "windows": {
           "1m": {
-            "trades": 9,
-            "buys": 4,
-            "sells": 5,
-            "buy_usd": 46.73,
-            "sell_usd": 292.75,
-            "buy_pressure": 0.138,
-            "unique_buyers": 4,
-            "unique_sellers": 5,
+            "trades": 0,
+            "buys": 0,
+            "sells": 0,
+            "buy_usd": 0,
+            "sell_usd": 0,
+            "buy_pressure": null,
+            "unique_buyers": 0,
+            "unique_sellers": 0,
             "large_wallets": 0,
             "large_wallets_buying": 0,
             "large_wallets_selling": 0,
             "large_wallet_net_usd": 0,
-            "max_buyer_share": 0.511,
+            "max_buyer_share": null,
             "window_complete": true
           },
           "5m": {
-            "trades": 45,
-            "buys": 25,
-            "sells": 20,
-            "buy_usd": 749.28,
-            "sell_usd": 614.73,
-            "buy_pressure": 0.549,
-            "unique_buyers": 22,
-            "unique_sellers": 18,
+            "trades": 22,
+            "buys": 13,
+            "sells": 9,
+            "buy_usd": 241.09,
+            "sell_usd": 149.29,
+            "buy_pressure": 0.618,
+            "unique_buyers": 6,
+            "unique_sellers": 9,
             "large_wallets": 0,
             "large_wallets_buying": 0,
             "large_wallets_selling": 0,
             "large_wallet_net_usd": 0,
-            "max_buyer_share": 0.177,
+            "max_buyer_share": 0.806,
             "window_complete": true
           },
           "15m": {
-            "trades": 66,
-            "buys": 39,
-            "sells": 27,
-            "buy_usd": 1339.28,
-            "sell_usd": 836.96,
-            "buy_pressure": 0.615,
-            "unique_buyers": 31,
-            "unique_sellers": 22,
-            "large_wallets": 2,
-            "large_wallets_buying": 1,
-            "large_wallets_selling": 1,
-            "large_wallet_net_usd": 75.95,
-            "max_buyer_share": 0.156,
+            "trades": 174,
+            "buys": 96,
+            "sells": 78,
+            "buy_usd": 1927.3,
+            "sell_usd": 1571.29,
+            "buy_pressure": 0.551,
+            "unique_buyers": 71,
+            "unique_sellers": 65,
+            "large_wallets": 0,
+            "large_wallets_buying": 0,
+            "large_wallets_selling": 0,
+            "large_wallet_net_usd": 0,
+            "max_buyer_share": 0.101,
             "window_complete": true
           }
         },
@@ -309,7 +394,7 @@
       "ticker": "$GIB",
       "first_seen": "2026-11-22T17:18:43+00:00",
       "last_seen": "2026-11-22T17:18:43+00:00",
-      "age_sec": 17605,
+      "age_sec": 18193,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -330,7 +415,7 @@
       "ticker": "$GIB",
       "first_seen": "2026-11-22T17:15:31+00:00",
       "last_seen": "2026-11-22T17:18:43+00:00",
-      "age_sec": 17797,
+      "age_sec": 18385,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -358,8 +443,58 @@
       "flow": {
         "pair": "5AU2mriXkdknbx7LgftTcdCvHzvyBMZruLKHMVHXGR2c",
         "source": "api.geckoterminal.com/pools/.../trades",
-        "windows": {},
-        "error": "HTTP 429"
+        "windows": {
+          "1m": {
+            "trades": 0,
+            "buys": 0,
+            "sells": 0,
+            "buy_usd": 0,
+            "sell_usd": 0,
+            "buy_pressure": null,
+            "unique_buyers": 0,
+            "unique_sellers": 0,
+            "large_wallets": 0,
+            "large_wallets_buying": 0,
+            "large_wallets_selling": 0,
+            "large_wallet_net_usd": 0,
+            "max_buyer_share": null,
+            "window_complete": true
+          },
+          "5m": {
+            "trades": 0,
+            "buys": 0,
+            "sells": 0,
+            "buy_usd": 0,
+            "sell_usd": 0,
+            "buy_pressure": null,
+            "unique_buyers": 0,
+            "unique_sellers": 0,
+            "large_wallets": 0,
+            "large_wallets_buying": 0,
+            "large_wallets_selling": 0,
+            "large_wallet_net_usd": 0,
+            "max_buyer_share": null,
+            "window_complete": true
+          },
+          "15m": {
+            "trades": 24,
+            "buys": 14,
+            "sells": 10,
+            "buy_usd": 222.19,
+            "sell_usd": 636.8,
+            "buy_pressure": 0.259,
+            "unique_buyers": 10,
+            "unique_sellers": 9,
+            "large_wallets": 1,
+            "large_wallets_buying": 0,
+            "large_wallets_selling": 1,
+            "large_wallet_net_usd": -209.75,
+            "max_buyer_share": 0.217,
+            "window_complete": true
+          }
+        },
+        "error": null,
+        "trades_returned": 300
       }
     },
     {
@@ -367,7 +502,7 @@
       "ticker": null,
       "first_seen": "2026-11-22T16:42:49+00:00",
       "last_seen": "2026-11-22T16:43:44+00:00",
-      "age_sec": 19759,
+      "age_sec": 20347,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -395,7 +530,7 @@
       "ticker": "$34",
       "first_seen": "2026-11-22T16:41:12+00:00",
       "last_seen": "2026-11-22T16:41:12+00:00",
-      "age_sec": 19856,
+      "age_sec": 20444,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -416,7 +551,7 @@
       "ticker": "$DRING",
       "first_seen": "2026-11-22T16:40:29+00:00",
       "last_seen": "2026-11-22T16:40:29+00:00",
-      "age_sec": 19899,
+      "age_sec": 20487,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -437,7 +572,7 @@
       "ticker": "$DRING",
       "first_seen": "2026-11-22T16:38:47+00:00",
       "last_seen": "2026-11-22T16:40:29+00:00",
-      "age_sec": 20001,
+      "age_sec": 20589,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -465,11 +600,10 @@
       "ticker": "$SNOWBALL",
       "first_seen": "2026-11-22T16:36:10+00:00",
       "last_seen": "2026-11-22T16:36:10+00:00",
-      "age_sec": 20158,
+      "age_sec": 20746,
       "n_sources": 1,
       "flags": [
-        "stale_over_30s",
-        "early_before_dex_trending"
+        "stale_over_30s"
       ],
       "sources": [
         {
@@ -478,6 +612,11 @@
           "url": "https://t.me/alphakollswithins",
           "t": "2026-11-22T16:36:10+00:00",
           "ticker": "$SNOWBALL"
+        },
+        {
+          "kind": "geckoterminal",
+          "source": "trending_pools",
+          "t": "2026-11-22T22:21:52+00:00"
         }
       ]
     },
@@ -486,7 +625,7 @@
       "ticker": "$SNOWBALL",
       "first_seen": "2026-11-22T16:36:10+00:00",
       "last_seen": "2026-11-22T16:36:10+00:00",
-      "age_sec": 20158,
+      "age_sec": 20746,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -503,74 +642,11 @@
       ]
     },
     {
-      "mint": "8eyeL2ndAM1r3bShu8LLkAma8FkgzsFg1LMMCbjHpump",
-      "ticker": "$FRANK",
-      "first_seen": "2026-11-22T16:00:08+00:00",
-      "last_seen": "2026-11-22T16:00:08+00:00",
-      "age_sec": 22320,
-      "n_sources": 1,
-      "flags": [
-        "stale_over_30s",
-        "early_before_dex_trending"
-      ],
-      "sources": [
-        {
-          "kind": "telegram",
-          "source": "minibangcall",
-          "url": "https://t.me/minibangcall",
-          "t": "2026-11-22T16:00:08+00:00",
-          "ticker": "$FRANK"
-        }
-      ]
-    },
-    {
-      "mint": "4ecpkxwmfrpq9wne1icdy9aaupyjkjznqtppdaxmfbxg",
-      "ticker": "$FRANK",
-      "first_seen": "2026-11-22T16:00:08+00:00",
-      "last_seen": "2026-11-22T16:00:08+00:00",
-      "age_sec": 22320,
-      "n_sources": 1,
-      "flags": [
-        "stale_over_30s",
-        "early_before_dex_trending"
-      ],
-      "sources": [
-        {
-          "kind": "telegram",
-          "source": "minibangcall",
-          "url": "https://t.me/minibangcall",
-          "t": "2026-11-22T16:00:08+00:00",
-          "ticker": "$FRANK"
-        }
-      ]
-    },
-    {
-      "mint": "3K6EUFoAE8zngTFMfPavqcMFhDqYTRemoaXYAjNPpump",
-      "ticker": "$GIFTER",
-      "first_seen": "2026-11-22T14:01:06+00:00",
-      "last_seen": "2026-11-22T14:01:06+00:00",
-      "age_sec": 29462,
-      "n_sources": 1,
-      "flags": [
-        "stale_over_30s",
-        "early_before_dex_trending"
-      ],
-      "sources": [
-        {
-          "kind": "telegram",
-          "source": "minibangcall",
-          "url": "https://t.me/minibangcall",
-          "t": "2026-11-22T14:01:06+00:00",
-          "ticker": "$GIFTER"
-        }
-      ]
-    },
-    {
       "mint": "8fSUYVnTy4r5fZUksjzKexLq2Tx96K3UPdYRvW5XWJ9t",
       "ticker": null,
       "first_seen": "2026-11-22T12:24:49+00:00",
       "last_seen": "2026-11-22T12:24:49+00:00",
-      "age_sec": 35239,
+      "age_sec": 35827,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -588,23 +664,16 @@
     },
     {
       "mint": "95NAbTyZopHGJK9TuisJZUHKAZSqRoSB3JPfqAqHpump",
-      "ticker": "$HIPPO",
-      "first_seen": "2026-11-22T11:00:21+00:00",
+      "ticker": "$hippocoin",
+      "first_seen": "2026-11-22T11:42:06+00:00",
       "last_seen": "2026-11-22T11:42:06+00:00",
-      "age_sec": 40307,
-      "n_sources": 2,
+      "age_sec": 38390,
+      "n_sources": 1,
       "flags": [
         "stale_over_30s",
         "early_before_dex_trending"
       ],
       "sources": [
-        {
-          "kind": "telegram",
-          "source": "minibangcall",
-          "url": "https://t.me/minibangcall",
-          "t": "2026-11-22T11:00:21+00:00",
-          "ticker": "$HIPPO"
-        },
         {
           "kind": "telegram",
           "source": "brodycalls",
@@ -616,23 +685,16 @@
     },
     {
       "mint": "6mwm4jfd9akcctmynqe3qi5hf27sjdt2sqsfbjgyjgcr",
-      "ticker": "$HIPPO",
-      "first_seen": "2026-11-22T11:00:21+00:00",
+      "ticker": "$hippocoin",
+      "first_seen": "2026-11-22T11:42:06+00:00",
       "last_seen": "2026-11-22T11:42:06+00:00",
-      "age_sec": 40307,
-      "n_sources": 2,
+      "age_sec": 38390,
+      "n_sources": 1,
       "flags": [
         "stale_over_30s",
         "early_before_dex_trending"
       ],
       "sources": [
-        {
-          "kind": "telegram",
-          "source": "minibangcall",
-          "url": "https://t.me/minibangcall",
-          "t": "2026-11-22T11:00:21+00:00",
-          "ticker": "$HIPPO"
-        },
         {
           "kind": "telegram",
           "source": "brodycalls",
@@ -647,7 +709,7 @@
       "ticker": "$30",
       "first_seen": "2026-11-22T09:41:46+00:00",
       "last_seen": "2026-11-22T09:41:46+00:00",
-      "age_sec": 45022,
+      "age_sec": 45610,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -668,7 +730,7 @@
       "ticker": null,
       "first_seen": "2026-11-22T08:34:50+00:00",
       "last_seen": "2026-11-22T08:37:38+00:00",
-      "age_sec": 49038,
+      "age_sec": 49626,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -696,7 +758,7 @@
       "ticker": null,
       "first_seen": "2026-11-22T08:31:21+00:00",
       "last_seen": "2026-11-22T08:31:21+00:00",
-      "age_sec": 49247,
+      "age_sec": 49835,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -713,32 +775,11 @@
       ]
     },
     {
-      "mint": "kPqBsUZuogprbq15ZpACwDzbUHSAxTxbhRrxmrDpump",
-      "ticker": "$CATEMAS",
-      "first_seen": "2026-11-22T08:00:20+00:00",
-      "last_seen": "2026-11-22T08:00:20+00:00",
-      "age_sec": 51108,
-      "n_sources": 1,
-      "flags": [
-        "stale_over_30s",
-        "early_before_dex_trending"
-      ],
-      "sources": [
-        {
-          "kind": "telegram",
-          "source": "minibangcall",
-          "url": "https://t.me/minibangcall",
-          "t": "2026-11-22T08:00:20+00:00",
-          "ticker": "$CATEMAS"
-        }
-      ]
-    },
-    {
       "mint": "7VtNjQu7GGPX5A1CowMxJjfFsPkZsuJ3AoSQdzHTpump",
       "ticker": "$LAZARUS",
       "first_seen": "2026-11-22T06:51:51+00:00",
       "last_seen": "2026-11-22T06:51:51+00:00",
-      "age_sec": 55217,
+      "age_sec": 55805,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -755,11 +796,43 @@
       ]
     },
     {
-      "mint": "9msk9ehERMECbvsp3mvNabSXy2k7GNcrxJgdWfh7pump",
-      "ticker": "$Win",
-      "first_seen": "2026-11-22T05:00:20+00:00",
-      "last_seen": "2026-11-22T05:00:20+00:00",
-      "age_sec": 61908,
+      "mint": "EoV9JQYi57tqjyQbWLdXVarYpEu82FsP8SDnkbFmpump",
+      "ticker": "$BUST",
+      "first_seen": "2026-11-22T02:58:57+00:00",
+      "last_seen": "2026-11-22T02:58:57+00:00",
+      "age_sec": 69779,
+      "n_sources": 1,
+      "flags": [
+        "stale_over_30s"
+      ],
+      "sources": [
+        {
+          "kind": "telegram",
+          "source": "michacalls",
+          "url": "https://t.me/michacalls",
+          "t": "2026-11-22T02:58:57+00:00",
+          "ticker": "$BUST"
+        },
+        {
+          "kind": "dexscreener",
+          "source": "token-boosts/top/v1",
+          "t": "2026-11-22T22:21:52+00:00",
+          "url": "https://api.dexscreener.com/token-boosts/top/v1"
+        },
+        {
+          "kind": "dexscreener",
+          "source": "token-boosts/latest/v1",
+          "t": "2026-11-22T22:21:52+00:00",
+          "url": "https://api.dexscreener.com/token-boosts/latest/v1"
+        }
+      ]
+    },
+    {
+      "mint": "dxusprkbwt81ib46q2m5a9yumo1j1dnymu6tbmhvhjw9",
+      "ticker": "$BUST",
+      "first_seen": "2026-11-22T02:58:57+00:00",
+      "last_seen": "2026-11-22T02:58:57+00:00",
+      "age_sec": 69779,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -768,10 +841,10 @@
       "sources": [
         {
           "kind": "telegram",
-          "source": "minibangcall",
-          "url": "https://t.me/minibangcall",
-          "t": "2026-11-22T05:00:20+00:00",
-          "ticker": "$Win"
+          "source": "michacalls",
+          "url": "https://t.me/michacalls",
+          "t": "2026-11-22T02:58:57+00:00",
+          "ticker": "$BUST"
         }
       ]
     },
@@ -780,11 +853,10 @@
       "ticker": null,
       "first_seen": "2026-11-22T01:12:07+00:00",
       "last_seen": "2026-11-22T10:42:38+00:00",
-      "age_sec": 75601,
+      "age_sec": 76189,
       "n_sources": 1,
       "flags": [
-        "stale_over_30s",
-        "early_before_dex_trending"
+        "stale_over_30s"
       ],
       "sources": [
         {
@@ -800,6 +872,11 @@
           "url": "https://t.me/lowtaxsolana",
           "t": "2026-11-22T10:42:38+00:00",
           "ticker": null
+        },
+        {
+          "kind": "geckoterminal",
+          "source": "trending_pools",
+          "t": "2026-11-22T22:21:52+00:00"
         }
       ]
     },
@@ -808,11 +885,10 @@
       "ticker": "$sidoor",
       "first_seen": "2026-11-21T22:23:43+00:00",
       "last_seen": "2026-11-21T23:07:19+00:00",
-      "age_sec": 85705,
+      "age_sec": 86293,
       "n_sources": 1,
       "flags": [
-        "stale_over_30s",
-        "early_before_dex_trending"
+        "stale_over_30s"
       ],
       "sources": [
         {
@@ -835,6 +911,11 @@
           "url": "https://t.me/alphakollswithins",
           "t": "2026-11-21T23:07:19+00:00",
           "ticker": "$SIDOOR"
+        },
+        {
+          "kind": "geckoterminal",
+          "source": "trending_pools",
+          "t": "2026-11-22T22:21:52+00:00"
         }
       ]
     },
@@ -843,7 +924,7 @@
       "ticker": "$27",
       "first_seen": "2026-11-21T17:51:09+00:00",
       "last_seen": "2026-11-21T17:51:09+00:00",
-      "age_sec": 102059,
+      "age_sec": 102647,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -864,11 +945,10 @@
       "ticker": "$singularity",
       "first_seen": "2026-11-21T17:39:33+00:00",
       "last_seen": "2026-11-22T17:17:57+00:00",
-      "age_sec": 102755,
+      "age_sec": 103343,
       "n_sources": 1,
       "flags": [
-        "stale_over_30s",
-        "early_before_dex_trending"
+        "stale_over_30s"
       ],
       "sources": [
         {
@@ -891,45 +971,11 @@
           "url": "https://t.me/brodycalls",
           "t": "2026-11-22T17:17:57+00:00",
           "ticker": "$singularity"
-        }
-      ]
-    },
-    {
-      "mint": "3b7WvfRxRaoMuq4j6JWJzrL5mym3Km3QzfX5dqCopump",
-      "ticker": "$Bigfoot",
-      "first_seen": "2026-11-21T16:00:08+00:00",
-      "last_seen": "2026-11-21T18:11:21+00:00",
-      "age_sec": 108720,
-      "n_sources": 1,
-      "flags": [
-        "stale_over_30s"
-      ],
-      "sources": [
-        {
-          "kind": "telegram",
-          "source": "minibangcall",
-          "url": "https://t.me/minibangcall",
-          "t": "2026-11-21T16:00:08+00:00",
-          "ticker": "$Bigfoot"
         },
         {
-          "kind": "telegram",
-          "source": "minibangcall",
-          "url": "https://t.me/minibangcall",
-          "t": "2026-11-21T18:11:21+00:00",
-          "ticker": "$BIGFOOT"
-        },
-        {
-          "kind": "dexscreener",
-          "source": "token-boosts/top/v1",
-          "t": "2026-11-22T22:12:04+00:00",
-          "url": "https://api.dexscreener.com/token-boosts/top/v1"
-        },
-        {
-          "kind": "dexscreener",
-          "source": "token-boosts/latest/v1",
-          "t": "2026-11-22T22:12:04+00:00",
-          "url": "https://api.dexscreener.com/token-boosts/latest/v1"
+          "kind": "geckoterminal",
+          "source": "trending_pools",
+          "t": "2026-11-22T22:21:52+00:00"
         }
       ]
     },
@@ -938,7 +984,7 @@
       "ticker": "$NOHR",
       "first_seen": "2026-11-21T15:45:48+00:00",
       "last_seen": "2026-11-21T17:31:51+00:00",
-      "age_sec": 109580,
+      "age_sec": 110168,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -1015,7 +1061,7 @@
       "ticker": "$NOHR",
       "first_seen": "2026-11-21T15:45:48+00:00",
       "last_seen": "2026-11-21T17:30:16+00:00",
-      "age_sec": 109580,
+      "age_sec": 110168,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -1064,7 +1110,7 @@
       "ticker": "$HUSS",
       "first_seen": "2026-11-21T15:15:51+00:00",
       "last_seen": "2026-11-21T15:15:51+00:00",
-      "age_sec": 111377,
+      "age_sec": 111965,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -1081,113 +1127,11 @@
       ]
     },
     {
-      "mint": "EoV9JQYi57tqjyQbWLdXVarYpEu82FsP8SDnkbFmpump",
-      "ticker": "$Bust",
-      "first_seen": "2026-11-21T14:00:16+00:00",
-      "last_seen": "2026-11-22T02:58:57+00:00",
-      "age_sec": 115912,
-      "n_sources": 2,
-      "flags": [
-        "stale_over_30s"
-      ],
-      "sources": [
-        {
-          "kind": "telegram",
-          "source": "minibangcall",
-          "url": "https://t.me/minibangcall",
-          "t": "2026-11-21T14:00:16+00:00",
-          "ticker": "$Bust"
-        },
-        {
-          "kind": "telegram",
-          "source": "minibangcall",
-          "url": "https://t.me/minibangcall",
-          "t": "2026-11-21T17:39:42+00:00",
-          "ticker": "$49"
-        },
-        {
-          "kind": "telegram",
-          "source": "minibangcall",
-          "url": "https://t.me/minibangcall",
-          "t": "2026-11-21T17:39:49+00:00",
-          "ticker": "$BUST"
-        },
-        {
-          "kind": "telegram",
-          "source": "michacalls",
-          "url": "https://t.me/michacalls",
-          "t": "2026-11-22T02:58:57+00:00",
-          "ticker": "$BUST"
-        },
-        {
-          "kind": "dexscreener",
-          "source": "token-boosts/top/v1",
-          "t": "2026-11-22T22:12:04+00:00",
-          "url": "https://api.dexscreener.com/token-boosts/top/v1"
-        },
-        {
-          "kind": "dexscreener",
-          "source": "token-boosts/latest/v1",
-          "t": "2026-11-22T22:12:04+00:00",
-          "url": "https://api.dexscreener.com/token-boosts/latest/v1"
-        }
-      ]
-    },
-    {
-      "mint": "dxusprkbwt81ib46q2m5a9yumo1j1dnymu6tbmhvhjw9",
-      "ticker": "$Bust",
-      "first_seen": "2026-11-21T14:00:16+00:00",
-      "last_seen": "2026-11-22T02:58:57+00:00",
-      "age_sec": 115912,
-      "n_sources": 2,
-      "flags": [
-        "stale_over_30s",
-        "early_before_dex_trending"
-      ],
-      "sources": [
-        {
-          "kind": "telegram",
-          "source": "minibangcall",
-          "url": "https://t.me/minibangcall",
-          "t": "2026-11-21T14:00:16+00:00",
-          "ticker": "$Bust"
-        },
-        {
-          "kind": "telegram",
-          "source": "michacalls",
-          "url": "https://t.me/michacalls",
-          "t": "2026-11-22T02:58:57+00:00",
-          "ticker": "$BUST"
-        }
-      ]
-    },
-    {
-      "mint": "C77wTNSwkorDNDhQTujY39xJJNzG3q78MMRx4EDzpump",
-      "ticker": "$Will",
-      "first_seen": "2026-11-21T12:10:34+00:00",
-      "last_seen": "2026-11-21T12:10:34+00:00",
-      "age_sec": 122494,
-      "n_sources": 1,
-      "flags": [
-        "stale_over_30s",
-        "early_before_dex_trending"
-      ],
-      "sources": [
-        {
-          "kind": "telegram",
-          "source": "minibangcall",
-          "url": "https://t.me/minibangcall",
-          "t": "2026-11-21T12:10:34+00:00",
-          "ticker": "$Will"
-        }
-      ]
-    },
-    {
       "mint": "DUZrwdjEthcJ99ZiRXr31UuqTohoTg7VjTEyfGdBpump",
       "ticker": null,
       "first_seen": "2026-11-21T10:00:13+00:00",
       "last_seen": "2026-11-21T10:00:13+00:00",
-      "age_sec": 130315,
+      "age_sec": 130903,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -1208,7 +1152,7 @@
       "ticker": "$284K",
       "first_seen": "2026-11-21T09:55:20+00:00",
       "last_seen": "2026-11-21T09:55:20+00:00",
-      "age_sec": 130608,
+      "age_sec": 131196,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -1229,7 +1173,7 @@
       "ticker": null,
       "first_seen": "2026-11-21T09:02:54+00:00",
       "last_seen": "2026-11-21T09:02:54+00:00",
-      "age_sec": 133754,
+      "age_sec": 134342,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -1250,7 +1194,7 @@
       "ticker": "$GTAVI",
       "first_seen": "2026-11-21T08:25:05+00:00",
       "last_seen": "2026-11-21T08:25:05+00:00",
-      "age_sec": 136023,
+      "age_sec": 136611,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -1271,7 +1215,7 @@
       "ticker": null,
       "first_seen": "2026-11-21T06:40:35+00:00",
       "last_seen": "2026-11-21T06:40:35+00:00",
-      "age_sec": 142293,
+      "age_sec": 142881,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -1288,60 +1232,11 @@
       ]
     },
     {
-      "mint": "C2nrwWDQ72yjtLiCCpJDBpzv1Se5eniAVqadTvAdpump",
-      "ticker": "$PENNY",
-      "first_seen": "2026-11-21T05:00:07+00:00",
-      "last_seen": "2026-11-21T05:00:07+00:00",
-      "age_sec": 148321,
-      "n_sources": 1,
-      "flags": [
-        "stale_over_30s",
-        "early_before_dex_trending"
-      ],
-      "sources": [
-        {
-          "kind": "telegram",
-          "source": "minibangcall",
-          "url": "https://t.me/minibangcall",
-          "t": "2026-11-21T05:00:07+00:00",
-          "ticker": "$PENNY"
-        }
-      ]
-    },
-    {
-      "mint": "CGH5y96ToZjReNBzznCXys3aohQXiZc6B7bZ26UPpump",
-      "ticker": "$14",
-      "first_seen": "2026-11-21T00:46:32+00:00",
-      "last_seen": "2026-11-21T00:48:23+00:00",
-      "age_sec": 163536,
-      "n_sources": 1,
-      "flags": [
-        "stale_over_30s",
-        "early_before_dex_trending"
-      ],
-      "sources": [
-        {
-          "kind": "telegram",
-          "source": "minibangcall",
-          "url": "https://t.me/minibangcall",
-          "t": "2026-11-21T00:46:32+00:00",
-          "ticker": "$14"
-        },
-        {
-          "kind": "telegram",
-          "source": "minibangcall",
-          "url": "https://t.me/minibangcall",
-          "t": "2026-11-21T00:48:23+00:00",
-          "ticker": "$19"
-        }
-      ]
-    },
-    {
       "mint": "BYKQkHKMWHidNBLQXgt7NX4PLUtJZRYGLWQYkJzPGenX",
       "ticker": "$TRADER",
       "first_seen": "2026-11-20T23:51:45+00:00",
       "last_seen": "2026-11-20T23:51:45+00:00",
-      "age_sec": 166823,
+      "age_sec": 167411,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -1362,7 +1257,7 @@
       "ticker": "$70",
       "first_seen": "2026-11-20T22:07:20+00:00",
       "last_seen": "2026-11-20T22:07:20+00:00",
-      "age_sec": 173088,
+      "age_sec": 173676,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -1383,7 +1278,7 @@
       "ticker": null,
       "first_seen": "2026-11-20T21:28:59+00:00",
       "last_seen": "2026-11-20T21:28:59+00:00",
-      "age_sec": 175389,
+      "age_sec": 175977,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -1404,7 +1299,7 @@
       "ticker": "$SOUVENIR",
       "first_seen": "2026-11-20T21:26:04+00:00",
       "last_seen": "2026-11-20T21:26:04+00:00",
-      "age_sec": 175564,
+      "age_sec": 176152,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -1425,7 +1320,7 @@
       "ticker": "$67",
       "first_seen": "2026-11-20T21:16:20+00:00",
       "last_seen": "2026-11-20T21:16:20+00:00",
-      "age_sec": 176148,
+      "age_sec": 176736,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -1446,7 +1341,7 @@
       "ticker": "$patrick",
       "first_seen": "2026-11-20T20:27:48+00:00",
       "last_seen": "2026-11-20T20:27:48+00:00",
-      "age_sec": 179060,
+      "age_sec": 179648,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -1467,7 +1362,7 @@
       "ticker": "$55",
       "first_seen": "2026-11-20T18:56:35+00:00",
       "last_seen": "2026-11-20T18:56:35+00:00",
-      "age_sec": 184533,
+      "age_sec": 185121,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -1488,7 +1383,7 @@
       "ticker": null,
       "first_seen": "2026-11-20T17:18:46+00:00",
       "last_seen": "2026-11-20T17:18:46+00:00",
-      "age_sec": 190402,
+      "age_sec": 190990,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -1509,7 +1404,7 @@
       "ticker": null,
       "first_seen": "2026-11-20T16:21:22+00:00",
       "last_seen": "2026-11-20T16:21:22+00:00",
-      "age_sec": 193846,
+      "age_sec": 194434,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -1530,7 +1425,7 @@
       "ticker": "$91",
       "first_seen": "2026-11-20T15:00:30+00:00",
       "last_seen": "2026-11-20T15:00:30+00:00",
-      "age_sec": 198698,
+      "age_sec": 199286,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -1551,7 +1446,7 @@
       "ticker": "$89",
       "first_seen": "2026-11-20T00:00:44+00:00",
       "last_seen": "2026-11-20T00:00:44+00:00",
-      "age_sec": 252684,
+      "age_sec": 253272,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -1572,7 +1467,7 @@
       "ticker": "$370",
       "first_seen": "2026-11-19T20:53:17+00:00",
       "last_seen": "2026-11-19T20:53:17+00:00",
-      "age_sec": 263931,
+      "age_sec": 264519,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -1593,7 +1488,7 @@
       "ticker": "$83",
       "first_seen": "2026-11-19T16:36:19+00:00",
       "last_seen": "2026-11-19T16:36:19+00:00",
-      "age_sec": 279349,
+      "age_sec": 279937,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -1614,7 +1509,7 @@
       "ticker": "$110",
       "first_seen": "2026-11-19T16:33:39+00:00",
       "last_seen": "2026-11-19T16:33:39+00:00",
-      "age_sec": 279509,
+      "age_sec": 280097,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -1635,7 +1530,7 @@
       "ticker": "$150",
       "first_seen": "2026-11-19T16:31:45+00:00",
       "last_seen": "2026-11-19T16:31:45+00:00",
-      "age_sec": 279623,
+      "age_sec": 280211,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -1656,7 +1551,7 @@
       "ticker": "$159",
       "first_seen": "2026-11-19T16:31:07+00:00",
       "last_seen": "2026-11-19T16:31:07+00:00",
-      "age_sec": 279661,
+      "age_sec": 280249,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -1677,7 +1572,7 @@
       "ticker": null,
       "first_seen": "2026-11-19T05:09:47+00:00",
       "last_seen": "2026-11-19T05:10:11+00:00",
-      "age_sec": 320541,
+      "age_sec": 321129,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -1705,7 +1600,7 @@
       "ticker": null,
       "first_seen": "2026-11-18T16:29:25+00:00",
       "last_seen": "2026-11-18T16:29:25+00:00",
-      "age_sec": 366163,
+      "age_sec": 366751,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -1726,7 +1621,7 @@
       "ticker": "$108",
       "first_seen": "2026-11-18T16:00:30+00:00",
       "last_seen": "2026-11-18T16:00:30+00:00",
-      "age_sec": 367898,
+      "age_sec": 368486,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -1747,7 +1642,7 @@
       "ticker": "$225",
       "first_seen": "2026-11-18T11:10:33+00:00",
       "last_seen": "2026-11-18T11:10:33+00:00",
-      "age_sec": 385295,
+      "age_sec": 385883,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -1768,7 +1663,7 @@
       "ticker": "$65",
       "first_seen": "2026-11-18T11:03:12+00:00",
       "last_seen": "2026-11-18T11:06:18+00:00",
-      "age_sec": 385736,
+      "age_sec": 386324,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -1796,7 +1691,7 @@
       "ticker": "$398",
       "first_seen": "2026-11-16T19:04:53+00:00",
       "last_seen": "2026-11-16T19:05:45+00:00",
-      "age_sec": 529635,
+      "age_sec": 530223,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -1824,7 +1719,7 @@
       "ticker": "$59",
       "first_seen": "2026-11-16T16:58:41+00:00",
       "last_seen": "2026-11-16T16:58:41+00:00",
-      "age_sec": 537207,
+      "age_sec": 537795,
       "n_sources": 1,
       "flags": [
         "stale_over_30s",
@@ -1846,13 +1741,13 @@
       {
         "kind": "dexscreener",
         "source": "token-boosts/top/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/top/v1"
       },
       {
         "kind": "dexscreener",
         "source": "token-boosts/latest/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/latest/v1"
       }
     ],
@@ -1860,13 +1755,13 @@
       {
         "kind": "dexscreener",
         "source": "token-boosts/top/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/top/v1"
       },
       {
         "kind": "dexscreener",
         "source": "token-boosts/latest/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/latest/v1"
       }
     ],
@@ -1874,13 +1769,13 @@
       {
         "kind": "dexscreener",
         "source": "token-boosts/top/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/top/v1"
       },
       {
         "kind": "dexscreener",
         "source": "token-boosts/latest/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/latest/v1"
       }
     ],
@@ -1888,27 +1783,32 @@
       {
         "kind": "dexscreener",
         "source": "token-boosts/top/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/top/v1"
       },
       {
         "kind": "dexscreener",
         "source": "token-boosts/latest/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/latest/v1"
+      },
+      {
+        "kind": "geckoterminal",
+        "source": "trending_pools",
+        "t": "2026-11-22T22:21:52+00:00"
       }
     ],
     "HsprHxBRgiVaQdRf3TnKNuZZtaX9JUSPgMFdAkk6pump": [
       {
         "kind": "dexscreener",
         "source": "token-boosts/top/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/top/v1"
       },
       {
         "kind": "dexscreener",
         "source": "token-boosts/latest/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/latest/v1"
       }
     ],
@@ -1916,13 +1816,13 @@
       {
         "kind": "dexscreener",
         "source": "token-boosts/top/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/top/v1"
       },
       {
         "kind": "dexscreener",
         "source": "token-boosts/latest/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/latest/v1"
       }
     ],
@@ -1930,13 +1830,13 @@
       {
         "kind": "dexscreener",
         "source": "token-boosts/top/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/top/v1"
       },
       {
         "kind": "dexscreener",
         "source": "token-boosts/latest/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/latest/v1"
       }
     ],
@@ -1944,13 +1844,13 @@
       {
         "kind": "dexscreener",
         "source": "token-boosts/top/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/top/v1"
       },
       {
         "kind": "dexscreener",
         "source": "token-boosts/latest/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/latest/v1"
       }
     ],
@@ -1958,13 +1858,13 @@
       {
         "kind": "dexscreener",
         "source": "token-boosts/top/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/top/v1"
       },
       {
         "kind": "dexscreener",
         "source": "token-boosts/latest/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/latest/v1"
       }
     ],
@@ -1972,13 +1872,13 @@
       {
         "kind": "dexscreener",
         "source": "token-boosts/top/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/top/v1"
       },
       {
         "kind": "dexscreener",
         "source": "token-boosts/latest/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/latest/v1"
       }
     ],
@@ -1986,13 +1886,13 @@
       {
         "kind": "dexscreener",
         "source": "token-boosts/top/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/top/v1"
       },
       {
         "kind": "dexscreener",
         "source": "token-boosts/latest/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/latest/v1"
       }
     ],
@@ -2000,13 +1900,13 @@
       {
         "kind": "dexscreener",
         "source": "token-boosts/top/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/top/v1"
       },
       {
         "kind": "dexscreener",
         "source": "token-boosts/latest/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/latest/v1"
       }
     ],
@@ -2014,13 +1914,13 @@
       {
         "kind": "dexscreener",
         "source": "token-boosts/top/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/top/v1"
       },
       {
         "kind": "dexscreener",
         "source": "token-boosts/latest/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/latest/v1"
       }
     ],
@@ -2028,13 +1928,13 @@
       {
         "kind": "dexscreener",
         "source": "token-boosts/top/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/top/v1"
       },
       {
         "kind": "dexscreener",
         "source": "token-boosts/latest/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/latest/v1"
       }
     ],
@@ -2042,13 +1942,13 @@
       {
         "kind": "dexscreener",
         "source": "token-boosts/top/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/top/v1"
       },
       {
         "kind": "dexscreener",
         "source": "token-boosts/latest/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/latest/v1"
       }
     ],
@@ -2056,13 +1956,13 @@
       {
         "kind": "dexscreener",
         "source": "token-boosts/top/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/top/v1"
       },
       {
         "kind": "dexscreener",
         "source": "token-boosts/latest/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/latest/v1"
       }
     ],
@@ -2070,13 +1970,13 @@
       {
         "kind": "dexscreener",
         "source": "token-boosts/top/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/top/v1"
       },
       {
         "kind": "dexscreener",
         "source": "token-boosts/latest/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/latest/v1"
       }
     ],
@@ -2084,13 +1984,13 @@
       {
         "kind": "dexscreener",
         "source": "token-boosts/top/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/top/v1"
       },
       {
         "kind": "dexscreener",
         "source": "token-boosts/latest/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/latest/v1"
       }
     ],
@@ -2098,13 +1998,13 @@
       {
         "kind": "dexscreener",
         "source": "token-boosts/top/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/top/v1"
       },
       {
         "kind": "dexscreener",
         "source": "token-boosts/latest/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/latest/v1"
       }
     ],
@@ -2112,13 +2012,13 @@
       {
         "kind": "dexscreener",
         "source": "token-boosts/top/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/top/v1"
       },
       {
         "kind": "dexscreener",
         "source": "token-boosts/latest/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/latest/v1"
       }
     ],
@@ -2126,13 +2026,13 @@
       {
         "kind": "dexscreener",
         "source": "token-boosts/top/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/top/v1"
       },
       {
         "kind": "dexscreener",
         "source": "token-boosts/latest/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/latest/v1"
       }
     ],
@@ -2140,13 +2040,13 @@
       {
         "kind": "dexscreener",
         "source": "token-boosts/top/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/top/v1"
       },
       {
         "kind": "dexscreener",
         "source": "token-boosts/latest/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/latest/v1"
       }
     ],
@@ -2154,13 +2054,27 @@
       {
         "kind": "dexscreener",
         "source": "token-boosts/top/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/top/v1"
       },
       {
         "kind": "dexscreener",
         "source": "token-boosts/latest/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
+        "url": "https://api.dexscreener.com/token-boosts/latest/v1"
+      }
+    ],
+    "34DXEU2ttEtBSb1TqGJm7izgvYTTkqKcCoiNWdPDpump": [
+      {
+        "kind": "dexscreener",
+        "source": "token-boosts/top/v1",
+        "t": "2026-11-22T22:21:52+00:00",
+        "url": "https://api.dexscreener.com/token-boosts/top/v1"
+      },
+      {
+        "kind": "dexscreener",
+        "source": "token-boosts/latest/v1",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/token-boosts/latest/v1"
       }
     ],
@@ -2168,7 +2082,7 @@
       {
         "kind": "dexscreener",
         "source": "community-takeovers/latest/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/community-takeovers/latest/v1"
       }
     ],
@@ -2176,7 +2090,7 @@
       {
         "kind": "dexscreener",
         "source": "community-takeovers/latest/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/community-takeovers/latest/v1"
       }
     ],
@@ -2184,8 +2098,141 @@
       {
         "kind": "dexscreener",
         "source": "community-takeovers/latest/v1",
-        "t": "2026-11-22T22:12:04+00:00",
+        "t": "2026-11-22T22:21:52+00:00",
         "url": "https://api.dexscreener.com/community-takeovers/latest/v1"
+      }
+    ],
+    "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": [
+      {
+        "kind": "geckoterminal",
+        "source": "trending_pools",
+        "t": "2026-11-22T22:21:52+00:00"
+      }
+    ],
+    "7R4MP6VX7n3RMNhL9zsk5Zu5ibZvwq8npUYnRq7epump": [
+      {
+        "kind": "geckoterminal",
+        "source": "trending_pools",
+        "t": "2026-11-22T22:21:52+00:00"
+      }
+    ],
+    "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": [
+      {
+        "kind": "geckoterminal",
+        "source": "trending_pools",
+        "t": "2026-11-22T22:21:52+00:00"
+      }
+    ],
+    "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": [
+      {
+        "kind": "geckoterminal",
+        "source": "trending_pools",
+        "t": "2026-11-22T22:21:52+00:00"
+      }
+    ],
+    "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump": [
+      {
+        "kind": "geckoterminal",
+        "source": "trending_pools",
+        "t": "2026-11-22T22:21:52+00:00"
+      }
+    ],
+    "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": [
+      {
+        "kind": "geckoterminal",
+        "source": "trending_pools",
+        "t": "2026-11-22T22:21:52+00:00"
+      }
+    ],
+    "3D7YQcnXi6RMjWxheiE8VLuGXJTtgQkmyugGYvzjpump": [
+      {
+        "kind": "geckoterminal",
+        "source": "trending_pools",
+        "t": "2026-11-22T22:21:52+00:00"
+      }
+    ],
+    "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": [
+      {
+        "kind": "geckoterminal",
+        "source": "trending_pools",
+        "t": "2026-11-22T22:21:52+00:00"
+      }
+    ],
+    "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN": [
+      {
+        "kind": "geckoterminal",
+        "source": "trending_pools",
+        "t": "2026-11-22T22:21:52+00:00"
+      }
+    ],
+    "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2": [
+      {
+        "kind": "geckoterminal",
+        "source": "trending_pools",
+        "t": "2026-11-22T22:21:52+00:00"
+      }
+    ],
+    "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn": [
+      {
+        "kind": "geckoterminal",
+        "source": "trending_pools",
+        "t": "2026-11-22T22:21:52+00:00"
+      }
+    ],
+    "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263": [
+      {
+        "kind": "geckoterminal",
+        "source": "trending_pools",
+        "t": "2026-11-22T22:21:52+00:00"
+      }
+    ],
+    "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": [
+      {
+        "kind": "geckoterminal",
+        "source": "trending_pools",
+        "t": "2026-11-22T22:21:52+00:00"
+      }
+    ],
+    "v4GK8f24ZJJa5qLoTJ4mJ5d6jsNUXHScwGaRHdfpump": [
+      {
+        "kind": "geckoterminal",
+        "source": "trending_pools",
+        "t": "2026-11-22T22:21:52+00:00"
+      }
+    ],
+    "65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring": [
+      {
+        "kind": "geckoterminal",
+        "source": "trending_pools",
+        "t": "2026-11-22T22:21:52+00:00"
+      }
+    ],
+    "BzPyyYCTmQNq2BcfQ4ANAvCYk54rnmQEXMFvFT8RhWMi": [
+      {
+        "kind": "geckoterminal",
+        "source": "trending_pools",
+        "t": "2026-11-22T22:21:52+00:00"
+      }
+    ],
+    "Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump": [
+      {
+        "kind": "geckoterminal",
+        "source": "trending_pools",
+        "t": "2026-11-22T22:21:52+00:00"
+      }
+    ],
+    "zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor": [
+      {
+        "kind": "geckoterminal",
+        "source": "trending_pools",
+        "t": "2026-11-22T22:21:52+00:00"
+      }
+    ],
+    "8s11PkgQt4ZzdZ7oo84hK5t9HG1EvdgAjcg4W7Lpump": [
+      {
+        "kind": "geckoterminal",
+        "source": "trending_pools",
+        "t": "2026-11-22T22:21:52+00:00"
       }
     ]
   }
