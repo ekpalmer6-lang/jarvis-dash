@@ -1,21 +1,29 @@
 {
-  "5eiLc9r79PkJquiFvYWdXJYtGNRjTpzot8MR7Z4Ppump": {
-    "mint": "5eiLc9r79PkJquiFvYWdXJYtGNRjTpzot8MR7Z4Ppump",
-    "symbol": "Wojak",
-    "updated": "2026-11-22T21:42:31+00:00",
-    "confidence": 25,
+  "4npJ3avxnGhCzKbWQpLrQXAHsjWzKr4JqBsbu5Fspump": {
+    "mint": "4npJ3avxnGhCzKbWQpLrQXAHsjWzKr4JqBsbu5Fspump",
+    "symbol": "cateball",
+    "updated": "2026-11-22T21:30:41+00:00",
+    "confidence": 58,
     "size_usd": 0.0,
-    "verdict": "Do not buy Wojak (confidence 25/100). Safety checks: mint/freeze closed, sell route, LP locked; empty-SOL holder check unavailable.",
-    "scan_verdict": "avoid",
+    "verdict": "Do not buy cateball (confidence 58/100). Chart signals (1m): 36/100 but price above VWAP (most holders in profit, chasing), EMA9 above EMA20 and price above both (uptrend), up 244% from the 15-bar low (late, don't chase) | timing: avoid entry.",
+    "scan_verdict": "candidate",
     "regime": {
       "risk_off": false,
       "reason": "risk-on",
-      "sol_chg1h": 0.6
+      "sol_chg1h": 0.5
     },
     "paused": false,
-    "cost": null,
+    "cost": {
+      "ok": true,
+      "rt_cost_pct": 8.171,
+      "impact_pct": 1.6705,
+      "min_sensible_size": 3.64,
+      "reason": "passes cost gate",
+      "priority_fee": "n/a \u2014 Fomo pays network/priority fees itself",
+      "source": "lite-api.jup.ag"
+    },
     "notes": [
-      "narrative hard_no: -10 confidence (no website listed on DexScreener; X link is a tweet, not an official profile (https://x.com/grodeckiart/status/2124614878975680963?s=46))"
+      "narrative caution: -10 confidence (website domain is brand-new (0 days old))"
     ],
     "checks": [
       {
@@ -30,32 +38,32 @@
         "id": "cluster",
         "label": "Cluster / sniper hold",
         "status": "warn",
-        "value": "launch block not measured",
+        "value": "launch block not measured; clustered 8.21%, still holding None%",
         "pts": 4.5,
         "max": 11.25
       },
       {
         "id": "liquidity",
         "label": "Liquidity depth",
-        "status": "warn",
-        "value": "$22,800 thin",
-        "pts": 2.25,
+        "status": "pass",
+        "value": "$100,092",
+        "pts": 11.25,
         "max": 11.25
       },
       {
         "id": "pressure",
         "label": "Buy pressure",
-        "status": "warn",
-        "value": "56% buys in 5m",
-        "pts": 6.19,
+        "status": "pass",
+        "value": "72% buys in 5m",
+        "pts": 11.25,
         "max": 11.25
       },
       {
         "id": "chart",
         "label": "Chart steadiness",
-        "status": "warn",
-        "value": "no readable 1m chart (8 bars; need \u226520 and a wick read); dex 5m +39.5% not used for credit",
-        "pts": 0.0,
+        "status": "pass",
+        "value": "+3.5% in 5m, steady",
+        "pts": 7.5,
         "max": 7.5
       },
       {
@@ -70,16 +78,16 @@
         "id": "cost",
         "label": "Cost gate",
         "status": "warn",
-        "value": "cost not quoted yet",
-        "pts": 3.0,
+        "value": "RT 8.18%, impact 1.68% (tight)",
+        "pts": 4.5,
         "max": 7.5
       },
       {
         "id": "chart_signals",
         "label": "Chart signals (1m)",
-        "status": "warn",
-        "value": "50/100 only 8 one-minute bars, chart not readable yet | timing: wait (need \u226520 bars and a wick read; 0 chart-signal pts)",
-        "pts": 0,
+        "status": "fail",
+        "value": "36/100 but price above VWAP (most holders in profit, chasing), EMA9 above EMA20 and price above both (uptrend), up 244% from the 15-bar low (late, don't chase) | timing: avoid entry",
+        "pts": 9.0,
         "max": 25
       },
       {
@@ -131,100 +139,128 @@
       "why": "standard exit: \u221212% stop, TP_HALF +40%, 15m time, 15% trail after +20%"
     },
     "chart": {
-      "score": 50,
-      "verdict": "too_young",
-      "timing": "wait",
-      "timing_why": null,
+      "score": 36,
+      "verdict": "unfavorable",
+      "timing": "avoid_entry",
+      "timing_why": [
+        "already up 100%+ in 15 bars"
+      ],
       "exit_hints": [],
-      "summary": "only 8 one-minute bars, chart not readable yet",
-      "bars": 8,
+      "summary": "but price above VWAP (most holders in profit, chasing), EMA9 above EMA20 and price above both (uptrend), up 244% from the 15-bar low (late, don't chase)",
+      "bars": 239,
       "tf": "1m",
-      "signals": []
+      "signals": [
+        "price above VWAP (most holders in profit, chasing)",
+        "EMA9 above EMA20 and price above both (uptrend)",
+        "up 244% from the 15-bar low (late, don't chase)",
+        "bullish engulfing candle",
+        "full-body green candle"
+      ]
     },
     "wicks": {
       "last": [
         {
-          "t": 1795383180,
-          "upper_ratio": 1.07,
-          "lower_ratio": 0.18,
-          "v": 17762.686248297043,
-          "near_recent_high": false,
-          "near_support": true,
-          "upper_rejection_near_high": false,
-          "lower_defense": false
-        },
-        {
-          "t": 1795383240,
-          "upper_ratio": 0.08,
-          "lower_ratio": 0.1,
-          "v": 15514.09281366791,
-          "near_recent_high": false,
-          "near_support": true,
-          "upper_rejection_near_high": false,
-          "lower_defense": false
-        },
-        {
-          "t": 1795383300,
-          "upper_ratio": 0.24,
-          "lower_ratio": 0.14,
-          "v": 27161.86681862027,
-          "near_recent_high": false,
-          "near_support": true,
-          "upper_rejection_near_high": false,
-          "lower_defense": false
-        },
-        {
-          "t": 1795383360,
-          "upper_ratio": 0.37,
-          "lower_ratio": 0.93,
-          "v": 31221.98041429193,
+          "t": 1795382400,
+          "upper_ratio": 0.0,
+          "lower_ratio": 0.02,
+          "v": 1677.829751121561,
           "near_recent_high": false,
           "near_support": false,
           "upper_rejection_near_high": false,
           "lower_defense": false
         },
         {
-          "t": 1795383420,
-          "upper_ratio": 0.51,
-          "lower_ratio": 0.62,
-          "v": 20216.884510914442,
+          "t": 1795382460,
+          "upper_ratio": 0.26,
+          "lower_ratio": 0.07,
+          "v": 21933.96987351705,
           "near_recent_high": false,
           "near_support": false,
           "upper_rejection_near_high": false,
           "lower_defense": false
         },
         {
-          "t": 1795383480,
-          "upper_ratio": 0.2,
-          "lower_ratio": 0.0,
-          "v": 35017.11266226944,
+          "t": 1795382520,
+          "upper_ratio": 0.16,
+          "lower_ratio": 0.08,
+          "v": 18627.489748358257,
           "near_recent_high": false,
           "near_support": false,
           "upper_rejection_near_high": false,
           "lower_defense": false
         },
         {
-          "t": 1795383540,
-          "upper_ratio": 0.39,
-          "lower_ratio": 1.17,
-          "v": 22521.163963582207,
+          "t": 1795382580,
+          "upper_ratio": 0.16,
+          "lower_ratio": 0.16,
+          "v": 11799.176366772654,
+          "near_recent_high": false,
+          "near_support": false,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
+        },
+        {
+          "t": 1795382640,
+          "upper_ratio": 0.55,
+          "lower_ratio": 0.05,
+          "v": 24225.406807107825,
           "near_recent_high": true,
           "near_support": false,
           "upper_rejection_near_high": false,
           "lower_defense": false
         },
         {
-          "t": 1795383600,
-          "upper_ratio": 0.09,
-          "lower_ratio": 2.22,
-          "v": 3505.45796089274,
+          "t": 1795382700,
+          "upper_ratio": 1.29,
+          "lower_ratio": 2.77,
+          "v": 34289.788721909594,
+          "near_recent_high": false,
+          "near_support": false,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
+        },
+        {
+          "t": 1795382760,
+          "upper_ratio": 3.68,
+          "lower_ratio": 0.16,
+          "v": 26006.7766230338,
+          "near_recent_high": true,
+          "near_support": false,
+          "upper_rejection_near_high": true,
+          "lower_defense": false
+        },
+        {
+          "t": 1795382820,
+          "upper_ratio": 0.13,
+          "lower_ratio": 2.49,
+          "v": 28444.84337115667,
+          "near_recent_high": false,
+          "near_support": false,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
+        },
+        {
+          "t": 1795382880,
+          "upper_ratio": 1.87,
+          "lower_ratio": 2.11,
+          "v": 329.7333218714972,
+          "near_recent_high": false,
+          "near_support": false,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
+        },
+        {
+          "t": 1795382940,
+          "upper_ratio": 0.01,
+          "lower_ratio": 0.0,
+          "v": 935.9797735912066,
           "near_recent_high": false,
           "near_support": false,
           "upper_rejection_near_high": false,
           "lower_defense": false
         }
       ],
-      "upper_rejection_near_high_last5": 0,
+      "upper_rejection_near_high_last5": 1,
       "lower_defense_last5": 0,
       "defending_low": null,
       "wick_noise": "low",
@@ -232,44 +268,54 @@
       "size_halve": false,
       "block_upper_rejection": false,
       "favor_lower_defense": false,
-      "read": "no strong rejection wicks in the last 5 bars; wick noise is low.",
-      "recent_high": 0.0001195198408183702,
-      "recent_low": 2.530122301056634e-05
+      "read": "1 long upper rejection wick(s) near the recent high in the last 5 bars; wick noise is low.",
+      "recent_high": 0.00261523459542759,
+      "recent_low": 0.0004635479422387272
     },
     "narrative": {
       "claimed": {
-        "name": "Official Wojak",
-        "symbol": "Wojak",
+        "name": "cateball",
+        "symbol": "cateball",
         "description": null,
         "telegram_call_text": [],
-        "news_hooks": [
-          "news-like wording in the name/description/call text"
-        ],
+        "news_hooks": [],
         "brands": [],
         "hype_phrases": [],
-        "fomo_url": "https://dexscreener.com/solana/5uywk3bwwvd3qptfexzpaoagut62d5gtcdmkyhm94czq",
+        "fomo_url": "https://dexscreener.com/solana/ekexwkzqwea8rbv31kwjbyzse3sosgez1vrykvu6uy2w",
         "pump_url": null,
-        "dexscreener_url": "https://dexscreener.com/solana/5uywk3bwwvd3qptfexzpaoagut62d5gtcdmkyhm94czq",
-        "websites": [],
+        "dexscreener_url": "https://dexscreener.com/solana/ekexwkzqwea8rbv31kwjbyzse3sosgez1vrykvu6uy2w",
+        "websites": [
+          {
+            "label": "Website",
+            "url": "https://www.cateball.lol"
+          }
+        ],
         "socials": [
           {
             "type": "twitter",
-            "url": "https://x.com/grodeckiart/status/2124614878975680963?s=46"
-          },
-          {
-            "type": "telegram",
-            "url": "https://t.me/wojakcommunitysol"
+            "url": "https://x.com/cateballcoin"
           }
         ]
       },
       "reality": {
-        "website_resolves": [],
+        "website_resolves": [
+          {
+            "url": "https://www.cateball.lol",
+            "host": "cateball.lol",
+            "ok": true,
+            "status": 200,
+            "age_days": 0,
+            "age_note": "registered 0d ago (2026-11-22)",
+            "error": null
+          }
+        ],
         "domain_age": [],
-        "x_handle": "grodeckiart",
+        "x_handle": "cateballcoin",
         "x_handle_resolves": {
-          "ok": false,
-          "borrowed": true,
-          "url": "https://x.com/grodeckiart/status/2124614878975680963?s=46"
+          "ok": true,
+          "status": 200,
+          "error": null,
+          "url": "https://x.com/cateballcoin"
         },
         "x_posts": 0,
         "x_posts_checked": "x_social.json",
@@ -278,23 +324,22 @@
         "buzz_kinds": [],
         "dexscreener_boosts": 0,
         "paid_promotion": false,
-        "notes": [],
+        "notes": [
+          "X URL responded; existence still confirmed via x_results when available"
+        ],
         "x_authors": 0,
         "x_impressions": 0
       },
       "flags": [
-        "no website listed on DexScreener",
-        "X link is a tweet, not an official profile (https://x.com/grodeckiart/status/2124614878975680963?s=46)"
+        "website domain is brand-new (0 days old)"
       ],
-      "severe": [
-        "official X/social link is someone else's tweet, not a project account (borrowed socials)"
-      ],
-      "narrative_match": 30,
-      "severity": "hard_no",
+      "severe": [],
+      "narrative_match": 59,
+      "severity": "caution",
       "penalty": -10,
-      "hard_no": true,
-      "hard_no_reason": "official X/social link is someone else's tweet, not a project account (borrowed socials)",
-      "updated": "2026-11-22T21:42:31+00:00"
+      "hard_no": false,
+      "hard_no_reason": null,
+      "updated": "2026-11-22T21:30:41+00:00"
     },
     "x_social": {
       "quality_posts": 0,
@@ -673,23 +718,23 @@
       }
     }
   },
-  "8U9611BhPXG8ubN77wkeN7Gs1ooAXQLy65KQDZr9pump": {
-    "mint": "8U9611BhPXG8ubN77wkeN7Gs1ooAXQLy65KQDZr9pump",
-    "symbol": "ASS",
-    "updated": "2026-11-22T20:46:52+00:00",
+  "5eiLc9r79PkJquiFvYWdXJYtGNRjTpzot8MR7Z4Ppump": {
+    "mint": "5eiLc9r79PkJquiFvYWdXJYtGNRjTpzot8MR7Z4Ppump",
+    "symbol": "Wojak",
+    "updated": "2026-11-22T21:42:31+00:00",
     "confidence": 25,
     "size_usd": 0.0,
-    "verdict": "Do not buy ASS (confidence 25/100). Safety checks: mint/freeze closed, sell route, LP locked; empty-SOL holder check unavailable.",
+    "verdict": "Do not buy Wojak (confidence 25/100). Safety checks: mint/freeze closed, sell route, LP locked; empty-SOL holder check unavailable.",
     "scan_verdict": "avoid",
     "regime": {
-      "risk_off": true,
-      "reason": "risk-off: new-launch 5m vol $67,254 vs prior $192,278 (down 65%)",
-      "sol_chg1h": -0.34
+      "risk_off": false,
+      "reason": "risk-on",
+      "sol_chg1h": 0.6
     },
     "paused": false,
     "cost": null,
     "notes": [
-      "narrative hard_no: -10 confidence (no website listed on DexScreener; X link is a tweet, not an official profile (https://x.com/elonmusk/status/2124600936609841396))"
+      "narrative hard_no: -10 confidence (no website listed on DexScreener; X link is a tweet, not an official profile (https://x.com/grodeckiart/status/2124614878975680963?s=46))"
     ],
     "checks": [
       {
@@ -712,7 +757,7 @@
         "id": "liquidity",
         "label": "Liquidity depth",
         "status": "warn",
-        "value": "$16,405 thin",
+        "value": "$22,800 thin",
         "pts": 2.25,
         "max": 11.25
       },
@@ -720,7 +765,7 @@
         "id": "pressure",
         "label": "Buy pressure",
         "status": "warn",
-        "value": "60% buys in 5m",
+        "value": "56% buys in 5m",
         "pts": 6.19,
         "max": 11.25
       },
@@ -728,7 +773,7 @@
         "id": "chart",
         "label": "Chart steadiness",
         "status": "warn",
-        "value": "no readable 1m chart (0 bars; need \u226520 and a wick read); dex 5m -11.0% not used for credit",
+        "value": "no readable 1m chart (8 bars; need \u226520 and a wick read); dex 5m +39.5% not used for credit",
         "pts": 0.0,
         "max": 7.5
       },
@@ -752,7 +797,7 @@
         "id": "chart_signals",
         "label": "Chart signals (1m)",
         "status": "warn",
-        "value": "50/100 only 0 one-minute bars, chart not readable yet | timing: wait (need \u226520 bars and a wick read; 0 chart-signal pts)",
+        "value": "50/100 only 8 one-minute bars, chart not readable yet | timing: wait (need \u226520 bars and a wick read; 0 chart-signal pts)",
         "pts": 0,
         "max": 25
       },
@@ -765,8 +810,8 @@
       {
         "id": "regime",
         "label": "Market regime",
-        "status": "warn",
-        "value": "risk-off: new-launch 5m vol $67,254 vs prior $192,278 (down 65%)"
+        "status": "pass",
+        "value": "risk-on"
       },
       {
         "id": "organic",
@@ -810,51 +855,140 @@
       "timing": "wait",
       "timing_why": null,
       "exit_hints": [],
-      "summary": "only 0 one-minute bars, chart not readable yet",
-      "bars": 0,
+      "summary": "only 8 one-minute bars, chart not readable yet",
+      "bars": 8,
       "tf": "1m",
       "signals": []
     },
     "wicks": {
-      "last": [],
+      "last": [
+        {
+          "t": 1795383180,
+          "upper_ratio": 1.07,
+          "lower_ratio": 0.18,
+          "v": 17762.686248297043,
+          "near_recent_high": false,
+          "near_support": true,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
+        },
+        {
+          "t": 1795383240,
+          "upper_ratio": 0.08,
+          "lower_ratio": 0.1,
+          "v": 15514.09281366791,
+          "near_recent_high": false,
+          "near_support": true,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
+        },
+        {
+          "t": 1795383300,
+          "upper_ratio": 0.24,
+          "lower_ratio": 0.14,
+          "v": 27161.86681862027,
+          "near_recent_high": false,
+          "near_support": true,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
+        },
+        {
+          "t": 1795383360,
+          "upper_ratio": 0.37,
+          "lower_ratio": 0.93,
+          "v": 31221.98041429193,
+          "near_recent_high": false,
+          "near_support": false,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
+        },
+        {
+          "t": 1795383420,
+          "upper_ratio": 0.51,
+          "lower_ratio": 0.62,
+          "v": 20216.884510914442,
+          "near_recent_high": false,
+          "near_support": false,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
+        },
+        {
+          "t": 1795383480,
+          "upper_ratio": 0.2,
+          "lower_ratio": 0.0,
+          "v": 35017.11266226944,
+          "near_recent_high": false,
+          "near_support": false,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
+        },
+        {
+          "t": 1795383540,
+          "upper_ratio": 0.39,
+          "lower_ratio": 1.17,
+          "v": 22521.163963582207,
+          "near_recent_high": true,
+          "near_support": false,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
+        },
+        {
+          "t": 1795383600,
+          "upper_ratio": 0.09,
+          "lower_ratio": 2.22,
+          "v": 3505.45796089274,
+          "near_recent_high": false,
+          "near_support": false,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
+        }
+      ],
       "upper_rejection_near_high_last5": 0,
       "lower_defense_last5": 0,
       "defending_low": null,
-      "wick_noise": "unknown",
+      "wick_noise": "low",
       "wick_noise_low_volume": false,
       "size_halve": false,
       "block_upper_rejection": false,
       "favor_lower_defense": false,
-      "read": "not enough candles for a wick read"
+      "read": "no strong rejection wicks in the last 5 bars; wick noise is low.",
+      "recent_high": 0.0001195198408183702,
+      "recent_low": 2.530122301056634e-05
     },
     "narrative": {
       "claimed": {
-        "name": "Autonomous Security System",
-        "symbol": "ASS",
+        "name": "Official Wojak",
+        "symbol": "Wojak",
         "description": null,
         "telegram_call_text": [],
-        "news_hooks": [],
+        "news_hooks": [
+          "news-like wording in the name/description/call text"
+        ],
         "brands": [],
         "hype_phrases": [],
-        "fomo_url": "https://dexscreener.com/solana/gqux7msewfu9cdpmdswwqgffiu2aeccdmsaxzobhcspm",
+        "fomo_url": "https://dexscreener.com/solana/5uywk3bwwvd3qptfexzpaoagut62d5gtcdmkyhm94czq",
         "pump_url": null,
-        "dexscreener_url": "https://dexscreener.com/solana/gqux7msewfu9cdpmdswwqgffiu2aeccdmsaxzobhcspm",
+        "dexscreener_url": "https://dexscreener.com/solana/5uywk3bwwvd3qptfexzpaoagut62d5gtcdmkyhm94czq",
         "websites": [],
         "socials": [
           {
             "type": "twitter",
-            "url": "https://x.com/elonmusk/status/2124600936609841396"
+            "url": "https://x.com/grodeckiart/status/2124614878975680963?s=46"
+          },
+          {
+            "type": "telegram",
+            "url": "https://t.me/wojakcommunitysol"
           }
         ]
       },
       "reality": {
         "website_resolves": [],
         "domain_age": [],
-        "x_handle": "elonmusk",
+        "x_handle": "grodeckiart",
         "x_handle_resolves": {
           "ok": false,
           "borrowed": true,
-          "url": "https://x.com/elonmusk/status/2124600936609841396"
+          "url": "https://x.com/grodeckiart/status/2124614878975680963?s=46"
         },
         "x_posts": 0,
         "x_posts_checked": "x_social.json",
@@ -869,7 +1003,7 @@
       },
       "flags": [
         "no website listed on DexScreener",
-        "X link is a tweet, not an official profile (https://x.com/elonmusk/status/2124600936609841396)"
+        "X link is a tweet, not an official profile (https://x.com/grodeckiart/status/2124614878975680963?s=46)"
       ],
       "severe": [
         "official X/social link is someone else's tweet, not a project account (borrowed socials)"
@@ -879,7 +1013,7 @@
       "penalty": -10,
       "hard_no": true,
       "hard_no_reason": "official X/social link is someone else's tweet, not a project account (borrowed socials)",
-      "updated": "2026-11-22T20:46:52+00:00"
+      "updated": "2026-11-22T21:42:31+00:00"
     },
     "x_social": {
       "quality_posts": 0,
@@ -1245,31 +1379,23 @@
       }
     }
   },
-  "4npJ3avxnGhCzKbWQpLrQXAHsjWzKr4JqBsbu5Fspump": {
-    "mint": "4npJ3avxnGhCzKbWQpLrQXAHsjWzKr4JqBsbu5Fspump",
-    "symbol": "cateball",
-    "updated": "2026-11-22T21:30:41+00:00",
-    "confidence": 58,
+  "8U9611BhPXG8ubN77wkeN7Gs1ooAXQLy65KQDZr9pump": {
+    "mint": "8U9611BhPXG8ubN77wkeN7Gs1ooAXQLy65KQDZr9pump",
+    "symbol": "ASS",
+    "updated": "2026-11-22T20:46:52+00:00",
+    "confidence": 25,
     "size_usd": 0.0,
-    "verdict": "Do not buy cateball (confidence 58/100). Chart signals (1m): 36/100 but price above VWAP (most holders in profit, chasing), EMA9 above EMA20 and price above both (uptrend), up 244% from the 15-bar low (late, don't chase) | timing: avoid entry.",
-    "scan_verdict": "candidate",
+    "verdict": "Do not buy ASS (confidence 25/100). Safety checks: mint/freeze closed, sell route, LP locked; empty-SOL holder check unavailable.",
+    "scan_verdict": "avoid",
     "regime": {
-      "risk_off": false,
-      "reason": "risk-on",
-      "sol_chg1h": 0.5
+      "risk_off": true,
+      "reason": "risk-off: new-launch 5m vol $67,254 vs prior $192,278 (down 65%)",
+      "sol_chg1h": -0.34
     },
     "paused": false,
-    "cost": {
-      "ok": true,
-      "rt_cost_pct": 8.171,
-      "impact_pct": 1.6705,
-      "min_sensible_size": 3.64,
-      "reason": "passes cost gate",
-      "priority_fee": "n/a \u2014 Fomo pays network/priority fees itself",
-      "source": "lite-api.jup.ag"
-    },
+    "cost": null,
     "notes": [
-      "narrative caution: -10 confidence (website domain is brand-new (0 days old))"
+      "narrative hard_no: -10 confidence (no website listed on DexScreener; X link is a tweet, not an official profile (https://x.com/elonmusk/status/2124600936609841396))"
     ],
     "checks": [
       {
@@ -1284,32 +1410,32 @@
         "id": "cluster",
         "label": "Cluster / sniper hold",
         "status": "warn",
-        "value": "launch block not measured; clustered 8.21%, still holding None%",
+        "value": "launch block not measured",
         "pts": 4.5,
         "max": 11.25
       },
       {
         "id": "liquidity",
         "label": "Liquidity depth",
-        "status": "pass",
-        "value": "$100,092",
-        "pts": 11.25,
+        "status": "warn",
+        "value": "$16,405 thin",
+        "pts": 2.25,
         "max": 11.25
       },
       {
         "id": "pressure",
         "label": "Buy pressure",
-        "status": "pass",
-        "value": "72% buys in 5m",
-        "pts": 11.25,
+        "status": "warn",
+        "value": "60% buys in 5m",
+        "pts": 6.19,
         "max": 11.25
       },
       {
         "id": "chart",
         "label": "Chart steadiness",
-        "status": "pass",
-        "value": "+3.5% in 5m, steady",
-        "pts": 7.5,
+        "status": "warn",
+        "value": "no readable 1m chart (0 bars; need \u226520 and a wick read); dex 5m -11.0% not used for credit",
+        "pts": 0.0,
         "max": 7.5
       },
       {
@@ -1324,16 +1450,16 @@
         "id": "cost",
         "label": "Cost gate",
         "status": "warn",
-        "value": "RT 8.18%, impact 1.68% (tight)",
-        "pts": 4.5,
+        "value": "cost not quoted yet",
+        "pts": 3.0,
         "max": 7.5
       },
       {
         "id": "chart_signals",
         "label": "Chart signals (1m)",
-        "status": "fail",
-        "value": "36/100 but price above VWAP (most holders in profit, chasing), EMA9 above EMA20 and price above both (uptrend), up 244% from the 15-bar low (late, don't chase) | timing: avoid entry",
-        "pts": 9.0,
+        "status": "warn",
+        "value": "50/100 only 0 one-minute bars, chart not readable yet | timing: wait (need \u226520 bars and a wick read; 0 chart-signal pts)",
+        "pts": 0,
         "max": 25
       },
       {
@@ -1345,8 +1471,8 @@
       {
         "id": "regime",
         "label": "Market regime",
-        "status": "pass",
-        "value": "risk-on"
+        "status": "warn",
+        "value": "risk-off: new-launch 5m vol $67,254 vs prior $192,278 (down 65%)"
       },
       {
         "id": "organic",
@@ -1385,183 +1511,56 @@
       "why": "standard exit: \u221212% stop, TP_HALF +40%, 15m time, 15% trail after +20%"
     },
     "chart": {
-      "score": 36,
-      "verdict": "unfavorable",
-      "timing": "avoid_entry",
-      "timing_why": [
-        "already up 100%+ in 15 bars"
-      ],
+      "score": 50,
+      "verdict": "too_young",
+      "timing": "wait",
+      "timing_why": null,
       "exit_hints": [],
-      "summary": "but price above VWAP (most holders in profit, chasing), EMA9 above EMA20 and price above both (uptrend), up 244% from the 15-bar low (late, don't chase)",
-      "bars": 239,
+      "summary": "only 0 one-minute bars, chart not readable yet",
+      "bars": 0,
       "tf": "1m",
-      "signals": [
-        "price above VWAP (most holders in profit, chasing)",
-        "EMA9 above EMA20 and price above both (uptrend)",
-        "up 244% from the 15-bar low (late, don't chase)",
-        "bullish engulfing candle",
-        "full-body green candle"
-      ]
+      "signals": []
     },
     "wicks": {
-      "last": [
-        {
-          "t": 1795382400,
-          "upper_ratio": 0.0,
-          "lower_ratio": 0.02,
-          "v": 1677.829751121561,
-          "near_recent_high": false,
-          "near_support": false,
-          "upper_rejection_near_high": false,
-          "lower_defense": false
-        },
-        {
-          "t": 1795382460,
-          "upper_ratio": 0.26,
-          "lower_ratio": 0.07,
-          "v": 21933.96987351705,
-          "near_recent_high": false,
-          "near_support": false,
-          "upper_rejection_near_high": false,
-          "lower_defense": false
-        },
-        {
-          "t": 1795382520,
-          "upper_ratio": 0.16,
-          "lower_ratio": 0.08,
-          "v": 18627.489748358257,
-          "near_recent_high": false,
-          "near_support": false,
-          "upper_rejection_near_high": false,
-          "lower_defense": false
-        },
-        {
-          "t": 1795382580,
-          "upper_ratio": 0.16,
-          "lower_ratio": 0.16,
-          "v": 11799.176366772654,
-          "near_recent_high": false,
-          "near_support": false,
-          "upper_rejection_near_high": false,
-          "lower_defense": false
-        },
-        {
-          "t": 1795382640,
-          "upper_ratio": 0.55,
-          "lower_ratio": 0.05,
-          "v": 24225.406807107825,
-          "near_recent_high": true,
-          "near_support": false,
-          "upper_rejection_near_high": false,
-          "lower_defense": false
-        },
-        {
-          "t": 1795382700,
-          "upper_ratio": 1.29,
-          "lower_ratio": 2.77,
-          "v": 34289.788721909594,
-          "near_recent_high": false,
-          "near_support": false,
-          "upper_rejection_near_high": false,
-          "lower_defense": false
-        },
-        {
-          "t": 1795382760,
-          "upper_ratio": 3.68,
-          "lower_ratio": 0.16,
-          "v": 26006.7766230338,
-          "near_recent_high": true,
-          "near_support": false,
-          "upper_rejection_near_high": true,
-          "lower_defense": false
-        },
-        {
-          "t": 1795382820,
-          "upper_ratio": 0.13,
-          "lower_ratio": 2.49,
-          "v": 28444.84337115667,
-          "near_recent_high": false,
-          "near_support": false,
-          "upper_rejection_near_high": false,
-          "lower_defense": false
-        },
-        {
-          "t": 1795382880,
-          "upper_ratio": 1.87,
-          "lower_ratio": 2.11,
-          "v": 329.7333218714972,
-          "near_recent_high": false,
-          "near_support": false,
-          "upper_rejection_near_high": false,
-          "lower_defense": false
-        },
-        {
-          "t": 1795382940,
-          "upper_ratio": 0.01,
-          "lower_ratio": 0.0,
-          "v": 935.9797735912066,
-          "near_recent_high": false,
-          "near_support": false,
-          "upper_rejection_near_high": false,
-          "lower_defense": false
-        }
-      ],
-      "upper_rejection_near_high_last5": 1,
+      "last": [],
+      "upper_rejection_near_high_last5": 0,
       "lower_defense_last5": 0,
       "defending_low": null,
-      "wick_noise": "low",
+      "wick_noise": "unknown",
       "wick_noise_low_volume": false,
       "size_halve": false,
       "block_upper_rejection": false,
       "favor_lower_defense": false,
-      "read": "1 long upper rejection wick(s) near the recent high in the last 5 bars; wick noise is low.",
-      "recent_high": 0.00261523459542759,
-      "recent_low": 0.0004635479422387272
+      "read": "not enough candles for a wick read"
     },
     "narrative": {
       "claimed": {
-        "name": "cateball",
-        "symbol": "cateball",
+        "name": "Autonomous Security System",
+        "symbol": "ASS",
         "description": null,
         "telegram_call_text": [],
         "news_hooks": [],
         "brands": [],
         "hype_phrases": [],
-        "fomo_url": "https://dexscreener.com/solana/ekexwkzqwea8rbv31kwjbyzse3sosgez1vrykvu6uy2w",
+        "fomo_url": "https://dexscreener.com/solana/gqux7msewfu9cdpmdswwqgffiu2aeccdmsaxzobhcspm",
         "pump_url": null,
-        "dexscreener_url": "https://dexscreener.com/solana/ekexwkzqwea8rbv31kwjbyzse3sosgez1vrykvu6uy2w",
-        "websites": [
-          {
-            "label": "Website",
-            "url": "https://www.cateball.lol"
-          }
-        ],
+        "dexscreener_url": "https://dexscreener.com/solana/gqux7msewfu9cdpmdswwqgffiu2aeccdmsaxzobhcspm",
+        "websites": [],
         "socials": [
           {
             "type": "twitter",
-            "url": "https://x.com/cateballcoin"
+            "url": "https://x.com/elonmusk/status/2124600936609841396"
           }
         ]
       },
       "reality": {
-        "website_resolves": [
-          {
-            "url": "https://www.cateball.lol",
-            "host": "cateball.lol",
-            "ok": true,
-            "status": 200,
-            "age_days": 0,
-            "age_note": "registered 0d ago (2026-11-22)",
-            "error": null
-          }
-        ],
+        "website_resolves": [],
         "domain_age": [],
-        "x_handle": "cateballcoin",
+        "x_handle": "elonmusk",
         "x_handle_resolves": {
-          "ok": true,
-          "status": 200,
-          "error": null,
-          "url": "https://x.com/cateballcoin"
+          "ok": false,
+          "borrowed": true,
+          "url": "https://x.com/elonmusk/status/2124600936609841396"
         },
         "x_posts": 0,
         "x_posts_checked": "x_social.json",
@@ -1570,22 +1569,23 @@
         "buzz_kinds": [],
         "dexscreener_boosts": 0,
         "paid_promotion": false,
-        "notes": [
-          "X URL responded; existence still confirmed via x_results when available"
-        ],
+        "notes": [],
         "x_authors": 0,
         "x_impressions": 0
       },
       "flags": [
-        "website domain is brand-new (0 days old)"
+        "no website listed on DexScreener",
+        "X link is a tweet, not an official profile (https://x.com/elonmusk/status/2124600936609841396)"
       ],
-      "severe": [],
-      "narrative_match": 59,
-      "severity": "caution",
+      "severe": [
+        "official X/social link is someone else's tweet, not a project account (borrowed socials)"
+      ],
+      "narrative_match": 30,
+      "severity": "hard_no",
       "penalty": -10,
-      "hard_no": false,
-      "hard_no_reason": null,
-      "updated": "2026-11-22T21:30:41+00:00"
+      "hard_no": true,
+      "hard_no_reason": "official X/social link is someone else's tweet, not a project account (borrowed socials)",
+      "updated": "2026-11-22T20:46:52+00:00"
     },
     "x_social": {
       "quality_posts": 0,
