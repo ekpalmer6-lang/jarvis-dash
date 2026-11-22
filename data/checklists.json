@@ -1,36 +1,38 @@
 {
-  "9tX1UpBGeNqMb1VqqzVumwzW71ybsNZFyWKYiL8Ppump": {
-    "mint": "9tX1UpBGeNqMb1VqqzVumwzW71ybsNZFyWKYiL8Ppump",
-    "symbol": "Mfer",
-    "updated": "2026-11-21T22:03:50+00:00",
-    "confidence": 22,
+  "FJKt1LxbWBpTRt9BaDEB6Wr2qL5LZzjFF5sx8rXnpump": {
+    "mint": "FJKt1LxbWBpTRt9BaDEB6Wr2qL5LZzjFF5sx8rXnpump",
+    "symbol": "MAYA",
+    "updated": "2026-11-22T00:02:06+00:00",
+    "confidence": 31,
     "size_usd": 0.0,
-    "verdict": "Do not buy Mfer (confidence 22/100). Safety checks: mint/freeze closed, sell route, LP locked; empty-SOL holder check unavailable; theme-leader caution: clone of Mfer (liq $19,825 vs $19,751).",
-    "scan_verdict": "avoid",
+    "verdict": "Do not buy MAYA (confidence 31/100). Safety checks: 4 whales selling.",
+    "scan_verdict": "candidate",
     "regime": {
       "risk_off": false,
       "reason": "risk-on",
-      "sol_chg1h": -0.4
+      "sol_chg1h": 0.13
     },
     "paused": false,
     "cost": null,
     "notes": [
-      "narrative hard_no: -10 confidence (no website listed on DexScreener; X link is a tweet, not an official profile (https://x.com/MasterChanX/status/2124260010557653010?a=S5E-GQS8bpG3SbJbOrk&s=20))"
+      "narrative caution: -10 confidence (website domain is brand-new (0 days old); buzz is entirely paid DexScreener boosts, with no organic Telegram/Reddit/X mentions)",
+      "safety/avoid cap 45",
+      "choppy-chart cap 55"
     ],
     "checks": [
       {
         "id": "safety",
         "label": "Safety checks",
-        "status": "warn",
-        "value": "mint/freeze closed, sell route, LP locked; empty-SOL holder check unavailable; theme-leader caution: clone of Mfer (liq $19,825 vs $19,751)",
-        "pts": 12.0,
+        "status": "fail",
+        "value": "4 whales selling",
+        "pts": 0.0,
         "max": 18.75
       },
       {
         "id": "cluster",
         "label": "Cluster / sniper hold",
         "status": "warn",
-        "value": "launch block not measured",
+        "value": "launch block not measured; clustered 14.74%, still holding None%",
         "pts": 4.5,
         "max": 11.25
       },
@@ -38,23 +40,23 @@
         "id": "liquidity",
         "label": "Liquidity depth",
         "status": "warn",
-        "value": "$19,751 thin",
-        "pts": 2.25,
+        "value": "$54,936 below $60k rule",
+        "pts": 5.06,
         "max": 11.25
       },
       {
         "id": "pressure",
         "label": "Buy pressure",
-        "status": "warn",
-        "value": "56% buys in 5m",
-        "pts": 6.19,
+        "status": "pass",
+        "value": "88% buys in 5m",
+        "pts": 11.25,
         "max": 11.25
       },
       {
         "id": "chart",
         "label": "Chart steadiness",
-        "status": "warn",
-        "value": "no readable 1m chart (6 bars; need \u226520 and a wick read); dex 5m +9.8% not used for credit",
+        "status": "fail",
+        "value": "+12.7% in 5m; -42% in 1h",
         "pts": 0.0,
         "max": 7.5
       },
@@ -78,8 +80,8 @@
         "id": "chart_signals",
         "label": "Chart signals (1m)",
         "status": "warn",
-        "value": "50/100 only 6 one-minute bars, chart not readable yet | timing: wait (need \u226520 bars and a wick read; 0 chart-signal pts)",
-        "pts": 0,
+        "value": "55/100 price below VWAP (cooled off, not chasing) + lower highs but up 102% from the 15-bar low (late, don't chase) | timing: avoid entry",
+        "pts": 13.75,
         "max": 25
       },
       {
@@ -103,20 +105,20 @@
       {
         "id": "theme",
         "label": "Theme leader",
-        "status": "warn",
-        "value": "clone of Mfer (liq $19,825 vs $19,751)"
+        "status": "pass",
+        "value": "only mint or cluster leader"
       },
       {
         "id": "buzz",
         "label": "Buzz sources",
         "status": "warn",
-        "value": "no independent 30m sources"
+        "value": "dexscreener"
       },
       {
         "id": "entry",
         "label": "Entry timing",
-        "status": "fail",
-        "value": "entry needs buzz from 2+ independent sources in 30m or chart score >= 60"
+        "status": "warn",
+        "value": "chart timing: avoid entry (already up 100%+ in 15 bars)"
       },
       {
         "id": "exit_profile",
@@ -131,144 +133,214 @@
       "why": "standard exit: \u221212% stop, TP_HALF +40%, 15m time, 15% trail after +20%"
     },
     "chart": {
-      "score": 50,
-      "verdict": "too_young",
-      "timing": "wait",
-      "timing_why": null,
+      "score": 55,
+      "verdict": "neutral",
+      "timing": "avoid_entry",
+      "timing_why": [
+        "already up 100%+ in 15 bars"
+      ],
       "exit_hints": [],
-      "summary": "only 6 one-minute bars, chart not readable yet",
-      "bars": 6,
+      "summary": "price below VWAP (cooled off, not chasing) + lower highs but up 102% from the 15-bar low (late, don't chase)",
+      "bars": 239,
       "tf": "1m",
-      "signals": []
+      "signals": [
+        "price below VWAP (cooled off, not chasing)",
+        "up 102% from the 15-bar low (late, don't chase)",
+        "lower highs",
+        "EMA9 below EMA20 and price below EMA20 (downtrend)"
+      ]
     },
     "wicks": {
       "last": [
         {
-          "t": 1795298220,
-          "upper_ratio": 0.29,
-          "lower_ratio": 0.07,
-          "v": 28486.371953269067,
+          "t": 1795304940,
+          "upper_ratio": 0.01,
+          "lower_ratio": 0.01,
+          "v": 16225.736874180591,
           "near_recent_high": false,
           "near_support": true,
           "upper_rejection_near_high": false,
           "lower_defense": false
         },
         {
-          "t": 1795298280,
-          "upper_ratio": 0.32,
-          "lower_ratio": 0.68,
-          "v": 48507.408065647374,
+          "t": 1795305000,
+          "upper_ratio": 1.97,
+          "lower_ratio": 0.05,
+          "v": 11169.402698968188,
           "near_recent_high": false,
           "near_support": true,
           "upper_rejection_near_high": false,
           "lower_defense": false
         },
         {
-          "t": 1795298340,
-          "upper_ratio": 3.19,
-          "lower_ratio": 2.16,
-          "v": 77762.15380827831,
+          "t": 1795305060,
+          "upper_ratio": 0.05,
+          "lower_ratio": 0.0,
+          "v": 3373.830222796532,
+          "near_recent_high": false,
+          "near_support": true,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
+        },
+        {
+          "t": 1795305120,
+          "upper_ratio": 1.83,
+          "lower_ratio": 0.0,
+          "v": 17457.857672606868,
           "near_recent_high": true,
-          "near_support": false,
-          "upper_rejection_near_high": true,
+          "near_support": true,
+          "upper_rejection_near_high": false,
           "lower_defense": false
         },
         {
-          "t": 1795298400,
-          "upper_ratio": 1.45,
-          "lower_ratio": 2.17,
-          "v": 40439.27171325422,
+          "t": 1795305180,
+          "upper_ratio": 0.78,
+          "lower_ratio": 0.48,
+          "v": 2955.1763942172547,
           "near_recent_high": false,
           "near_support": false,
           "upper_rejection_near_high": false,
           "lower_defense": false
         },
         {
-          "t": 1795298460,
-          "upper_ratio": 0.73,
-          "lower_ratio": 1.15,
-          "v": 37585.24414949963,
+          "t": 1795305240,
+          "upper_ratio": 0.75,
+          "lower_ratio": 0.93,
+          "v": 1553.3210859202643,
           "near_recent_high": false,
           "near_support": false,
           "upper_rejection_near_high": false,
           "lower_defense": false
         },
         {
-          "t": 1795298520,
-          "upper_ratio": 0.3,
-          "lower_ratio": 0.12,
-          "v": 22306.369229138232,
+          "t": 1795305300,
+          "upper_ratio": 0.0,
+          "lower_ratio": 0.06,
+          "v": 2409.368208628509,
+          "near_recent_high": false,
+          "near_support": false,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
+        },
+        {
+          "t": 1795305360,
+          "upper_ratio": 0.01,
+          "lower_ratio": 0.8,
+          "v": 1404.3976372502405,
+          "near_recent_high": false,
+          "near_support": false,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
+        },
+        {
+          "t": 1795305420,
+          "upper_ratio": 1.38,
+          "lower_ratio": 0.37,
+          "v": 1646.8804792353553,
+          "near_recent_high": false,
+          "near_support": false,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
+        },
+        {
+          "t": 1795305480,
+          "upper_ratio": 0.44,
+          "lower_ratio": 0.43,
+          "v": 545.5548251391934,
           "near_recent_high": false,
           "near_support": false,
           "upper_rejection_near_high": false,
           "lower_defense": false
         }
       ],
-      "upper_rejection_near_high_last5": 1,
+      "upper_rejection_near_high_last5": 0,
       "lower_defense_last5": 0,
       "defending_low": null,
-      "wick_noise": "medium",
+      "wick_noise": "low",
       "wick_noise_low_volume": false,
       "size_halve": false,
       "block_upper_rejection": false,
       "favor_lower_defense": false,
-      "read": "1 long upper rejection wick(s) near the recent high in the last 5 bars; wick noise is medium.",
-      "recent_high": 0.00011851800804536756,
-      "recent_low": 2.8092683242772948e-05
+      "read": "no strong rejection wicks in the last 5 bars; wick noise is low.",
+      "recent_high": 0.0007921174695675343,
+      "recent_low": 0.00025330433824414454
     },
     "narrative": {
       "claimed": {
-        "name": "Mfer",
-        "symbol": "Mfer",
+        "name": "Maya The Samoyed",
+        "symbol": "MAYA",
         "description": null,
         "telegram_call_text": [],
         "news_hooks": [],
         "brands": [],
         "hype_phrases": [],
-        "fomo_url": "https://dexscreener.com/solana/ep5vsmqekapea9kkkps1hpvcefytf3wjwqgilwnocioq",
+        "fomo_url": "https://dexscreener.com/solana/51edmriyson7mwtgqxaysog4z9nnvhvuupbuyy1epcbo",
         "pump_url": null,
-        "dexscreener_url": "https://dexscreener.com/solana/ep5vsmqekapea9kkkps1hpvcefytf3wjwqgilwnocioq",
-        "websites": [],
+        "dexscreener_url": "https://dexscreener.com/solana/51edmriyson7mwtgqxaysog4z9nnvhvuupbuyy1epcbo",
+        "websites": [
+          {
+            "label": "Website",
+            "url": "https://mayadog.fit"
+          }
+        ],
         "socials": [
           {
             "type": "twitter",
-            "url": "https://x.com/MasterChanX/status/2124260010557653010?a=S5E-GQS8bpG3SbJbOrk&s=20"
+            "url": "https://x.com/MayaDogCoinSol"
+          },
+          {
+            "type": "telegram",
+            "url": "https://t.me/MayaDogCoinSol"
           }
         ]
       },
       "reality": {
-        "website_resolves": [],
+        "website_resolves": [
+          {
+            "url": "https://mayadog.fit",
+            "host": "mayadog.fit",
+            "ok": true,
+            "status": 200,
+            "age_days": 0,
+            "age_note": "registered 0d ago (2026-11-21)",
+            "error": null
+          }
+        ],
         "domain_age": [],
-        "x_handle": "MasterChanX",
+        "x_handle": "MayaDogCoinSol",
         "x_handle_resolves": {
-          "ok": false,
-          "borrowed": true,
-          "url": "https://x.com/MasterChanX/status/2124260010557653010?a=S5E-GQS8bpG3SbJbOrk&s=20"
+          "ok": true,
+          "status": 200,
+          "error": null,
+          "url": "https://x.com/MayaDogCoinSol"
         },
         "x_posts": 0,
         "x_posts_checked": "x_social.json",
         "telegram_mentions": 0,
         "reddit_mentions": 0,
-        "buzz_kinds": [],
-        "dexscreener_boosts": 0,
-        "paid_promotion": false,
-        "notes": [],
+        "buzz_kinds": [
+          "dexscreener"
+        ],
+        "dexscreener_boosts": 100,
+        "paid_promotion": true,
+        "notes": [
+          "X URL responded; existence still confirmed via x_results when available",
+          "DexScreener shows 100 active boost(s) \u2014 paid promotion, not organic"
+        ],
         "x_authors": 0,
         "x_impressions": 0
       },
       "flags": [
-        "no website listed on DexScreener",
-        "X link is a tweet, not an official profile (https://x.com/MasterChanX/status/2124260010557653010?a=S5E-GQS8bpG3SbJbOrk&s=20)"
+        "website domain is brand-new (0 days old)",
+        "buzz is entirely paid DexScreener boosts, with no organic Telegram/Reddit/X mentions"
       ],
-      "severe": [
-        "official X/social link is someone else's tweet, not a project account (borrowed socials)"
-      ],
-      "narrative_match": 30,
-      "severity": "hard_no",
+      "severe": [],
+      "narrative_match": 44,
+      "severity": "caution",
       "penalty": -10,
-      "hard_no": true,
-      "hard_no_reason": "official X/social link is someone else's tweet, not a project account (borrowed socials)",
-      "updated": "2026-11-21T22:03:50+00:00"
+      "hard_no": false,
+      "hard_no_reason": null,
+      "updated": "2026-11-22T00:02:06+00:00"
     },
     "x_social": {
       "quality_posts": 0,
