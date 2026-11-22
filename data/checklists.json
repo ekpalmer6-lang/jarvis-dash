@@ -2,21 +2,21 @@
   "FJKt1LxbWBpTRt9BaDEB6Wr2qL5LZzjFF5sx8rXnpump": {
     "mint": "FJKt1LxbWBpTRt9BaDEB6Wr2qL5LZzjFF5sx8rXnpump",
     "symbol": "MAYA",
-    "updated": "2026-11-22T00:52:57+00:00",
-    "confidence": 43,
+    "updated": "2026-11-22T00:58:40+00:00",
+    "confidence": 39,
     "size_usd": 4.9,
-    "verdict": "Buy MAYA at $4.90 (confidence 43/100). 74% buys in 5m. Cost passes cost gate. Risk-off (info only; thresholds unchanged).",
+    "verdict": "Buy MAYA at $4.90 (confidence 39/100). 73% buys in 5m; 61/100 price below VWAP (cooled off, not chasing) + 71% below the 30-bar high + lower highs | timing: wait. Cost passes cost gate.",
     "scan_verdict": "candidate",
     "regime": {
-      "risk_off": true,
-      "reason": "risk-off: new-launch 5m vol $133,917 vs prior $305,008 (down 56%)",
-      "sol_chg1h": 0.09
+      "risk_off": false,
+      "reason": "risk-on",
+      "sol_chg1h": -0.06
     },
     "paused": false,
     "cost": {
       "ok": true,
-      "rt_cost_pct": 6.611,
-      "impact_pct": 0.0291,
+      "rt_cost_pct": 6.61,
+      "impact_pct": 0.0286,
       "min_sensible_size": 3.64,
       "reason": "passes cost gate",
       "priority_fee": "n/a \u2014 Fomo pays network/priority fees itself",
@@ -24,7 +24,6 @@
     },
     "notes": [
       "buzz +5 from 2 sources in 30m (cap +10)",
-      "wicks +5: lower wicks defending support",
       "narrative caution: -10 confidence (website domain is brand-new (0 days old); buzz is entirely paid DexScreener boosts, with no organic Telegram/Reddit/X mentions)",
       "safety/avoid cap 45",
       "choppy-chart cap 55"
@@ -50,7 +49,7 @@
         "id": "liquidity",
         "label": "Liquidity depth",
         "status": "warn",
-        "value": "$33,731 below $60k rule",
+        "value": "$34,215 below $60k rule",
         "pts": 5.06,
         "max": 11.25
       },
@@ -58,7 +57,7 @@
         "id": "pressure",
         "label": "Buy pressure",
         "status": "pass",
-        "value": "74% buys in 5m",
+        "value": "73% buys in 5m",
         "pts": 11.25,
         "max": 11.25
       },
@@ -66,7 +65,7 @@
         "id": "chart",
         "label": "Chart steadiness",
         "status": "fail",
-        "value": "+5.2% in 5m, steady; -55% in 1h",
+        "value": "-1.8% in 5m, steady; -54% in 1h",
         "pts": 0.0,
         "max": 7.5
       },
@@ -89,9 +88,9 @@
       {
         "id": "chart_signals",
         "label": "Chart signals (1m)",
-        "status": "warn",
-        "value": "56/100 price below VWAP (cooled off, not chasing) + RSI 25 (oversold) + 71% below the 30-bar high but just under resistance (swing high / round MC) | timing: avoid entry",
-        "pts": 14.0,
+        "status": "pass",
+        "value": "61/100 price below VWAP (cooled off, not chasing) + 71% below the 30-bar high + lower highs | timing: wait",
+        "pts": 15.25,
         "max": 25
       },
       {
@@ -103,8 +102,8 @@
       {
         "id": "regime",
         "label": "Market regime",
-        "status": "warn",
-        "value": "risk-off: new-launch 5m vol $133,917 vs prior $305,008 (down 56%)"
+        "status": "pass",
+        "value": "risk-on"
       },
       {
         "id": "organic",
@@ -123,12 +122,6 @@
         "label": "Buzz sources",
         "status": "pass",
         "value": "dexscreener, geckoterminal (+5 conf)"
-      },
-      {
-        "id": "entry",
-        "label": "Entry timing",
-        "status": "warn",
-        "value": "chart timing: avoid entry (right under resistance)"
       },
       {
         "id": "exit_profile",
@@ -157,48 +150,26 @@
       "why": "scalp let-winners-run: first partial 60% at +20%, stop to BE+fees, runner trails 12% from peak, exit on hesitation"
     },
     "chart": {
-      "score": 56,
-      "verdict": "neutral",
-      "timing": "avoid_entry",
+      "score": 61,
+      "verdict": "favorable",
+      "timing": "wait",
       "timing_why": [
-        "right under resistance"
+        "down 50%+ from the high: only with clean safety/rug checks and a green close"
       ],
       "exit_hints": [],
-      "summary": "price below VWAP (cooled off, not chasing) + RSI 25 (oversold) + 71% below the 30-bar high but just under resistance (swing high / round MC)",
+      "summary": "price below VWAP (cooled off, not chasing) + 71% below the 30-bar high + lower highs",
       "bars": 240,
       "tf": "1m",
       "signals": [
-        "just under resistance (swing high / round MC)",
         "price below VWAP (cooled off, not chasing)",
-        "RSI 25 (oversold)",
         "71% below the 30-bar high",
         "lower highs",
         "EMA9 below EMA20 and price below EMA20 (downtrend)",
-        "dragonfly doji (dip bought)"
+        "full-body green candle"
       ]
     },
     "wicks": {
       "last": [
-        {
-          "t": 1795308060,
-          "upper_ratio": 0.03,
-          "lower_ratio": 0.52,
-          "v": 396.57899653124593,
-          "near_recent_high": false,
-          "near_support": false,
-          "upper_rejection_near_high": false,
-          "lower_defense": false
-        },
-        {
-          "t": 1795308120,
-          "upper_ratio": 0.04,
-          "lower_ratio": 0.02,
-          "v": 10395.434968456242,
-          "near_recent_high": false,
-          "near_support": true,
-          "upper_rejection_near_high": false,
-          "lower_defense": false
-        },
         {
           "t": 1795308180,
           "upper_ratio": 0.0,
@@ -271,24 +242,44 @@
         },
         {
           "t": 1795308600,
-          "upper_ratio": 1.51,
-          "lower_ratio": 36.08,
-          "v": 39.718330616036404,
+          "upper_ratio": 11.45,
+          "lower_ratio": 0.03,
+          "v": 8684.844536584638,
           "near_recent_high": false,
           "near_support": true,
           "upper_rejection_near_high": false,
-          "lower_defense": true
+          "lower_defense": false
+        },
+        {
+          "t": 1795308660,
+          "upper_ratio": 0.45,
+          "lower_ratio": 0.0,
+          "v": 495.3342343023253,
+          "near_recent_high": false,
+          "near_support": true,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
+        },
+        {
+          "t": 1795308720,
+          "upper_ratio": 0.06,
+          "lower_ratio": 0.05,
+          "v": 178.44516141754164,
+          "near_recent_high": false,
+          "near_support": true,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
         }
       ],
       "upper_rejection_near_high_last5": 0,
-      "lower_defense_last5": 2,
+      "lower_defense_last5": 0,
       "defending_low": 0.00020378950758756048,
-      "wick_noise": "high",
+      "wick_noise": "medium",
       "wick_noise_low_volume": false,
       "size_halve": false,
       "block_upper_rejection": false,
-      "favor_lower_defense": true,
-      "read": "2 lower wick(s) defending support; wick noise is high.",
+      "favor_lower_defense": false,
+      "read": "no strong rejection wicks in the last 5 bars; wick noise is medium.",
       "recent_high": 0.0007960681400370482,
       "recent_low": 0.00018957600302097524
     },
@@ -368,7 +359,7 @@
       "penalty": -10,
       "hard_no": false,
       "hard_no_reason": null,
-      "updated": "2026-11-22T00:52:40+00:00"
+      "updated": "2026-11-22T00:58:05+00:00"
     },
     "x_social": {
       "quality_posts": 0,
