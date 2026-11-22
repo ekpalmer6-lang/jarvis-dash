@@ -2,19 +2,28 @@
   "FJKt1LxbWBpTRt9BaDEB6Wr2qL5LZzjFF5sx8rXnpump": {
     "mint": "FJKt1LxbWBpTRt9BaDEB6Wr2qL5LZzjFF5sx8rXnpump",
     "symbol": "MAYA",
-    "updated": "2026-11-22T00:02:06+00:00",
-    "confidence": 31,
-    "size_usd": 0.0,
-    "verdict": "Do not buy MAYA (confidence 31/100). Safety checks: 4 whales selling.",
+    "updated": "2026-11-22T00:08:15+00:00",
+    "confidence": 37,
+    "size_usd": 4.9,
+    "verdict": "Buy MAYA at $4.90 (confidence 37/100). 91% buys in 5m. Cost passes cost gate.",
     "scan_verdict": "candidate",
     "regime": {
       "risk_off": false,
       "reason": "risk-on",
-      "sol_chg1h": 0.13
+      "sol_chg1h": 0.11
     },
     "paused": false,
-    "cost": null,
+    "cost": {
+      "ok": true,
+      "rt_cost_pct": 6.6,
+      "impact_pct": 0.0179,
+      "min_sensible_size": 3.64,
+      "reason": "passes cost gate",
+      "priority_fee": "n/a \u2014 Fomo pays network/priority fees itself",
+      "source": "estimated size/liquidity (no Jupiter route)"
+    },
     "notes": [
+      "buzz +5 from 2 sources in 30m (cap +10)",
       "narrative caution: -10 confidence (website domain is brand-new (0 days old); buzz is entirely paid DexScreener boosts, with no organic Telegram/Reddit/X mentions)",
       "safety/avoid cap 45",
       "choppy-chart cap 55"
@@ -32,7 +41,7 @@
         "id": "cluster",
         "label": "Cluster / sniper hold",
         "status": "warn",
-        "value": "launch block not measured; clustered 14.74%, still holding None%",
+        "value": "launch block not measured; clustered 14.37%, still holding None%",
         "pts": 4.5,
         "max": 11.25
       },
@@ -40,7 +49,7 @@
         "id": "liquidity",
         "label": "Liquidity depth",
         "status": "warn",
-        "value": "$54,936 below $60k rule",
+        "value": "$54,608 below $60k rule",
         "pts": 5.06,
         "max": 11.25
       },
@@ -48,7 +57,7 @@
         "id": "pressure",
         "label": "Buy pressure",
         "status": "pass",
-        "value": "88% buys in 5m",
+        "value": "91% buys in 5m",
         "pts": 11.25,
         "max": 11.25
       },
@@ -56,7 +65,7 @@
         "id": "chart",
         "label": "Chart steadiness",
         "status": "fail",
-        "value": "+12.7% in 5m; -42% in 1h",
+        "value": "-4.2% in 5m, steady; -43% in 1h",
         "pts": 0.0,
         "max": 7.5
       },
@@ -72,16 +81,16 @@
         "id": "cost",
         "label": "Cost gate",
         "status": "warn",
-        "value": "cost not quoted yet",
-        "pts": 3.0,
+        "value": "RT 6.60%, impact 0.02% (tight)",
+        "pts": 4.5,
         "max": 7.5
       },
       {
         "id": "chart_signals",
         "label": "Chart signals (1m)",
         "status": "warn",
-        "value": "55/100 price below VWAP (cooled off, not chasing) + lower highs but up 102% from the 15-bar low (late, don't chase) | timing: avoid entry",
-        "pts": 13.75,
+        "value": "53/100 price below VWAP (cooled off, not chasing) but up 119% from the 15-bar low (late, don't chase) | timing: avoid entry",
+        "pts": 13.25,
         "max": 25
       },
       {
@@ -111,8 +120,8 @@
       {
         "id": "buzz",
         "label": "Buzz sources",
-        "status": "warn",
-        "value": "dexscreener"
+        "status": "pass",
+        "value": "dexscreener, geckoterminal (+5 conf)"
       },
       {
         "id": "entry",
@@ -124,94 +133,47 @@
         "id": "exit_profile",
         "label": "Exit profile",
         "status": "pass",
-        "value": "standard exit: \u221212% stop, TP_HALF +40%, 15m time, 15% trail after +20%"
+        "value": "scalp let-winners-run: first partial 60% at +20%, stop to BE+fees, runner trails 12% from peak, exit on hesitation"
       }
     ],
-    "exit_profile": "standard",
+    "exit_profile": "scalp",
     "exit_plan": {
-      "profile": "standard",
-      "why": "standard exit: \u221212% stop, TP_HALF +40%, 15m time, 15% trail after +20%"
+      "profile": "scalp",
+      "strategy": "scalp",
+      "let_winners_run": true,
+      "hard_pct": -10.0,
+      "trailing_pct": -12.0,
+      "trail_arm_pct": 20.0,
+      "time_stop_min": 20,
+      "extend_time_on_new_high_min": 5,
+      "take_profit_partial": {
+        "at_gain_pct": 20,
+        "sell_fraction": 0.6,
+        "also_net_usd": 1.5
+      },
+      "runner_uncapped": true,
+      "hesitate": true,
+      "why": "scalp let-winners-run: first partial 60% at +20%, stop to BE+fees, runner trails 12% from peak, exit on hesitation"
     },
     "chart": {
-      "score": 55,
+      "score": 53,
       "verdict": "neutral",
       "timing": "avoid_entry",
       "timing_why": [
         "already up 100%+ in 15 bars"
       ],
       "exit_hints": [],
-      "summary": "price below VWAP (cooled off, not chasing) + lower highs but up 102% from the 15-bar low (late, don't chase)",
-      "bars": 239,
+      "summary": "price below VWAP (cooled off, not chasing) but up 119% from the 15-bar low (late, don't chase)",
+      "bars": 240,
       "tf": "1m",
       "signals": [
         "price below VWAP (cooled off, not chasing)",
-        "up 102% from the 15-bar low (late, don't chase)",
-        "lower highs",
+        "up 119% from the 15-bar low (late, don't chase)",
         "EMA9 below EMA20 and price below EMA20 (downtrend)"
       ]
     },
     "wicks": {
       "last": [
-        {
-          "t": 1795304940,
-          "upper_ratio": 0.01,
-          "lower_ratio": 0.01,
-          "v": 16225.736874180591,
-          "near_recent_high": false,
-          "near_support": true,
-          "upper_rejection_near_high": false,
-          "lower_defense": false
-        },
-        {
-          "t": 1795305000,
-          "upper_ratio": 1.97,
-          "lower_ratio": 0.05,
-          "v": 11169.402698968188,
-          "near_recent_high": false,
-          "near_support": true,
-          "upper_rejection_near_high": false,
-          "lower_defense": false
-        },
-        {
-          "t": 1795305060,
-          "upper_ratio": 0.05,
-          "lower_ratio": 0.0,
-          "v": 3373.830222796532,
-          "near_recent_high": false,
-          "near_support": true,
-          "upper_rejection_near_high": false,
-          "lower_defense": false
-        },
-        {
-          "t": 1795305120,
-          "upper_ratio": 1.83,
-          "lower_ratio": 0.0,
-          "v": 17457.857672606868,
-          "near_recent_high": true,
-          "near_support": true,
-          "upper_rejection_near_high": false,
-          "lower_defense": false
-        },
-        {
-          "t": 1795305180,
-          "upper_ratio": 0.78,
-          "lower_ratio": 0.48,
-          "v": 2955.1763942172547,
-          "near_recent_high": false,
-          "near_support": false,
-          "upper_rejection_near_high": false,
-          "lower_defense": false
-        },
-        {
-          "t": 1795305240,
-          "upper_ratio": 0.75,
-          "lower_ratio": 0.93,
-          "v": 1553.3210859202643,
-          "near_recent_high": false,
-          "near_support": false,
-          "upper_rejection_near_high": false,
-          "lower_defense": false
-        },
         {
           "t": 1795305300,
           "upper_ratio": 0.0,
@@ -251,17 +213,77 @@
           "near_support": false,
           "upper_rejection_near_high": false,
           "lower_defense": false
+        },
+        {
+          "t": 1795305540,
+          "upper_ratio": 0.0,
+          "lower_ratio": 0.0,
+          "v": 954.0028601478059,
+          "near_recent_high": false,
+          "near_support": false,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
+        },
+        {
+          "t": 1795305600,
+          "upper_ratio": 0.02,
+          "lower_ratio": 0.34,
+          "v": 379.7601522875292,
+          "near_recent_high": false,
+          "near_support": false,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
+        },
+        {
+          "t": 1795305660,
+          "upper_ratio": 0.0,
+          "lower_ratio": 0.0,
+          "v": 710.8775996194054,
+          "near_recent_high": false,
+          "near_support": false,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
+        },
+        {
+          "t": 1795305720,
+          "upper_ratio": 0.16,
+          "lower_ratio": 0.05,
+          "v": 2328.627294666262,
+          "near_recent_high": false,
+          "near_support": false,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
+        },
+        {
+          "t": 1795305780,
+          "upper_ratio": 0.0,
+          "lower_ratio": 0.42,
+          "v": 448.2271159967912,
+          "near_recent_high": false,
+          "near_support": false,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
+        },
+        {
+          "t": 1795305840,
+          "upper_ratio": 0.0,
+          "lower_ratio": 0.6,
+          "v": 282.729104353726,
+          "near_recent_high": false,
+          "near_support": false,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
         }
       ],
       "upper_rejection_near_high_last5": 0,
       "lower_defense_last5": 0,
       "defending_low": null,
       "wick_noise": "low",
-      "wick_noise_low_volume": false,
+      "wick_noise_low_volume": true,
       "size_halve": false,
       "block_upper_rejection": false,
       "favor_lower_defense": false,
-      "read": "no strong rejection wicks in the last 5 bars; wick noise is low.",
+      "read": "no strong rejection wicks in the last 5 bars; wick noise is low on below-average volume.",
       "recent_high": 0.0007921174695675343,
       "recent_low": 0.00025330433824414454
     },
@@ -319,7 +341,8 @@
         "telegram_mentions": 0,
         "reddit_mentions": 0,
         "buzz_kinds": [
-          "dexscreener"
+          "dexscreener",
+          "geckoterminal"
         ],
         "dexscreener_boosts": 100,
         "paid_promotion": true,
@@ -340,7 +363,7 @@
       "penalty": -10,
       "hard_no": false,
       "hard_no_reason": null,
-      "updated": "2026-11-22T00:02:06+00:00"
+      "updated": "2026-11-22T00:07:04+00:00"
     },
     "x_social": {
       "quality_posts": 0,
@@ -354,7 +377,8 @@
         "x_cas": [],
         "official": null
       }
-    }
+    },
+    "strategy": "scalp"
   },
   "2TngN4B7XaoGSKsYvttq5bFAdM4Z4xCSnuyRwGiFpump": {
     "mint": "2TngN4B7XaoGSKsYvttq5bFAdM4Z4xCSnuyRwGiFpump",
@@ -1074,6 +1098,157 @@
       }
     }
   },
+  "Hv4ZF1XAdezZBs75nhG8pNjCdXPJzZ8ATnhaGjGGpump": {
+    "mint": "Hv4ZF1XAdezZBs75nhG8pNjCdXPJzZ8ATnhaGjGGpump",
+    "symbol": "Gestalt",
+    "updated": "2026-11-21T02:10:45+00:00",
+    "confidence": 57,
+    "size_usd": 0.0,
+    "verdict": "Do not buy Gestalt (scan verdict watch, confidence 57/100). insider/bundle wallets detected (RugCheck insider graph count 8, 0 in top10) | liquidity $23,349 < $60,000 | 5m vol $6,080 < $25,000; entry needs buzz from 2+ independent sources in 30m or chart score >= 60",
+    "scan_verdict": "watch",
+    "regime": {
+      "risk_off": false,
+      "reason": "risk-on",
+      "sol_chg1h": -0.27
+    },
+    "paused": false,
+    "cost": null,
+    "notes": [],
+    "checks": [
+      {
+        "id": "safety",
+        "label": "Safety checks",
+        "status": "warn",
+        "value": "mint/freeze closed, sell route, LP locked; empty-SOL holder check unavailable",
+        "pts": 15.75,
+        "max": 18.75
+      },
+      {
+        "id": "cluster",
+        "label": "Cluster / sniper hold",
+        "status": "warn",
+        "value": "launch block not measured",
+        "pts": 4.5,
+        "max": 11.25
+      },
+      {
+        "id": "liquidity",
+        "label": "Liquidity depth",
+        "status": "warn",
+        "value": "$23,349 thin",
+        "pts": 2.25,
+        "max": 11.25
+      },
+      {
+        "id": "pressure",
+        "label": "Buy pressure",
+        "status": "warn",
+        "value": "61% buys in 5m",
+        "pts": 6.19,
+        "max": 11.25
+      },
+      {
+        "id": "chart",
+        "label": "Chart steadiness",
+        "status": "pass",
+        "value": "+5.9% in 5m, steady",
+        "pts": 7.5,
+        "max": 7.5
+      },
+      {
+        "id": "caller",
+        "label": "Caller quality / first-call",
+        "status": "warn",
+        "value": "no caller / first-call data",
+        "pts": 3.75,
+        "max": 7.5
+      },
+      {
+        "id": "cost",
+        "label": "Cost gate",
+        "status": "warn",
+        "value": "cost not quoted yet",
+        "pts": 3.0,
+        "max": 7.5
+      },
+      {
+        "id": "chart_signals",
+        "label": "Chart signals (1m)",
+        "status": "warn",
+        "value": "58/100 price below VWAP (cooled off, not chasing) + lower highs | timing: buy now",
+        "pts": 14.5,
+        "max": 25
+      },
+      {
+        "id": "pause",
+        "label": "Trading pause",
+        "status": "pass",
+        "value": "not paused"
+      },
+      {
+        "id": "regime",
+        "label": "Market regime",
+        "status": "pass",
+        "value": "risk-on"
+      },
+      {
+        "id": "organic",
+        "label": "Organic activity",
+        "status": "warn",
+        "value": "empty-SOL holder check unavailable"
+      },
+      {
+        "id": "theme",
+        "label": "Theme leader",
+        "status": "pass",
+        "value": "only mint or cluster leader"
+      },
+      {
+        "id": "buzz",
+        "label": "Buzz sources",
+        "status": "warn",
+        "value": "no independent 30m sources"
+      },
+      {
+        "id": "entry",
+        "label": "Entry timing",
+        "status": "fail",
+        "value": "entry needs buzz from 2+ independent sources in 30m or chart score >= 60"
+      },
+      {
+        "id": "exit_profile",
+        "label": "Exit profile",
+        "status": "pass",
+        "value": "standard: \u221212% stop, TP_HALF +40%, 15m time, 15% trail after +20%"
+      }
+    ],
+    "exit_profile": "standard",
+    "exit_plan": {
+      "profile": "standard"
+    },
+    "chart": {
+      "score": 58,
+      "verdict": "neutral",
+      "timing": "buy_now",
+      "timing_why": [
+        "cooled off below VWAP (entries here beat chasing in the backtest)"
+      ],
+      "exit_hints": [],
+      "summary": "price below VWAP (cooled off, not chasing) + lower highs",
+      "bars": 69,
+      "tf": "1m",
+      "chg_1m_pct": 6.261,
+      "below_vwap": true,
+      "vwap_5m": 9.219372858441379e-05,
+      "below_vwap_5m": true,
+      "signals": [
+        "price below VWAP (cooled off, not chasing)",
+        "lower highs",
+        "EMA9 below EMA20 and price below EMA20 (downtrend)",
+        "full-body green candle"
+      ]
+    }
+  },
   "dkpuQdjegjU8zcwYrBzYrLW11wvtjwonBsQhjLApump": {
     "mint": "dkpuQdjegjU8zcwYrBzYrLW11wvtjwonBsQhjLApump",
     "symbol": "RIEMANN",
@@ -1423,157 +1598,6 @@
         "official": "FMWYmSLD4eNQrvxrXWsTf7HEsNQYqSCqzPbdEUqNpump",
         "x_best": "dkpuQdjegjU8zcwYrBzYrLW11wvtjwonBsQhjLApump"
       }
-    }
-  },
-  "Hv4ZF1XAdezZBs75nhG8pNjCdXPJzZ8ATnhaGjGGpump": {
-    "mint": "Hv4ZF1XAdezZBs75nhG8pNjCdXPJzZ8ATnhaGjGGpump",
-    "symbol": "Gestalt",
-    "updated": "2026-11-21T02:10:45+00:00",
-    "confidence": 57,
-    "size_usd": 0.0,
-    "verdict": "Do not buy Gestalt (scan verdict watch, confidence 57/100). insider/bundle wallets detected (RugCheck insider graph count 8, 0 in top10) | liquidity $23,349 < $60,000 | 5m vol $6,080 < $25,000; entry needs buzz from 2+ independent sources in 30m or chart score >= 60",
-    "scan_verdict": "watch",
-    "regime": {
-      "risk_off": false,
-      "reason": "risk-on",
-      "sol_chg1h": -0.27
-    },
-    "paused": false,
-    "cost": null,
-    "notes": [],
-    "checks": [
-      {
-        "id": "safety",
-        "label": "Safety checks",
-        "status": "warn",
-        "value": "mint/freeze closed, sell route, LP locked; empty-SOL holder check unavailable",
-        "pts": 15.75,
-        "max": 18.75
-      },
-      {
-        "id": "cluster",
-        "label": "Cluster / sniper hold",
-        "status": "warn",
-        "value": "launch block not measured",
-        "pts": 4.5,
-        "max": 11.25
-      },
-      {
-        "id": "liquidity",
-        "label": "Liquidity depth",
-        "status": "warn",
-        "value": "$23,349 thin",
-        "pts": 2.25,
-        "max": 11.25
-      },
-      {
-        "id": "pressure",
-        "label": "Buy pressure",
-        "status": "warn",
-        "value": "61% buys in 5m",
-        "pts": 6.19,
-        "max": 11.25
-      },
-      {
-        "id": "chart",
-        "label": "Chart steadiness",
-        "status": "pass",
-        "value": "+5.9% in 5m, steady",
-        "pts": 7.5,
-        "max": 7.5
-      },
-      {
-        "id": "caller",
-        "label": "Caller quality / first-call",
-        "status": "warn",
-        "value": "no caller / first-call data",
-        "pts": 3.75,
-        "max": 7.5
-      },
-      {
-        "id": "cost",
-        "label": "Cost gate",
-        "status": "warn",
-        "value": "cost not quoted yet",
-        "pts": 3.0,
-        "max": 7.5
-      },
-      {
-        "id": "chart_signals",
-        "label": "Chart signals (1m)",
-        "status": "warn",
-        "value": "58/100 price below VWAP (cooled off, not chasing) + lower highs | timing: buy now",
-        "pts": 14.5,
-        "max": 25
-      },
-      {
-        "id": "pause",
-        "label": "Trading pause",
-        "status": "pass",
-        "value": "not paused"
-      },
-      {
-        "id": "regime",
-        "label": "Market regime",
-        "status": "pass",
-        "value": "risk-on"
-      },
-      {
-        "id": "organic",
-        "label": "Organic activity",
-        "status": "warn",
-        "value": "empty-SOL holder check unavailable"
-      },
-      {
-        "id": "theme",
-        "label": "Theme leader",
-        "status": "pass",
-        "value": "only mint or cluster leader"
-      },
-      {
-        "id": "buzz",
-        "label": "Buzz sources",
-        "status": "warn",
-        "value": "no independent 30m sources"
-      },
-      {
-        "id": "entry",
-        "label": "Entry timing",
-        "status": "fail",
-        "value": "entry needs buzz from 2+ independent sources in 30m or chart score >= 60"
-      },
-      {
-        "id": "exit_profile",
-        "label": "Exit profile",
-        "status": "pass",
-        "value": "standard: \u221212% stop, TP_HALF +40%, 15m time, 15% trail after +20%"
-      }
-    ],
-    "exit_profile": "standard",
-    "exit_plan": {
-      "profile": "standard"
-    },
-    "chart": {
-      "score": 58,
-      "verdict": "neutral",
-      "timing": "buy_now",
-      "timing_why": [
-        "cooled off below VWAP (entries here beat chasing in the backtest)"
-      ],
-      "exit_hints": [],
-      "summary": "price below VWAP (cooled off, not chasing) + lower highs",
-      "bars": 69,
-      "tf": "1m",
-      "chg_1m_pct": 6.261,
-      "below_vwap": true,
-      "vwap_5m": 9.219372858441379e-05,
-      "below_vwap_5m": true,
-      "signals": [
-        "price below VWAP (cooled off, not chasing)",
-        "lower highs",
-        "EMA9 below EMA20 and price below EMA20 (downtrend)",
-        "full-body green candle"
-      ]
     }
   }
 }
