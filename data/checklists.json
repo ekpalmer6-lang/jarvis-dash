@@ -2,28 +2,29 @@
   "A5euULARiF254xqxSqZ1bdC8zCGiKW2FRh2zYstWZWZs": {
     "mint": "A5euULARiF254xqxSqZ1bdC8zCGiKW2FRh2zYstWZWZs",
     "symbol": "hamster",
-    "updated": "2026-11-24T01:16:22+00:00",
-    "confidence": 47,
+    "updated": "2026-11-24T01:29:04+00:00",
+    "confidence": 42,
     "size_usd": 4.9,
-    "verdict": "Buy hamster at $4.90 (confidence 47/100). mint/freeze closed, sell route, LP locked; -0.3% in 5m, steady. Cost passes cost gate.",
+    "verdict": "Buy hamster at $4.90 (confidence 42/100). mint/freeze closed, sell route, LP locked; 61/100 price below VWAP (cooled off, not chasing) + RSI 23 (oversold) + lower highs | timing: buy now. Cost passes cost gate.",
     "scan_verdict": "candidate",
     "regime": {
       "risk_off": false,
       "reason": "risk-on",
-      "sol_chg1h": 0.7
+      "sol_chg1h": 0.53
     },
     "paused": false,
     "cost": {
       "ok": true,
-      "rt_cost_pct": 6.612,
-      "impact_pct": 0.0308,
+      "rt_cost_pct": 6.614,
+      "impact_pct": 0.0319,
       "min_sensible_size": 3.64,
       "reason": "passes cost gate",
       "priority_fee": "n/a \u2014 Fomo pays network/priority fees itself",
       "source": "estimated size/liquidity (no Jupiter route)"
     },
     "notes": [
-      "narrative caution: -10 confidence (website domain is brand-new (0 days old))"
+      "narrative caution: -10 confidence (website domain is brand-new (0 days old))",
+      "choppy-chart cap 55"
     ],
     "checks": [
       {
@@ -46,7 +47,7 @@
         "id": "liquidity",
         "label": "Liquidity depth",
         "status": "warn",
-        "value": "$31,834 below $60k rule",
+        "value": "$30,724 below $60k rule",
         "pts": 5.06,
         "max": 11.25
       },
@@ -54,16 +55,16 @@
         "id": "pressure",
         "label": "Buy pressure",
         "status": "warn",
-        "value": "33% buys in 5m on 3 txns / $29 vol (sample too small; need \u226520 txns and \u2265$2,000 in 5m)",
+        "value": "0% buys in 5m on 2 txns / $95 vol (sample too small; need \u226520 txns and \u2265$2,000 in 5m)",
         "pts": 0.0,
         "max": 11.25
       },
       {
         "id": "chart",
         "label": "Chart steadiness",
-        "status": "pass",
-        "value": "-0.3% in 5m, steady",
-        "pts": 7.5,
+        "status": "fail",
+        "value": "-1.2% in 5m, steady; -41% in 1h",
+        "pts": 0.0,
         "max": 7.5
       },
       {
@@ -85,9 +86,9 @@
       {
         "id": "chart_signals",
         "label": "Chart signals (1m)",
-        "status": "warn",
-        "value": "53/100 price below VWAP (cooled off, not chasing) + RSI 20 (oversold) + lower highs but just under resistance (swing high / round MC) | timing: avoid entry",
-        "pts": 13.25,
+        "status": "pass",
+        "value": "61/100 price below VWAP (cooled off, not chasing) + RSI 23 (oversold) + lower highs | timing: buy now",
+        "pts": 15.25,
         "max": 25
       },
       {
@@ -147,20 +148,19 @@
       "why": "scalp let-winners-run: first partial 60% at +20%, stop to BE+fees, runner trails 12% from peak, exit on hesitation"
     },
     "chart": {
-      "score": 53,
-      "verdict": "neutral",
-      "timing": "avoid_entry",
+      "score": 61,
+      "verdict": "favorable",
+      "timing": "buy_now",
       "timing_why": [
-        "right under resistance"
+        "cooled off below VWAP (entries here beat chasing in the backtest)"
       ],
       "exit_hints": [],
-      "summary": "price below VWAP (cooled off, not chasing) + RSI 20 (oversold) + lower highs but just under resistance (swing high / round MC)",
-      "bars": 121,
+      "summary": "price below VWAP (cooled off, not chasing) + RSI 23 (oversold) + lower highs",
+      "bars": 137,
       "tf": "1m",
       "signals": [
-        "just under resistance (swing high / round MC)",
         "price below VWAP (cooled off, not chasing)",
-        "RSI 20 (oversold)",
+        "RSI 23 (oversold)",
         "lower highs",
         "EMA9 below EMA20 and price below EMA20 (downtrend)",
         "full-body green candle"
@@ -168,66 +168,6 @@
     },
     "wicks": {
       "last": [
-        {
-          "t": 1795481880,
-          "upper_ratio": 0.0,
-          "lower_ratio": 0.09,
-          "v": 105.98663279147169,
-          "near_recent_high": false,
-          "near_support": false,
-          "upper_rejection_near_high": false,
-          "lower_defense": false
-        },
-        {
-          "t": 1795481940,
-          "upper_ratio": 0.0,
-          "lower_ratio": 0.0,
-          "v": 218.1028192147753,
-          "near_recent_high": false,
-          "near_support": false,
-          "upper_rejection_near_high": false,
-          "lower_defense": false
-        },
-        {
-          "t": 1795482000,
-          "upper_ratio": 0.0,
-          "lower_ratio": 2.19,
-          "v": 72.0223506787473,
-          "near_recent_high": false,
-          "near_support": false,
-          "upper_rejection_near_high": false,
-          "lower_defense": false
-        },
-        {
-          "t": 1795482060,
-          "upper_ratio": 0.0,
-          "lower_ratio": 0.0,
-          "v": 24.070746218761034,
-          "near_recent_high": false,
-          "near_support": false,
-          "upper_rejection_near_high": false,
-          "lower_defense": false
-        },
-        {
-          "t": 1795482240,
-          "upper_ratio": 0.0,
-          "lower_ratio": 3.43,
-          "v": 75.13112107895478,
-          "near_recent_high": false,
-          "near_support": false,
-          "upper_rejection_near_high": false,
-          "lower_defense": false
-        },
-        {
-          "t": 1795482360,
-          "upper_ratio": 0.0,
-          "lower_ratio": 0.07,
-          "v": 2158.297646330988,
-          "near_recent_high": false,
-          "near_support": true,
-          "upper_rejection_near_high": false,
-          "lower_defense": false
-        },
         {
           "t": 1795482420,
           "upper_ratio": 0.0,
@@ -267,19 +207,79 @@
           "near_support": true,
           "upper_rejection_near_high": false,
           "lower_defense": false
+        },
+        {
+          "t": 1795482900,
+          "upper_ratio": 0.03,
+          "lower_ratio": 0.0,
+          "v": 11.57589531640891,
+          "near_recent_high": false,
+          "near_support": true,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
+        },
+        {
+          "t": 1795483020,
+          "upper_ratio": 0.0,
+          "lower_ratio": 0.0,
+          "v": 37.98210557031759,
+          "near_recent_high": false,
+          "near_support": true,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
+        },
+        {
+          "t": 1795483080,
+          "upper_ratio": 0.0,
+          "lower_ratio": 0.0,
+          "v": 1.0619026556884132,
+          "near_recent_high": false,
+          "near_support": true,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
+        },
+        {
+          "t": 1795483200,
+          "upper_ratio": 0.0,
+          "lower_ratio": 0.0,
+          "v": 513.2733764992907,
+          "near_recent_high": false,
+          "near_support": true,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
+        },
+        {
+          "t": 1795483380,
+          "upper_ratio": 0.0,
+          "lower_ratio": 0.0,
+          "v": 95.74217900757736,
+          "near_recent_high": false,
+          "near_support": true,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
+        },
+        {
+          "t": 1795483620,
+          "upper_ratio": 0.0,
+          "lower_ratio": 0.0,
+          "v": 24.44303141228665,
+          "near_recent_high": false,
+          "near_support": true,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
         }
       ],
       "upper_rejection_near_high_last5": 0,
       "lower_defense_last5": 0,
       "defending_low": null,
       "wick_noise": "low",
-      "wick_noise_low_volume": false,
+      "wick_noise_low_volume": true,
       "size_halve": false,
       "block_upper_rejection": false,
       "favor_lower_defense": false,
-      "read": "no strong rejection wicks in the last 5 bars; wick noise is low.",
-      "recent_high": 2.936482072967746e-07,
-      "recent_low": 1.7857237767020355e-07
+      "read": "no strong rejection wicks in the last 5 bars; wick noise is low on below-average volume.",
+      "recent_high": 2.583577057090665e-07,
+      "recent_low": 1.6989453654777098e-07
     },
     "narrative": {
       "claimed": {
@@ -348,7 +348,7 @@
       "penalty": -10,
       "hard_no": false,
       "hard_no_reason": null,
-      "updated": "2026-11-24T01:15:28+00:00"
+      "updated": "2026-11-24T01:28:26+00:00"
     },
     "x_social": {
       "quality_posts": 0,
