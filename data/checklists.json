@@ -1,29 +1,37 @@
 {
-  "4Di56UJzpnb7E4D7aLXFf7aLF5TrpJYv9Q3mR398pump": {
-    "mint": "4Di56UJzpnb7E4D7aLXFf7aLF5TrpJYv9Q3mR398pump",
-    "symbol": "PERRO",
-    "updated": "2026-11-25T01:32:00+00:00",
-    "confidence": 25,
-    "size_usd": 0.0,
-    "verdict": "Do not buy PERRO (confidence 25/100). Safety checks: mint/freeze closed, sell route, LP locked; empty-SOL holder check unavailable.",
-    "scan_verdict": "avoid",
+  "AGazYig7A8Co6ZapAPterBRLitdiP6AAaWiPH8jWLend": {
+    "mint": "AGazYig7A8Co6ZapAPterBRLitdiP6AAaWiPH8jWLend",
+    "symbol": "LENDR",
+    "updated": "2026-11-25T20:23:33+00:00",
+    "confidence": 64,
+    "size_usd": 9.75,
+    "verdict": "Buy LENDR at $9.75 (confidence 64/100). mint/freeze closed, sell route, LP locked; $63,716. Cost passes cost gate.",
+    "scan_verdict": "candidate",
     "regime": {
       "risk_off": false,
       "reason": "risk-on",
-      "sol_chg1h": -0.42
+      "sol_chg1h": -0.16
     },
     "paused": false,
-    "cost": null,
+    "cost": {
+      "ok": true,
+      "rt_cost_pct": 6.531,
+      "impact_pct": 0.0306,
+      "min_sensible_size": 3.64,
+      "reason": "passes cost gate",
+      "priority_fee": "n/a \u2014 Fomo pays network/priority fees itself",
+      "source": "estimated size/liquidity (no Jupiter route)"
+    },
     "notes": [
-      "narrative hard_no: -10 confidence (listed website is a tweet (https://x.com/Perro_Coin/status/2125398921514205689); X link is a tweet, not an official profile (https://x.com/Perro_Coin/status/2125398956633190574))"
+      "wicks +5: lower wicks defending support"
     ],
     "checks": [
       {
         "id": "safety",
         "label": "Safety checks",
-        "status": "warn",
-        "value": "mint/freeze closed, sell route, LP locked; empty-SOL holder check unavailable",
-        "pts": 15.75,
+        "status": "pass",
+        "value": "mint/freeze closed, sell route, LP locked",
+        "pts": 18.75,
         "max": 18.75
       },
       {
@@ -37,16 +45,16 @@
       {
         "id": "liquidity",
         "label": "Liquidity depth",
-        "status": "warn",
-        "value": "$16,199 thin",
-        "pts": 2.25,
+        "status": "pass",
+        "value": "$63,716",
+        "pts": 9.0,
         "max": 11.25
       },
       {
         "id": "pressure",
         "label": "Buy pressure",
         "status": "warn",
-        "value": "56% buys in 5m",
+        "value": "50% buys in 5m",
         "pts": 6.19,
         "max": 11.25
       },
@@ -54,8 +62,8 @@
         "id": "chart",
         "label": "Chart steadiness",
         "status": "warn",
-        "value": "no readable 1m chart (8 bars; need \u226520 and a wick read); dex 5m +64.8% not used for credit",
-        "pts": 0.0,
+        "value": "+12.7% in 5m",
+        "pts": 4.5,
         "max": 7.5
       },
       {
@@ -70,16 +78,16 @@
         "id": "cost",
         "label": "Cost gate",
         "status": "warn",
-        "value": "cost not quoted yet",
-        "pts": 3.0,
+        "value": "RT 6.53%, impact 0.03% (tight)",
+        "pts": 4.5,
         "max": 7.5
       },
       {
         "id": "chart_signals",
         "label": "Chart signals (1m)",
-        "status": "warn",
-        "value": "50/100 only 8 one-minute bars, chart not readable yet | timing: wait (need \u226520 bars and a wick read; 0 chart-signal pts)",
-        "pts": 0,
+        "status": "fail",
+        "value": "31/100 red engulfing candle (sellers flushed) but just under resistance (swing high / round MC), price above VWAP (most holders in profit, chasing), EMA9 above EMA20 and price above both (uptrend) | timing: avoid entry",
+        "pts": 7.75,
         "max": 25
       },
       {
@@ -97,8 +105,8 @@
       {
         "id": "organic",
         "label": "Organic activity",
-        "status": "warn",
-        "value": "empty-SOL holder check unavailable"
+        "status": "pass",
+        "value": "avg position / unique buyers / empty-SOL ok"
       },
       {
         "id": "theme",
@@ -113,172 +121,211 @@
         "value": "no independent 30m sources"
       },
       {
-        "id": "entry",
-        "label": "Entry timing",
-        "status": "fail",
-        "value": "entry needs buzz from 2+ independent sources in 30m or chart score >= 60"
-      },
-      {
         "id": "exit_profile",
         "label": "Exit profile",
         "status": "pass",
-        "value": "standard exit: \u221212% stop, TP_HALF +40%, 15m time, 15% trail after +20%"
+        "value": "risk_shot let-winners-run: first partial 50% at +50%, stop to BE+fees, runner trails 20% from peak, exit on hesitation"
       }
     ],
-    "exit_profile": "standard",
+    "exit_profile": "risk_shot",
     "exit_plan": {
-      "profile": "standard",
-      "why": "standard exit: \u221212% stop, TP_HALF +40%, 15m time, 15% trail after +20%"
+      "profile": "risk_shot",
+      "strategy": "risk_shot",
+      "let_winners_run": true,
+      "hard_pct": -40.0,
+      "trailing_pct": -20.0,
+      "trail_arm_pct": 50.0,
+      "time_stop_min": 45,
+      "extend_time_on_new_high_min": 5,
+      "take_profit_partial": {
+        "at_gain_pct": 50,
+        "sell_fraction": 0.5
+      },
+      "runner_uncapped": true,
+      "hesitate": true,
+      "why": "risk_shot let-winners-run: first partial 50% at +50%, stop to BE+fees, runner trails 20% from peak, exit on hesitation",
+      "max_loss_usd": 4.875
     },
     "chart": {
-      "score": 50,
-      "verdict": "too_young",
-      "timing": "wait",
-      "timing_why": null,
-      "exit_hints": [],
-      "summary": "only 8 one-minute bars, chart not readable yet",
-      "bars": 8,
+      "score": 31,
+      "verdict": "unfavorable",
+      "timing": "avoid_entry",
+      "timing_why": [
+        "right under resistance"
+      ],
+      "exit_hints": [
+        "bearish reversal candle at resistance"
+      ],
+      "summary": "red engulfing candle (sellers flushed) but just under resistance (swing high / round MC), price above VWAP (most holders in profit, chasing), EMA9 above EMA20 and price above both (uptrend)",
+      "bars": 173,
       "tf": "1m",
-      "signals": []
+      "signals": [
+        "just under resistance (swing high / round MC)",
+        "price above VWAP (most holders in profit, chasing)",
+        "EMA9 above EMA20 and price above both (uptrend)",
+        "EMA9 just crossed above EMA20",
+        "red engulfing candle (sellers flushed)"
+      ]
     },
     "wicks": {
       "last": [
         {
-          "t": 1795569840,
-          "upper_ratio": 7.86,
-          "lower_ratio": 41.31,
-          "v": 6693.273398506075,
+          "t": 1795637400,
+          "upper_ratio": 4.16,
+          "lower_ratio": 5.85,
+          "v": 3336.645861930715,
+          "near_recent_high": false,
+          "near_support": false,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
+        },
+        {
+          "t": 1795637460,
+          "upper_ratio": 0.0,
+          "lower_ratio": 0.4,
+          "v": 2105.0004583770387,
+          "near_recent_high": false,
+          "near_support": false,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
+        },
+        {
+          "t": 1795637520,
+          "upper_ratio": 0.17,
+          "lower_ratio": 1.91,
+          "v": 1886.378283113262,
+          "near_recent_high": false,
+          "near_support": false,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
+        },
+        {
+          "t": 1795637580,
+          "upper_ratio": 0.99,
+          "lower_ratio": 0.32,
+          "v": 1716.2022804979601,
+          "near_recent_high": false,
+          "near_support": false,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
+        },
+        {
+          "t": 1795637640,
+          "upper_ratio": 0.36,
+          "lower_ratio": 1.58,
+          "v": 4512.337835486218,
+          "near_recent_high": false,
+          "near_support": true,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
+        },
+        {
+          "t": 1795637700,
+          "upper_ratio": 0.0,
+          "lower_ratio": 2.28,
+          "v": 11530.816514229722,
           "near_recent_high": false,
           "near_support": true,
           "upper_rejection_near_high": false,
           "lower_defense": true
         },
         {
-          "t": 1795569900,
-          "upper_ratio": 0.0,
-          "lower_ratio": 0.42,
-          "v": 6203.263881042743,
-          "near_recent_high": false,
-          "near_support": true,
-          "upper_rejection_near_high": false,
-          "lower_defense": false
-        },
-        {
-          "t": 1795569960,
-          "upper_ratio": 0.0,
-          "lower_ratio": 0.19,
-          "v": 5618.385216852485,
-          "near_recent_high": false,
-          "near_support": true,
-          "upper_rejection_near_high": false,
-          "lower_defense": false
-        },
-        {
-          "t": 1795570020,
-          "upper_ratio": 1.7,
-          "lower_ratio": 2.35,
-          "v": 6211.049835681067,
+          "t": 1795637760,
+          "upper_ratio": 1.29,
+          "lower_ratio": 0.0,
+          "v": 6275.666406381481,
           "near_recent_high": false,
           "near_support": false,
           "upper_rejection_near_high": false,
           "lower_defense": false
         },
         {
-          "t": 1795570080,
-          "upper_ratio": 1.2,
-          "lower_ratio": 0.1,
-          "v": 8914.099600587373,
+          "t": 1795637820,
+          "upper_ratio": 0.0,
+          "lower_ratio": 0.0,
+          "v": 1868.296416450391,
           "near_recent_high": false,
           "near_support": false,
           "upper_rejection_near_high": false,
           "lower_defense": false
         },
         {
-          "t": 1795570140,
-          "upper_ratio": 0.38,
-          "lower_ratio": 0.09,
-          "v": 9089.064675209269,
+          "t": 1795637880,
+          "upper_ratio": 0.17,
+          "lower_ratio": 0.0,
+          "v": 6910.198811746931,
           "near_recent_high": true,
           "near_support": false,
           "upper_rejection_near_high": false,
           "lower_defense": false
         },
         {
-          "t": 1795570200,
-          "upper_ratio": 0.6,
-          "lower_ratio": 0.27,
-          "v": 8351.973310366155,
+          "t": 1795637940,
+          "upper_ratio": 0.19,
+          "lower_ratio": 0.0,
+          "v": 3118.7176877183924,
           "near_recent_high": true,
-          "near_support": false,
-          "upper_rejection_near_high": false,
-          "lower_defense": false
-        },
-        {
-          "t": 1795570260,
-          "upper_ratio": 0.29,
-          "lower_ratio": 2.55,
-          "v": 5757.683705802599,
-          "near_recent_high": false,
           "near_support": false,
           "upper_rejection_near_high": false,
           "lower_defense": false
         }
       ],
       "upper_rejection_near_high_last5": 0,
-      "lower_defense_last5": 0,
-      "defending_low": 1.9598708332245486e-05,
-      "wick_noise": "high",
+      "lower_defense_last5": 1,
+      "defending_low": 0.0005046800046554798,
+      "wick_noise": "low",
       "wick_noise_low_volume": false,
       "size_halve": false,
       "block_upper_rejection": false,
-      "favor_lower_defense": false,
-      "read": "no strong rejection wicks in the last 5 bars; wick noise is high.",
-      "recent_high": 6.337982713661025e-05,
-      "recent_low": 1.9598708332245486e-05
+      "favor_lower_defense": true,
+      "read": "1 lower wick(s) defending support; wick noise is low.",
+      "recent_high": 0.0007972599005102554,
+      "recent_low": 0.0005046800046554798
     },
     "narrative": {
       "claimed": {
-        "name": "Perro Coin",
-        "symbol": "PERRO",
+        "name": "Lendr",
+        "symbol": "LENDR",
         "description": null,
         "telegram_call_text": [],
         "news_hooks": [],
         "brands": [],
         "hype_phrases": [],
-        "fomo_url": "https://dexscreener.com/solana/4s1epxdedd7ty1utj7frou3sasxug98os7hcptneu8wh",
+        "fomo_url": "https://dexscreener.com/solana/gkn3nwwf8prnkes7rqknqsmozhdfcadkvxgn2a63jrwc",
         "pump_url": null,
-        "dexscreener_url": "https://dexscreener.com/solana/4s1epxdedd7ty1utj7frou3sasxug98os7hcptneu8wh",
+        "dexscreener_url": "https://dexscreener.com/solana/gkn3nwwf8prnkes7rqknqsmozhdfcadkvxgn2a63jrwc",
         "websites": [
           {
             "label": "Website",
-            "url": "https://x.com/Perro_Coin/status/2125398921514205689"
+            "url": "https://lendr.ag/"
           }
         ],
         "socials": [
           {
             "type": "twitter",
-            "url": "https://x.com/Perro_Coin/status/2125398956633190574"
+            "url": "https://x.com/trylendr"
           }
         ]
       },
       "reality": {
         "website_resolves": [
           {
-            "url": "https://x.com/Perro_Coin/status/2125398921514205689",
-            "host": "x.com",
-            "ok": false,
-            "status": null,
+            "url": "https://lendr.ag/",
+            "host": "lendr.ag",
+            "ok": true,
+            "status": 200,
             "age_days": null,
-            "age_note": null,
-            "borrowed": true
+            "age_note": "rdap unavailable (HTTPError)",
+            "error": null
           }
         ],
         "domain_age": [],
-        "x_handle": "Perro_Coin",
+        "x_handle": "trylendr",
         "x_handle_resolves": {
-          "ok": false,
-          "borrowed": true,
-          "url": "https://x.com/Perro_Coin/status/2125398956633190574"
+          "ok": true,
+          "status": 200,
+          "error": null,
+          "url": "https://x.com/trylendr"
         },
         "x_posts": 0,
         "x_posts_checked": "x_social.json",
@@ -287,24 +334,20 @@
         "buzz_kinds": [],
         "dexscreener_boosts": 0,
         "paid_promotion": false,
-        "notes": [],
+        "notes": [
+          "X URL responded; existence still confirmed via x_results when available"
+        ],
         "x_authors": 0,
         "x_impressions": 0
       },
-      "flags": [
-        "listed website is a tweet (https://x.com/Perro_Coin/status/2125398921514205689)",
-        "X link is a tweet, not an official profile (https://x.com/Perro_Coin/status/2125398956633190574)"
-      ],
-      "severe": [
-        "listed website is someone else's tweet, not a project site (borrowed socials)",
-        "official X/social link is someone else's tweet, not a project account (borrowed socials)"
-      ],
-      "narrative_match": 10,
-      "severity": "hard_no",
-      "penalty": -10,
-      "hard_no": true,
-      "hard_no_reason": "listed website is someone else's tweet, not a project site (borrowed socials); official X/social link is someone else's tweet, not a project account (borrowed socials)",
-      "updated": "2026-11-25T01:32:00+00:00"
+      "flags": [],
+      "severe": [],
+      "narrative_match": 71,
+      "severity": "ok",
+      "penalty": 0,
+      "hard_no": false,
+      "hard_no_reason": null,
+      "updated": "2026-11-25T20:20:54+00:00"
     },
     "x_social": {
       "quality_posts": 0,
@@ -318,7 +361,8 @@
         "x_cas": [],
         "official": null
       }
-    }
+    },
+    "strategy": "risk_shot"
   },
   "GisWWjhwrSud4aFGSHvTMt85Ky14sY7LeBFCpfoFpump": {
     "mint": "GisWWjhwrSud4aFGSHvTMt85Ky14sY7LeBFCpfoFpump",
@@ -685,39 +729,31 @@
       }
     }
   },
-  "AGazYig7A8Co6ZapAPterBRLitdiP6AAaWiPH8jWLend": {
-    "mint": "AGazYig7A8Co6ZapAPterBRLitdiP6AAaWiPH8jWLend",
-    "symbol": "LENDR",
-    "updated": "2026-11-25T19:05:49+00:00",
-    "confidence": 71,
-    "size_usd": 9.75,
-    "verdict": "Buy LENDR at $9.75 (confidence 71/100). mint/freeze closed, sell route, LP locked; 70% buys in 5m. Cost passes cost gate.",
-    "scan_verdict": "candidate",
+  "4Di56UJzpnb7E4D7aLXFf7aLF5TrpJYv9Q3mR398pump": {
+    "mint": "4Di56UJzpnb7E4D7aLXFf7aLF5TrpJYv9Q3mR398pump",
+    "symbol": "PERRO",
+    "updated": "2026-11-25T01:32:00+00:00",
+    "confidence": 25,
+    "size_usd": 0.0,
+    "verdict": "Do not buy PERRO (confidence 25/100). Safety checks: mint/freeze closed, sell route, LP locked; empty-SOL holder check unavailable.",
+    "scan_verdict": "avoid",
     "regime": {
       "risk_off": false,
       "reason": "risk-on",
-      "sol_chg1h": 0.42
+      "sol_chg1h": -0.42
     },
     "paused": false,
-    "cost": {
-      "ok": true,
-      "rt_cost_pct": 6.538,
-      "impact_pct": 0.038,
-      "min_sensible_size": 3.64,
-      "reason": "passes cost gate",
-      "priority_fee": "n/a \u2014 Fomo pays network/priority fees itself",
-      "source": "estimated size/liquidity (no Jupiter route)"
-    },
+    "cost": null,
     "notes": [
-      "wicks +5: lower wicks defending support"
+      "narrative hard_no: -10 confidence (listed website is a tweet (https://x.com/Perro_Coin/status/2125398921514205689); X link is a tweet, not an official profile (https://x.com/Perro_Coin/status/2125398956633190574))"
     ],
     "checks": [
       {
         "id": "safety",
         "label": "Safety checks",
-        "status": "pass",
-        "value": "mint/freeze closed, sell route, LP locked",
-        "pts": 18.75,
+        "status": "warn",
+        "value": "mint/freeze closed, sell route, LP locked; empty-SOL holder check unavailable",
+        "pts": 15.75,
         "max": 18.75
       },
       {
@@ -732,24 +768,24 @@
         "id": "liquidity",
         "label": "Liquidity depth",
         "status": "warn",
-        "value": "$51,264 below $60k rule",
-        "pts": 5.06,
+        "value": "$16,199 thin",
+        "pts": 2.25,
         "max": 11.25
       },
       {
         "id": "pressure",
         "label": "Buy pressure",
-        "status": "pass",
-        "value": "70% buys in 5m",
-        "pts": 11.25,
+        "status": "warn",
+        "value": "56% buys in 5m",
+        "pts": 6.19,
         "max": 11.25
       },
       {
         "id": "chart",
         "label": "Chart steadiness",
-        "status": "pass",
-        "value": "+2.8% in 5m, steady",
-        "pts": 7.5,
+        "status": "warn",
+        "value": "no readable 1m chart (8 bars; need \u226520 and a wick read); dex 5m +64.8% not used for credit",
+        "pts": 0.0,
         "max": 7.5
       },
       {
@@ -764,16 +800,16 @@
         "id": "cost",
         "label": "Cost gate",
         "status": "warn",
-        "value": "RT 6.54%, impact 0.04% (tight)",
-        "pts": 4.5,
+        "value": "cost not quoted yet",
+        "pts": 3.0,
         "max": 7.5
       },
       {
         "id": "chart_signals",
         "label": "Chart signals (1m)",
         "status": "warn",
-        "value": "42/100 full-body red candle (flush) + lower highs + red engulfing candle (sellers flushed) but just under resistance (swing high / round MC), price above VWAP (most holders in profit, chasing), EMA9 just crossed above EMA20 | timing: avoid ",
-        "pts": 10.5,
+        "value": "50/100 only 8 one-minute bars, chart not readable yet | timing: wait (need \u226520 bars and a wick read; 0 chart-signal pts)",
+        "pts": 0,
         "max": 25
       },
       {
@@ -791,8 +827,8 @@
       {
         "id": "organic",
         "label": "Organic activity",
-        "status": "pass",
-        "value": "avg position / unique buyers / empty-SOL ok"
+        "status": "warn",
+        "value": "empty-SOL holder check unavailable"
       },
       {
         "id": "theme",
@@ -807,215 +843,172 @@
         "value": "no independent 30m sources"
       },
       {
+        "id": "entry",
+        "label": "Entry timing",
+        "status": "fail",
+        "value": "entry needs buzz from 2+ independent sources in 30m or chart score >= 60"
+      },
+      {
         "id": "exit_profile",
         "label": "Exit profile",
         "status": "pass",
-        "value": "risk_shot let-winners-run: first partial 50% at +50%, stop to BE+fees, runner trails 20% from peak, exit on hesitation"
+        "value": "standard exit: \u221212% stop, TP_HALF +40%, 15m time, 15% trail after +20%"
       }
     ],
-    "exit_profile": "risk_shot",
+    "exit_profile": "standard",
     "exit_plan": {
-      "profile": "risk_shot",
-      "strategy": "risk_shot",
-      "let_winners_run": true,
-      "hard_pct": -40.0,
-      "trailing_pct": -20.0,
-      "trail_arm_pct": 50.0,
-      "time_stop_min": 45,
-      "extend_time_on_new_high_min": 5,
-      "take_profit_partial": {
-        "at_gain_pct": 50,
-        "sell_fraction": 0.5
-      },
-      "runner_uncapped": true,
-      "hesitate": true,
-      "why": "risk_shot let-winners-run: first partial 50% at +50%, stop to BE+fees, runner trails 20% from peak, exit on hesitation",
-      "max_loss_usd": 4.875
+      "profile": "standard",
+      "why": "standard exit: \u221212% stop, TP_HALF +40%, 15m time, 15% trail after +20%"
     },
     "chart": {
-      "score": 42,
-      "verdict": "neutral",
-      "timing": "avoid_entry",
-      "timing_why": [
-        "right under resistance"
-      ],
-      "exit_hints": [
-        "lower high and EMA9 crossed under EMA20",
-        "bearish reversal candle at resistance"
-      ],
-      "summary": "full-body red candle (flush) + lower highs + red engulfing candle (sellers flushed) but just under resistance (swing high / round MC), price above VWAP (most holders in profit, chasing), EMA9 just crossed above EMA20",
-      "bars": 94,
+      "score": 50,
+      "verdict": "too_young",
+      "timing": "wait",
+      "timing_why": null,
+      "exit_hints": [],
+      "summary": "only 8 one-minute bars, chart not readable yet",
+      "bars": 8,
       "tf": "1m",
-      "signals": [
-        "just under resistance (swing high / round MC)",
-        "price above VWAP (most holders in profit, chasing)",
-        "full-body red candle (flush)",
-        "EMA9 just crossed above EMA20",
-        "lower highs",
-        "red engulfing candle (sellers flushed)",
-        "EMA9 below EMA20 and price below EMA20 (downtrend)",
-        "EMA9 just crossed below EMA20"
-      ]
+      "signals": []
     },
     "wicks": {
       "last": [
         {
-          "t": 1795632660,
-          "upper_ratio": 0.61,
-          "lower_ratio": 0.0,
-          "v": 1785.591938220122,
-          "near_recent_high": false,
-          "near_support": false,
-          "upper_rejection_near_high": false,
-          "lower_defense": false
-        },
-        {
-          "t": 1795632720,
-          "upper_ratio": 0.0,
-          "lower_ratio": 0.98,
-          "v": 872.5559924640675,
-          "near_recent_high": false,
-          "near_support": false,
-          "upper_rejection_near_high": false,
-          "lower_defense": false
-        },
-        {
-          "t": 1795632780,
-          "upper_ratio": 0.07,
-          "lower_ratio": 0.02,
-          "v": 454.19043840842465,
-          "near_recent_high": false,
-          "near_support": false,
-          "upper_rejection_near_high": false,
-          "lower_defense": false
-        },
-        {
-          "t": 1795632840,
-          "upper_ratio": 19.37,
-          "lower_ratio": 0.0,
-          "v": 645.344545829458,
-          "near_recent_high": false,
-          "near_support": false,
-          "upper_rejection_near_high": false,
-          "lower_defense": false
-        },
-        {
-          "t": 1795632900,
-          "upper_ratio": 0.0,
-          "lower_ratio": 2.17,
-          "v": 1522.496253355761,
+          "t": 1795569840,
+          "upper_ratio": 7.86,
+          "lower_ratio": 41.31,
+          "v": 6693.273398506075,
           "near_recent_high": false,
           "near_support": true,
           "upper_rejection_near_high": false,
           "lower_defense": true
         },
         {
-          "t": 1795632960,
-          "upper_ratio": 9.08,
-          "lower_ratio": 4.75,
-          "v": 3339.858211108646,
-          "near_recent_high": false,
-          "near_support": true,
-          "upper_rejection_near_high": false,
-          "lower_defense": true
-        },
-        {
-          "t": 1795633020,
-          "upper_ratio": 1.16,
-          "lower_ratio": 0.36,
-          "v": 1304.489989043678,
+          "t": 1795569900,
+          "upper_ratio": 0.0,
+          "lower_ratio": 0.42,
+          "v": 6203.263881042743,
           "near_recent_high": false,
           "near_support": true,
           "upper_rejection_near_high": false,
           "lower_defense": false
         },
         {
-          "t": 1795633080,
+          "t": 1795569960,
           "upper_ratio": 0.0,
-          "lower_ratio": 0.07,
-          "v": 1116.6997339308375,
+          "lower_ratio": 0.19,
+          "v": 5618.385216852485,
+          "near_recent_high": false,
+          "near_support": true,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
+        },
+        {
+          "t": 1795570020,
+          "upper_ratio": 1.7,
+          "lower_ratio": 2.35,
+          "v": 6211.049835681067,
           "near_recent_high": false,
           "near_support": false,
           "upper_rejection_near_high": false,
           "lower_defense": false
         },
         {
-          "t": 1795633140,
-          "upper_ratio": 0.0,
-          "lower_ratio": 0.34,
-          "v": 779.9189942808636,
+          "t": 1795570080,
+          "upper_ratio": 1.2,
+          "lower_ratio": 0.1,
+          "v": 8914.099600587373,
           "near_recent_high": false,
           "near_support": false,
           "upper_rejection_near_high": false,
           "lower_defense": false
         },
         {
-          "t": 1795633200,
-          "upper_ratio": 0.0,
+          "t": 1795570140,
+          "upper_ratio": 0.38,
           "lower_ratio": 0.09,
-          "v": 2142.837486409995,
+          "v": 9089.064675209269,
+          "near_recent_high": true,
+          "near_support": false,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
+        },
+        {
+          "t": 1795570200,
+          "upper_ratio": 0.6,
+          "lower_ratio": 0.27,
+          "v": 8351.973310366155,
+          "near_recent_high": true,
+          "near_support": false,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
+        },
+        {
+          "t": 1795570260,
+          "upper_ratio": 0.29,
+          "lower_ratio": 2.55,
+          "v": 5757.683705802599,
           "near_recent_high": false,
-          "near_support": true,
+          "near_support": false,
           "upper_rejection_near_high": false,
           "lower_defense": false
         }
       ],
       "upper_rejection_near_high_last5": 0,
-      "lower_defense_last5": 1,
-      "defending_low": 0.000466023340580319,
-      "wick_noise": "medium",
+      "lower_defense_last5": 0,
+      "defending_low": 1.9598708332245486e-05,
+      "wick_noise": "high",
       "wick_noise_low_volume": false,
       "size_halve": false,
       "block_upper_rejection": false,
-      "favor_lower_defense": true,
-      "read": "1 lower wick(s) defending support; wick noise is medium.",
-      "recent_high": 0.0006165188785011495,
-      "recent_low": 0.000466023340580319
+      "favor_lower_defense": false,
+      "read": "no strong rejection wicks in the last 5 bars; wick noise is high.",
+      "recent_high": 6.337982713661025e-05,
+      "recent_low": 1.9598708332245486e-05
     },
     "narrative": {
       "claimed": {
-        "name": "Lendr",
-        "symbol": "LENDR",
+        "name": "Perro Coin",
+        "symbol": "PERRO",
         "description": null,
         "telegram_call_text": [],
         "news_hooks": [],
         "brands": [],
         "hype_phrases": [],
-        "fomo_url": "https://dexscreener.com/solana/gkn3nwwf8prnkes7rqknqsmozhdfcadkvxgn2a63jrwc",
+        "fomo_url": "https://dexscreener.com/solana/4s1epxdedd7ty1utj7frou3sasxug98os7hcptneu8wh",
         "pump_url": null,
-        "dexscreener_url": "https://dexscreener.com/solana/gkn3nwwf8prnkes7rqknqsmozhdfcadkvxgn2a63jrwc",
+        "dexscreener_url": "https://dexscreener.com/solana/4s1epxdedd7ty1utj7frou3sasxug98os7hcptneu8wh",
         "websites": [
           {
             "label": "Website",
-            "url": "https://lendr.ag/"
+            "url": "https://x.com/Perro_Coin/status/2125398921514205689"
           }
         ],
         "socials": [
           {
             "type": "twitter",
-            "url": "https://x.com/trylendr"
+            "url": "https://x.com/Perro_Coin/status/2125398956633190574"
           }
         ]
       },
       "reality": {
         "website_resolves": [
           {
-            "url": "https://lendr.ag/",
-            "host": "lendr.ag",
-            "ok": true,
-            "status": 200,
+            "url": "https://x.com/Perro_Coin/status/2125398921514205689",
+            "host": "x.com",
+            "ok": false,
+            "status": null,
             "age_days": null,
-            "age_note": "rdap unavailable (HTTPError)",
-            "error": null
+            "age_note": null,
+            "borrowed": true
           }
         ],
         "domain_age": [],
-        "x_handle": "trylendr",
+        "x_handle": "Perro_Coin",
         "x_handle_resolves": {
-          "ok": true,
-          "status": 200,
-          "error": null,
-          "url": "https://x.com/trylendr"
+          "ok": false,
+          "borrowed": true,
+          "url": "https://x.com/Perro_Coin/status/2125398956633190574"
         },
         "x_posts": 0,
         "x_posts_checked": "x_social.json",
@@ -1024,20 +1017,24 @@
         "buzz_kinds": [],
         "dexscreener_boosts": 0,
         "paid_promotion": false,
-        "notes": [
-          "X URL responded; existence still confirmed via x_results when available"
-        ],
+        "notes": [],
         "x_authors": 0,
         "x_impressions": 0
       },
-      "flags": [],
-      "severe": [],
-      "narrative_match": 71,
-      "severity": "ok",
-      "penalty": 0,
-      "hard_no": false,
-      "hard_no_reason": null,
-      "updated": "2026-11-25T19:02:34+00:00"
+      "flags": [
+        "listed website is a tweet (https://x.com/Perro_Coin/status/2125398921514205689)",
+        "X link is a tweet, not an official profile (https://x.com/Perro_Coin/status/2125398956633190574)"
+      ],
+      "severe": [
+        "listed website is someone else's tweet, not a project site (borrowed socials)",
+        "official X/social link is someone else's tweet, not a project account (borrowed socials)"
+      ],
+      "narrative_match": 10,
+      "severity": "hard_no",
+      "penalty": -10,
+      "hard_no": true,
+      "hard_no_reason": "listed website is someone else's tweet, not a project site (borrowed socials); official X/social link is someone else's tweet, not a project account (borrowed socials)",
+      "updated": "2026-11-25T01:32:00+00:00"
     },
     "x_social": {
       "quality_posts": 0,
@@ -1051,8 +1048,7 @@
         "x_cas": [],
         "official": null
       }
-    },
-    "strategy": "risk_shot"
+    }
   },
   "3Tg6YnNrfPdFfsY14MaNsDMWLseAyrUDS3myJtbaJN6f": {
     "mint": "3Tg6YnNrfPdFfsY14MaNsDMWLseAyrUDS3myJtbaJN6f",
