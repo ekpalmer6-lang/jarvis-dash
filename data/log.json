@@ -1,2034 +1,5 @@
 [
   {
-    "t": "2026-11-25T21:21:36+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:21:37+00:00",
-    "agent": "Risk",
-    "level": "info",
-    "msg": "Do not buy PI (confidence 25/100). Safety checks: mint/freeze closed, sell route, LP locked; empty-SOL holder check unavailable.",
-    "mint": "HHgUrL97cBEK6V6t42i5qomgFqjuL3xd1AHaZi21pump",
-    "symbol": "PI",
-    "confidence": 25,
-    "size_usd": 0.0,
-    "checklist": {
-      "mint": "HHgUrL97cBEK6V6t42i5qomgFqjuL3xd1AHaZi21pump",
-      "symbol": "PI",
-      "updated": "2026-11-25T21:21:37+00:00",
-      "confidence": 25,
-      "size_usd": 0.0,
-      "verdict": "Do not buy PI (confidence 25/100). Safety checks: mint/freeze closed, sell route, LP locked; empty-SOL holder check unavailable.",
-      "scan_verdict": "candidate",
-      "regime": {
-        "risk_off": false,
-        "reason": "risk-on",
-        "sol_chg1h": -0.02
-      },
-      "paused": false,
-      "cost": null,
-      "notes": [
-        "narrative caution: -10 confidence (no website listed on DexScreener; no X handle listed)"
-      ],
-      "checks": [
-        {
-          "id": "safety",
-          "label": "Safety checks",
-          "status": "warn",
-          "value": "mint/freeze closed, sell route, LP locked; empty-SOL holder check unavailable",
-          "pts": 15.75,
-          "max": 18.75
-        },
-        {
-          "id": "cluster",
-          "label": "Cluster / sniper hold",
-          "status": "warn",
-          "value": "launch block not measured",
-          "pts": 4.5,
-          "max": 11.25
-        },
-        {
-          "id": "liquidity",
-          "label": "Liquidity depth",
-          "status": "warn",
-          "value": "$11,103 thin",
-          "pts": 2.25,
-          "max": 11.25
-        },
-        {
-          "id": "pressure",
-          "label": "Buy pressure",
-          "status": "warn",
-          "value": "54% buys in 5m",
-          "pts": 6.19,
-          "max": 11.25
-        },
-        {
-          "id": "chart",
-          "label": "Chart steadiness",
-          "status": "warn",
-          "value": "no readable 1m chart (5 bars; need \u226520 and a wick read); dex 5m -8.0% not used for credit",
-          "pts": 0.0,
-          "max": 7.5
-        },
-        {
-          "id": "caller",
-          "label": "Caller quality / first-call",
-          "status": "warn",
-          "value": "no caller / first-call data",
-          "pts": 3.75,
-          "max": 7.5
-        },
-        {
-          "id": "cost",
-          "label": "Cost gate",
-          "status": "warn",
-          "value": "cost not quoted yet",
-          "pts": 3.0,
-          "max": 7.5
-        },
-        {
-          "id": "chart_signals",
-          "label": "Chart signals (1m)",
-          "status": "warn",
-          "value": "50/100 only 5 one-minute bars, chart not readable yet | timing: wait (need \u226520 bars and a wick read; 0 chart-signal pts)",
-          "pts": 0,
-          "max": 25
-        },
-        {
-          "id": "pause",
-          "label": "Trading pause",
-          "status": "pass",
-          "value": "not paused"
-        },
-        {
-          "id": "regime",
-          "label": "Market regime",
-          "status": "pass",
-          "value": "risk-on"
-        },
-        {
-          "id": "organic",
-          "label": "Organic activity",
-          "status": "warn",
-          "value": "empty-SOL holder check unavailable"
-        },
-        {
-          "id": "theme",
-          "label": "Theme leader",
-          "status": "pass",
-          "value": "only mint or cluster leader"
-        },
-        {
-          "id": "buzz",
-          "label": "Buzz sources",
-          "status": "warn",
-          "value": "no independent 30m sources"
-        },
-        {
-          "id": "entry",
-          "label": "Entry timing",
-          "status": "fail",
-          "value": "entry needs buzz from 2+ independent sources in 30m or chart score >= 60"
-        },
-        {
-          "id": "exit_profile",
-          "label": "Exit profile",
-          "status": "pass",
-          "value": "standard exit: \u221212% stop, TP_HALF +40%, 15m time, 15% trail after +20%"
-        }
-      ],
-      "exit_profile": "standard",
-      "exit_plan": {
-        "profile": "standard",
-        "why": "standard exit: \u221212% stop, TP_HALF +40%, 15m time, 15% trail after +20%"
-      },
-      "chart": {
-        "score": 50,
-        "verdict": "too_young",
-        "timing": "wait",
-        "timing_why": null,
-        "exit_hints": [],
-        "summary": "only 5 one-minute bars, chart not readable yet",
-        "bars": 5,
-        "tf": "1m",
-        "signals": []
-      },
-      "wicks": {
-        "last": [
-          {
-            "t": 1795641360,
-            "upper_ratio": 0.06,
-            "lower_ratio": 0.77,
-            "v": 13189.047842837384,
-            "near_recent_high": false,
-            "near_support": true,
-            "upper_rejection_near_high": false,
-            "lower_defense": false
-          },
-          {
-            "t": 1795641420,
-            "upper_ratio": 0.47,
-            "lower_ratio": 0.12,
-            "v": 36050.29761554565,
-            "near_recent_high": true,
-            "near_support": true,
-            "upper_rejection_near_high": false,
-            "lower_defense": false
-          },
-          {
-            "t": 1795641480,
-            "upper_ratio": 0.18,
-            "lower_ratio": 0.16,
-            "v": 20179.284780444148,
-            "near_recent_high": false,
-            "near_support": false,
-            "upper_rejection_near_high": false,
-            "lower_defense": false
-          },
-          {
-            "t": 1795641540,
-            "upper_ratio": 0.76,
-            "lower_ratio": 1.16,
-            "v": 12775.477882990888,
-            "near_recent_high": false,
-            "near_support": true,
-            "upper_rejection_near_high": false,
-            "lower_defense": false
-          },
-          {
-            "t": 1795641600,
-            "upper_ratio": 0.66,
-            "lower_ratio": 0.71,
-            "v": 9524.203783614423,
-            "near_recent_high": false,
-            "near_support": true,
-            "upper_rejection_near_high": false,
-            "lower_defense": false
-          }
-        ],
-        "upper_rejection_near_high_last5": 0,
-        "lower_defense_last5": 0,
-        "defending_low": null,
-        "wick_noise": "low",
-        "wick_noise_low_volume": false,
-        "size_halve": false,
-        "block_upper_rejection": false,
-        "favor_lower_defense": false,
-        "read": "no strong rejection wicks in the last 5 bars; wick noise is low.",
-        "recent_high": 5.3536749734737106e-05,
-        "recent_low": 1.322135314461091e-05
-      },
-      "narrative": {
-        "claimed": {
-          "name": "Pigeon Intelligence",
-          "symbol": "PI",
-          "description": null,
-          "telegram_call_text": [],
-          "news_hooks": [],
-          "brands": [],
-          "hype_phrases": [],
-          "fomo_url": "https://dexscreener.com/solana/bfconfmhkhkqvgv3xbbk9judc7ekja91lhrmgd34xfd1",
-          "pump_url": null,
-          "dexscreener_url": "https://dexscreener.com/solana/bfconfmhkhkqvgv3xbbk9judc7ekja91lhrmgd34xfd1",
-          "websites": [],
-          "socials": []
-        },
-        "reality": {
-          "website_resolves": [],
-          "domain_age": [],
-          "x_handle": null,
-          "x_handle_resolves": null,
-          "x_posts": 0,
-          "x_posts_checked": "x_social.json",
-          "telegram_mentions": 0,
-          "reddit_mentions": 0,
-          "buzz_kinds": [],
-          "dexscreener_boosts": 0,
-          "paid_promotion": false,
-          "notes": [],
-          "x_authors": 0,
-          "x_impressions": 0
-        },
-        "flags": [
-          "no website listed on DexScreener",
-          "no X handle listed"
-        ],
-        "severe": [],
-        "narrative_match": 51,
-        "severity": "caution",
-        "penalty": -10,
-        "hard_no": false,
-        "hard_no_reason": null,
-        "updated": "2026-11-25T21:21:37+00:00"
-      },
-      "x_social": {
-        "quality_posts": 0,
-        "authors": 0,
-        "impressions": 0,
-        "buzz_ok": false,
-        "trend": null,
-        "copycat": {
-          "copycat": false,
-          "reason": null,
-          "x_cas": [],
-          "official": null
-        }
-      }
-    }
-  },
-  {
-    "t": "2026-11-25T21:21:38+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:21:39+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:21:41+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:21:42+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:21:44+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:21:45+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:21:47+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:21:48+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:21:50+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:21:51+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:21:53+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:21:54+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:21:56+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:21:57+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:21:59+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:22:00+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:22:02+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:22:03+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:22:05+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:22:06+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:22:08+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:22:09+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:22:11+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:22:12+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:22:14+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:22:15+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:22:17+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:22:18+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:22:20+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:22:21+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:22:23+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:22:24+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:22:26+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:22:27+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:22:29+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:22:30+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:22:32+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:22:33+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:22:35+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:22:36+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:22:38+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:22:39+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:22:41+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:22:42+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:22:44+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:22:45+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:22:47+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:22:48+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:22:50+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:22:51+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:22:53+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:22:54+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:22:56+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:22:57+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:22:59+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:23:00+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:23:02+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:23:03+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:23:05+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:23:06+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:23:08+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:23:09+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:23:11+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:23:12+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:23:14+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:23:15+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:23:17+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:23:18+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:23:20+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:23:21+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:23:23+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:23:24+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:23:26+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:23:27+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:23:29+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:23:30+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:23:32+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:23:33+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:23:35+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:23:36+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:23:38+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:23:39+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:23:41+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:23:42+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:23:44+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:23:45+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:23:47+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:23:48+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:23:50+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:23:51+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:23:53+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:23:54+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:23:56+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:23:57+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:23:59+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:24:00+00:00",
-    "agent": "Risk",
-    "level": "info",
-    "msg": "styles: 0 scalp(s); risk shot BASKET",
-    "floor_usd": 9.75
-  },
-  {
-    "t": "2026-11-25T21:24:00+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:24:00+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "buy-ready BASKET: size $9.75, confidence 69, exit risk_shot",
-    "mint": "3Tg6YnNrfPdFfsY14MaNsDMWLseAyrUDS3myJtbaJN6f",
-    "symbol": "BASKET",
-    "size_usd": 9.75,
-    "confidence": 69,
-    "exit_profile": "risk_shot"
-  },
-  {
-    "t": "2026-11-25T21:24:01+00:00",
-    "agent": "Scanner",
-    "level": "warn",
-    "msg": "live buy blocked BASKET: chart timing avoid_entry (right under resistance)",
-    "mint": "3Tg6YnNrfPdFfsY14MaNsDMWLseAyrUDS3myJtbaJN6f",
-    "symbol": "BASKET",
-    "strategy": "risk_shot",
-    "confidence": 67
-  },
-  {
-    "t": "2026-11-25T21:24:02+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:24:02+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 started"
-  },
-  {
-    "t": "2026-11-25T21:24:03+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:24:05+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:24:06+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:24:08+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] risk_shot: skip 3Tg6Yn cash (need $9.75, have $7.33)"
-  },
-  {
-    "t": "2026-11-25T21:24:08+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:24:09+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:24:11+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:24:12+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:24:14+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:24:15+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:24:17+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:24:18+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:24:20+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:24:21+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:24:23+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:24:24+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:24:26+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:24:27+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:24:28+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 done in 25625ms: 493 mints, 232 cheap rows, 200 moving"
-  },
-  {
-    "t": "2026-11-25T21:24:29+00:00",
-    "agent": "Risk",
-    "level": "warn",
-    "msg": "snipers still hold 14.65% of supply",
-    "mint": "HvPr3nVaAiY3Mi4MfAbQCxtbhvF5RbF9StvDJLdCpump",
-    "symbol": "TRUMPACC",
-    "still_holding": 14.65,
-    "sniper_wallets": 0
-  },
-  {
-    "t": "2026-11-25T21:24:29+00:00",
-    "agent": "Risk",
-    "level": "warn",
-    "msg": "launch wallets still hold 14.65% of supply",
-    "mint": "HvPr3nVaAiY3Mi4MfAbQCxtbhvF5RbF9StvDJLdCpump",
-    "symbol": "TRUMPACC",
-    "launch_wallets_still_holding_pct": 14.65
-  },
-  {
-    "t": "2026-11-25T21:24:29+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:24:29+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "SMART 5m flow pressure 0.972 buyers 4 large-net $0 (0 large selling)",
-    "mint": "B96YksbQwCdDKjHu6DWrXJ4YNLKVTiNo7Sx8PZKW2yFf"
-  },
-  {
-    "t": "2026-11-25T21:24:30+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "SOL 5m flow pressure 1.0 buyers 3 large-net $299.93 (0 large selling)",
-    "mint": "G54fy2sq7Uip4BbAcysJCLkXFS9XG8n84DT9dTJ7pump"
-  },
-  {
-    "t": "2026-11-25T21:24:30+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "FUSS 5m flow pressure 0.0 buyers 0 large-net $-4117.04 (1 large selling)",
-    "mint": "E4F6ZnJGkMQ3WGjpokcyrWsfAyNPAL9pJjpi5BCkpump"
-  },
-  {
-    "t": "2026-11-25T21:24:30+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:24:31+00:00",
-    "agent": "Wallet Watch",
-    "level": "info",
-    "msg": "SAYLAR 5m flow pressure 0.708 buyers 58 large-net $-9.17 (1 large selling)",
-    "mint": "HRJCkCjkS7nJL1fGwfUZbfDAV2LTM5H5vVnMuw3EVZoF"
-  },
-  {
-    "t": "2026-11-25T21:24:32+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:24:33+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:24:35+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:24:36+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:24:38+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:24:38+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] risk_shot: skip 3Tg6Yn cash (need $9.75, have $7.33)"
-  },
-  {
-    "t": "2026-11-25T21:24:39+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:24:41+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:24:42+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:24:44+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:24:45+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:24:47+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:24:48+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:24:50+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:24:51+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:24:53+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:24:54+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:24:56+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:24:57+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:24:59+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:25:00+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:25:02+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:25:03+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:25:05+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:25:06+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:25:08+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:25:08+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] risk_shot: skip 3Tg6Yn cash (need $9.75, have $7.33)"
-  },
-  {
-    "t": "2026-11-25T21:25:09+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:25:11+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:25:12+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:25:14+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:25:15+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:25:17+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:25:18+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:25:20+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:25:21+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:25:23+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:30:37+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:30:37+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] risk_shot: skip 3Tg6Yn cash (need $9.75, have $7.33)"
-  },
-  {
-    "t": "2026-11-25T21:30:38+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:30:39+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:30:41+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:30:42+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:30:44+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:30:45+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:30:47+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:30:48+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:30:50+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:30:51+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:30:53+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:30:54+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:30:56+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:30:57+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:30:59+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:31:00+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:31:02+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:31:03+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:31:05+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:31:06+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:31:08+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] risk_shot: skip 3Tg6Yn cash (need $9.75, have $7.33)"
-  },
-  {
-    "t": "2026-11-25T21:31:08+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:31:09+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:31:11+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:31:12+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:31:14+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:31:15+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:31:17+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:31:18+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:31:20+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:31:21+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:31:23+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:31:24+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:31:26+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:31:27+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:31:29+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:31:30+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:31:32+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:31:33+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:31:35+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:31:36+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:31:38+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:31:38+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] risk_shot: skip 3Tg6Yn cash (need $9.75, have $7.33)"
-  },
-  {
-    "t": "2026-11-25T21:31:39+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:31:41+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:31:42+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:31:44+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:31:45+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:31:47+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:31:48+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:31:50+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:31:51+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:31:53+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:31:54+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:31:56+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:31:57+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:31:59+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:32:00+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:32:01+00:00",
-    "agent": "Risk",
-    "level": "warn",
-    "msg": "RUG PI: liquidity dropped 33% in 5m ($10,063 \u2192 $6,719)",
-    "mint": "HHgUrL97cBEK6V6t42i5qomgFqjuL3xd1AHaZi21pump",
-    "symbol": "PI",
-    "reason": "RUG"
-  },
-  {
-    "t": "2026-11-25T21:32:02+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:32:03+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:32:05+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:32:06+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:32:08+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:32:08+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] risk_shot: skip 3Tg6Yn cash (need $9.75, have $7.33)"
-  },
-  {
-    "t": "2026-11-25T21:32:09+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:32:11+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:32:12+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:32:14+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:32:15+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:32:17+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:32:18+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:32:20+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:32:21+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:32:21+00:00",
-    "agent": "Risk",
-    "level": "warn",
-    "msg": "RUG PI: liquidity dropped 33% in 5m ($10,063 \u2192 $6,719)",
-    "mint": "HHgUrL97cBEK6V6t42i5qomgFqjuL3xd1AHaZi21pump",
-    "symbol": "PI",
-    "reason": "RUG"
-  },
-  {
-    "t": "2026-11-25T21:32:23+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:32:24+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:32:26+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:32:27+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:32:29+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:32:30+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:32:32+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:32:33+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:32:35+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:32:36+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:32:38+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:32:38+00:00",
-    "agent": "Paper",
-    "level": "info",
-    "msg": "[PAPER-LOOP] risk_shot: skip 3Tg6Yn cash (need $9.75, have $7.33)"
-  },
-  {
-    "t": "2026-11-25T21:32:39+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:32:41+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:32:42+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:32:44+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:32:45+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:32:47+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:32:48+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:32:50+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:32:51+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:32:53+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:32:54+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:32:56+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:32:57+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:32:59+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:33:00+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:33:01+00:00",
-    "agent": "Scanner",
-    "level": "info",
-    "msg": "tier 1 started"
-  },
-  {
-    "t": "2026-11-25T21:33:01+00:00",
-    "agent": "Hype Meter",
-    "level": "info",
-    "msg": "feed refresh started"
-  },
-  {
-    "t": "2026-11-25T21:33:02+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:33:03+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:33:05+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:33:06+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:33:08+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:33:09+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:33:11+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:33:12+00:00",
-    "agent": "Hype Meter",
-    "level": "info",
-    "msg": "telegram: 8/8 channels, 112 mint mentions"
-  },
-  {
-    "t": "2026-11-25T21:33:12+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:33:14+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:33:15+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:33:17+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:33:18+00:00",
-    "agent": "Hype Meter",
-    "level": "warn",
-    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/CryptoMoonShots/.rss; backing off 90s"
-  },
-  {
-    "t": "2026-11-25T21:33:18+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:33:20+00:00",
-    "agent": "Paper",
-    "level": "error",
-    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
-  },
-  {
-    "t": "2026-11-25T21:33:21+00:00",
-    "agent": "Hype Meter",
-    "level": "warn",
-    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/SolanaMemeCoins/new/.rss; backing off 90s"
-  },
-  {
     "t": "2026-11-25T21:33:21+00:00",
     "agent": "Paper",
     "level": "error",
@@ -15362,6 +13333,1781 @@
   },
   {
     "t": "2026-11-25T22:24:01+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:24:02+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:24:04+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:24:05+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:24:07+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:24:08+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:24:10+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:24:11+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:24:13+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:24:14+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:24:16+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:24:17+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:24:19+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:24:20+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:24:22+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:24:23+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:24:25+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:24:26+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:24:28+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:24:29+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:24:31+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:24:32+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:24:33+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 started"
+  },
+  {
+    "t": "2026-11-25T22:24:33+00:00",
+    "agent": "Hype Meter",
+    "level": "info",
+    "msg": "feed refresh started"
+  },
+  {
+    "t": "2026-11-25T22:24:34+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:24:35+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:24:37+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:24:38+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:24:40+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:24:41+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:24:43+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:24:44+00:00",
+    "agent": "Hype Meter",
+    "level": "info",
+    "msg": "telegram: 8/8 channels, 113 mint mentions"
+  },
+  {
+    "t": "2026-11-25T22:24:44+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:24:46+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:24:47+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:24:49+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:24:50+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/CryptoMoonShots/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-25T22:24:50+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:24:52+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:24:53+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/SolanaMemeCoins/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-25T22:24:53+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:24:55+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:24:56+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 done in 22980ms: 411 mints, 157 cheap rows, 107 moving"
+  },
+  {
+    "t": "2026-11-25T22:24:56+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/solana/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-25T22:24:56+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:24:58+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:24:59+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:25:01+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/memecoins/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-25T22:25:01+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:25:02+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:25:04+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:25:05+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "MYCHE 5m flow pressure 0.524 buyers 36 large-net $80.33 (2 large selling)",
+    "mint": "GNmNQdHaSCVSF6xupwy4DS1Voxgv1g5FALbr6NoWpump"
+  },
+  {
+    "t": "2026-11-25T22:25:05+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:25:06+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "CJ 5m flow pressure 0.303 buyers 17 large-net $-795.81 (3 large selling)",
+    "mint": "5AE264Tbd2rsDSGebx1JXZ2LhDGtXYviQCnU6QX2pump"
+  },
+  {
+    "t": "2026-11-25T22:25:30+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:25:30+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/CryptoCurrency/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-25T22:25:31+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "TURKEY 5m flow pressure 0.526 buyers 93 large-net $279.4 (9 large selling)",
+    "mint": "FE7zN2fJJppwrU71mQfuXmjgKmcGfVuCpMYrhwAhpump"
+  },
+  {
+    "t": "2026-11-25T22:25:31+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "SAGEMAN 5m flow pressure 0.456 buyers 104 large-net $-313.91 (6 large selling)",
+    "mint": "4VYg6PKqqb4hi9c49d7YD78217ehHxZpaXwGTD2Gpump"
+  },
+  {
+    "t": "2026-11-25T22:25:31+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "MONEY 5m flow pressure 0.381 buyers 247 large-net $-17375.25 (4 large selling)",
+    "mint": "6sA2MQ16pug6gUo78UXBiJjqWWpwejRKk6s4BNdEpump"
+  },
+  {
+    "t": "2026-11-25T22:25:31+00:00",
+    "agent": "Risk",
+    "level": "warn",
+    "msg": "too bundled: 38.78% held by linked wallets",
+    "mint": "6sA2MQ16pug6gUo78UXBiJjqWWpwejRKk6s4BNdEpump",
+    "symbol": "MONEY",
+    "reason": "too bundled: 38.78% held by linked wallets",
+    "clustered_pct": 38.78,
+    "cluster_count": 2
+  },
+  {
+    "t": "2026-11-25T22:25:31+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "LENDR 5m flow pressure 0.504 buyers 21 large-net $-179.09 (4 large selling)",
+    "mint": "AGazYig7A8Co6ZapAPterBRLitdiP6AAaWiPH8jWLend"
+  },
+  {
+    "t": "2026-11-25T22:25:32+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "Pnut 5m flow pressure 0.507 buyers 123 large-net $-217.1 (6 large selling)",
+    "mint": "9bgy4dVrPqa7HozGvBRV5Qy1ccbDdYHHMyzKrJjqpump"
+  },
+  {
+    "t": "2026-11-25T22:25:32+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:25:33+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:25:35+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:25:36+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:25:38+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:25:38+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/pumpfun/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-25T22:25:39+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:25:41+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:25:42+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/SatoshiStreetBets/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-25T22:25:42+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: public RSS/Atom also failed or was rate-limited from this machine; no workaround used. The only legitimate alternative is a Reddit OAuth API app on the user's own Reddit account."
+  },
+  {
+    "t": "2026-11-25T22:25:42+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "x: no live X API in feeds.py; optional out/x_raw.jsonl not present"
+  },
+  {
+    "t": "2026-11-25T22:25:42+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:25:44+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:25:45+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:25:47+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:25:48+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "$XMAS 5m flow: 6 buys / 4 sells, pressure 0.625, 5 unique buyers, large-wallet net $0",
+    "mint": "7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump"
+  },
+  {
+    "t": "2026-11-25T22:25:48+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:25:50+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:25:50+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "ELLIE 5m flow: 0 buys / 0 sells, pressure None, 0 unique buyers, large-wallet net $0",
+    "mint": "7pL98QbnrMZCe5FEKajSdTTgLn6Thf5CFaozLkayBAGS"
+  },
+  {
+    "t": "2026-11-25T22:25:51+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:25:52+00:00",
+    "agent": "Risk",
+    "level": "info",
+    "msg": "too bundled: 14.6% held by linked wallets",
+    "mint": "3gmFG4sFDJErDV8pacFrL2uUPXeGJTYLjfRy4hFypump",
+    "symbol": "NORFEATH",
+    "reason": "too bundled: 14.6% held by linked wallets",
+    "clustered_pct": 14.6,
+    "cluster_count": 1
+  },
+  {
+    "t": "2026-11-25T22:25:53+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:25:54+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:25:55+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "iNu 5m flow: 0 buys / 0 sells, pressure None, 0 unique buyers, large-wallet net $0",
+    "mint": "ymZJTsB2cTgUAR4awaHkASjfCk65wBBSDBEYtpRpump"
+  },
+  {
+    "t": "2026-11-25T22:25:55+00:00",
+    "agent": "Hype Meter",
+    "level": "info",
+    "msg": "watchlist written: 82 mints, 0 under 30s, 0 coordinated, 71 early-vs-trending, 3 with flow"
+  },
+  {
+    "t": "2026-11-25T22:25:56+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:25:57+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:25:59+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:26:00+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:26:02+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:26:03+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:26:05+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:26:06+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:26:08+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:26:09+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:26:11+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:26:12+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:26:14+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:26:15+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:29:41+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:29:41+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:29:43+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:29:44+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:29:46+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:29:47+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:29:49+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:29:50+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:29:52+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:29:53+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:29:55+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:29:56+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:29:58+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:29:59+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:30:01+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:30:02+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:30:04+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:30:05+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:30:07+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:30:08+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:30:10+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:30:11+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:30:13+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:30:14+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:30:16+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:30:17+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:30:19+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:30:20+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:30:22+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:30:23+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:30:25+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:30:26+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:30:28+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:30:29+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:30:31+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:30:32+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:30:34+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:30:35+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:30:37+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:30:38+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:30:40+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:30:41+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:30:43+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:30:44+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:30:46+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:30:47+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:30:49+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:30:50+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:30:52+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:30:53+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:30:55+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:30:56+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:30:58+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:30:59+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:31:01+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:31:02+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:31:04+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:31:05+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:31:07+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:31:08+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:31:10+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:31:11+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:31:13+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:31:14+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:31:16+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 started"
+  },
+  {
+    "t": "2026-11-25T22:31:16+00:00",
+    "agent": "Hype Meter",
+    "level": "info",
+    "msg": "feed refresh started"
+  },
+  {
+    "t": "2026-11-25T22:31:16+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:31:17+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:31:19+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:31:20+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:31:22+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:31:23+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:31:25+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:31:26+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:31:28+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:31:29+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:31:31+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:31:32+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:31:34+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:31:35+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:31:37+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:31:38+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "telegram @minibangcall failed: TimeoutError: The read operation timed out"
+  },
+  {
+    "t": "2026-11-25T22:31:38+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:31:40+00:00",
+    "agent": "Scanner",
+    "level": "info",
+    "msg": "tier 1 done in 24141ms: 420 mints, 145 cheap rows, 113 moving"
+  },
+  {
+    "t": "2026-11-25T22:31:40+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:31:41+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:31:43+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:31:44+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:31:46+00:00",
+    "agent": "Hype Meter",
+    "level": "info",
+    "msg": "telegram: 7/8 channels, 100 mint mentions"
+  },
+  {
+    "t": "2026-11-25T22:31:46+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:31:47+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:31:49+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:31:50+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:31:51+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "Doomer 5m flow pressure 0.662 buyers 8 large-net $0 (0 large selling)",
+    "mint": "6XJKo4werdSAZCbTHveDnycZ7USJUNqNWsPze7aYpump"
+  },
+  {
+    "t": "2026-11-25T22:31:51+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "MYCHE 5m flow pressure 1.0 buyers 1 large-net $0 (0 large selling)",
+    "mint": "GNmNQdHaSCVSF6xupwy4DS1Voxgv1g5FALbr6NoWpump"
+  },
+  {
+    "t": "2026-11-25T22:31:51+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/CryptoMoonShots/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-25T22:31:52+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "memepad 5m flow pressure 1.0 buyers 1 large-net $0 (0 large selling)",
+    "mint": "F2L8iEZ8QdCMAMy5MZUVKrVFBdqbnUmZgqAdhkEwpump"
+  },
+  {
+    "t": "2026-11-25T22:31:52+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:31:53+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "BLIND 5m flow pressure 0.648 buyers 23 large-net $1.5 (0 large selling)",
+    "mint": "4ebNSy8WG45Dpa5Bp3hasFdDTNmcVo6aQp8LPACPpump"
+  },
+  {
+    "t": "2026-11-25T22:31:53+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:31:54+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "Butternald 5m flow pressure 0.37 buyers 85 large-net $-553.5 (2 large selling)",
+    "mint": "9w6QTJczaw1aP5GLry3wRJoFjkzs6DRSB56VwVCdpump"
+  },
+  {
+    "t": "2026-11-25T22:31:55+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/SolanaMemeCoins/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-25T22:31:55+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:31:56+00:00",
+    "agent": "Risk",
+    "level": "info",
+    "msg": "too bundled: 13.15% held by linked wallets",
+    "mint": "3gmFG4sFDJErDV8pacFrL2uUPXeGJTYLjfRy4hFypump",
+    "symbol": "NORFEATH",
+    "reason": "too bundled: 13.15% held by linked wallets",
+    "clustered_pct": 13.15,
+    "cluster_count": 1
+  },
+  {
+    "t": "2026-11-25T22:31:56+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:31:58+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/solana/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-25T22:31:58+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:31:59+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:32:01+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/memecoins/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-25T22:32:01+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:32:02+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:32:04+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:32:05+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:32:06+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/CryptoCurrency/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-25T22:32:07+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:32:08+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:32:09+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/pumpfun/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-25T22:32:10+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:32:11+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:32:12+00:00",
+    "agent": "Risk",
+    "level": "warn",
+    "msg": "risk-off: risk-off: new-launch 5m vol $178,491 vs prior $359,089 (down 50%)",
+    "sol_chg1h": -0.31,
+    "launch_volume": {
+      "current": 178491.0,
+      "previous": 359089.0,
+      "drop_pct": 50.3,
+      "current_n": 141,
+      "previous_n": 153,
+      "reason": "new-launch 5m vol $178,491 vs prior $359,089 (down 50%)"
+    }
+  },
+  {
+    "t": "2026-11-25T22:32:12+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: HTTP 429 on https://www.reddit.com/r/SatoshiStreetBets/new/.rss; backing off 90s"
+  },
+  {
+    "t": "2026-11-25T22:32:12+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "reddit: public RSS/Atom also failed or was rate-limited from this machine; no workaround used. The only legitimate alternative is a Reddit OAuth API app on the user's own Reddit account."
+  },
+  {
+    "t": "2026-11-25T22:32:12+00:00",
+    "agent": "Hype Meter",
+    "level": "warn",
+    "msg": "x: no live X API in feeds.py; optional out/x_raw.jsonl not present"
+  },
+  {
+    "t": "2026-11-25T22:32:13+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:32:14+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:32:16+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:32:17+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:32:19+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:32:19+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "$XMAS 5m flow: 0 buys / 1 sells, pressure 0.0, 0 unique buyers, large-wallet net $0",
+    "mint": "7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump"
+  },
+  {
+    "t": "2026-11-25T22:32:20+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:32:22+00:00",
+    "agent": "Wallet Watch",
+    "level": "info",
+    "msg": "ELLIE 5m flow: 0 buys / 0 sells, pressure None, 0 unique buyers, large-wallet net $0",
+    "mint": "7pL98QbnrMZCe5FEKajSdTTgLn6Thf5CFaozLkayBAGS"
+  },
+  {
+    "t": "2026-11-25T22:32:22+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:32:23+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:32:25+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:32:26+00:00",
+    "agent": "Hype Meter",
+    "level": "info",
+    "msg": "watchlist written: 73 mints, 0 under 30s, 0 coordinated, 67 early-vs-trending, 2 with flow"
+  },
+  {
+    "t": "2026-11-25T22:32:26+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:32:28+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:32:29+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:32:31+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:32:32+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:32:34+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:32:35+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:32:37+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:32:38+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:32:40+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:32:41+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:32:43+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:32:44+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:32:46+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:32:47+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:32:49+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:32:50+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:33:16+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:33:16+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:33:17+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:33:19+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:33:20+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:33:22+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:33:23+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:33:25+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:33:26+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:33:28+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:33:29+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:33:31+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:33:32+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:33:34+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:33:35+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:33:37+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:33:38+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:33:40+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:33:41+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:33:43+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:33:44+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:33:46+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:33:47+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:33:49+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:33:50+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:33:52+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:33:53+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:33:55+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:33:56+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:33:58+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:33:59+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:34:01+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:34:02+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:34:04+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:34:05+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:34:07+00:00",
+    "agent": "Paper",
+    "level": "error",
+    "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
+  },
+  {
+    "t": "2026-11-25T22:34:08+00:00",
     "agent": "Paper",
     "level": "error",
     "msg": "[PAPER-LOOP] poll error cannot access local variable 'last' where it is not associated with a value"
