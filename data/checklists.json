@@ -722,21 +722,21 @@
   "DTSkmo3sCCKLCh91dJLiWCpwcKtK3yDBZMqZGSV1pump": {
     "mint": "DTSkmo3sCCKLCh91dJLiWCpwcKtK3yDBZMqZGSV1pump",
     "symbol": "Zero",
-    "updated": "2026-11-26T18:09:04+00:00",
-    "confidence": 69,
+    "updated": "2026-11-26T18:11:21+00:00",
+    "confidence": 64,
     "size_usd": 9.75,
-    "verdict": "Buy Zero at $9.75 (confidence 69/100). mint/freeze closed, sell route, LP locked; -2.3% in 5m, steady. Cost passes cost gate.",
+    "verdict": "Buy Zero at $9.75 (confidence 64/100). mint/freeze closed, sell route, LP locked; -3.3% in 5m, steady. Cost passes cost gate. Risk-off (info only; thresholds unchanged).",
     "scan_verdict": "candidate",
     "regime": {
-      "risk_off": false,
-      "reason": "risk-on",
-      "sol_chg1h": 0.06
+      "risk_off": true,
+      "reason": "risk-off: new-launch 5m vol $441,839 vs prior $1,256,743 (down 65%)",
+      "sol_chg1h": 0.03
     },
     "paused": false,
     "cost": {
       "ok": true,
       "rt_cost_pct": 6.566,
-      "impact_pct": 0.0665,
+      "impact_pct": 0.0659,
       "min_sensible_size": 3.64,
       "reason": "passes cost gate",
       "priority_fee": "n/a \u2014 Fomo pays network/priority fees itself",
@@ -766,23 +766,23 @@
         "id": "liquidity",
         "label": "Liquidity depth",
         "status": "warn",
-        "value": "$29,324 below $60k rule",
+        "value": "$29,589 below $60k rule",
         "pts": 5.06,
         "max": 11.25
       },
       {
         "id": "pressure",
         "label": "Buy pressure",
-        "status": "warn",
-        "value": "53% buys in 5m",
-        "pts": 6.19,
+        "status": "fail",
+        "value": "35% buys (sell-heavy)",
+        "pts": 0.0,
         "max": 11.25
       },
       {
         "id": "chart",
         "label": "Chart steadiness",
         "status": "pass",
-        "value": "-2.3% in 5m, steady",
+        "value": "-3.3% in 5m, steady",
         "pts": 7.5,
         "max": 7.5
       },
@@ -806,8 +806,8 @@
         "id": "chart_signals",
         "label": "Chart signals (1m)",
         "status": "warn",
-        "value": "55/100 price below VWAP (cooled off, not chasing) + lower highs but bullish engulfing candle, long upper rejection wick at resistance (sell pressure) | timing: avoid entry",
-        "pts": 13.75,
+        "value": "58/100 price below VWAP (cooled off, not chasing) + lower highs | timing: buy now",
+        "pts": 14.5,
         "max": 25
       },
       {
@@ -819,8 +819,8 @@
       {
         "id": "regime",
         "label": "Market regime",
-        "status": "pass",
-        "value": "risk-on"
+        "status": "warn",
+        "value": "risk-off: new-launch 5m vol $441,839 vs prior $1,256,743 (down 65%)"
       },
       {
         "id": "organic",
@@ -867,47 +867,24 @@
       "max_loss_usd": 4.875
     },
     "chart": {
-      "score": 55,
+      "score": 58,
       "verdict": "neutral",
-      "timing": "avoid_entry",
+      "timing": "buy_now",
       "timing_why": [
-        "long upper rejection wick at resistance"
+        "cooled off below VWAP (entries here beat chasing in the backtest)"
       ],
       "exit_hints": [],
-      "summary": "price below VWAP (cooled off, not chasing) + lower highs but bullish engulfing candle, long upper rejection wick at resistance (sell pressure)",
+      "summary": "price below VWAP (cooled off, not chasing) + lower highs",
       "bars": 240,
       "tf": "1m",
       "signals": [
         "price below VWAP (cooled off, not chasing)",
         "lower highs",
-        "bullish engulfing candle",
-        "long upper rejection wick at resistance (sell pressure)",
-        "EMA9 below EMA20 and price below EMA20 (downtrend)",
-        "inverted hammer after a drop"
+        "EMA9 below EMA20 and price below EMA20 (downtrend)"
       ]
     },
     "wicks": {
       "last": [
-        {
-          "t": 1795715820,
-          "upper_ratio": 0.01,
-          "lower_ratio": 0.29,
-          "v": 275.89741459499413,
-          "near_recent_high": false,
-          "near_support": false,
-          "upper_rejection_near_high": false,
-          "lower_defense": false
-        },
-        {
-          "t": 1795715880,
-          "upper_ratio": 0.0,
-          "lower_ratio": 0.04,
-          "v": 278.17378135580276,
-          "near_recent_high": false,
-          "near_support": false,
-          "upper_rejection_near_high": false,
-          "lower_defense": false
-        },
         {
           "t": 1795715940,
           "upper_ratio": 1.24,
@@ -983,6 +960,26 @@
           "upper_ratio": 3.91,
           "lower_ratio": 0.0,
           "v": 1181.3418763218529,
+          "near_recent_high": false,
+          "near_support": false,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
+        },
+        {
+          "t": 1795716420,
+          "upper_ratio": 0.0,
+          "lower_ratio": 0.6,
+          "v": 45.24876560769031,
+          "near_recent_high": false,
+          "near_support": false,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
+        },
+        {
+          "t": 1795716480,
+          "upper_ratio": 0.0,
+          "lower_ratio": 1.05,
+          "v": 413.0379613839056,
           "near_recent_high": false,
           "near_support": false,
           "upper_rejection_near_high": false,
@@ -1068,7 +1065,7 @@
       "penalty": 0,
       "hard_no": false,
       "hard_no_reason": null,
-      "updated": "2026-11-26T18:07:20+00:00"
+      "updated": "2026-11-26T18:09:44+00:00"
     },
     "x_social": {
       "quality_posts": 0,
