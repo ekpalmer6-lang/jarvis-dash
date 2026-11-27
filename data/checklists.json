@@ -2,21 +2,21 @@
   "CvXQ9qEriGgTbMWyF8L1U7oqn9ev8A49N1dzNE8cpump": {
     "mint": "CvXQ9qEriGgTbMWyF8L1U7oqn9ev8A49N1dzNE8cpump",
     "symbol": "CINU",
-    "updated": "2026-11-27T06:37:52+00:00",
-    "confidence": 64,
+    "updated": "2026-11-27T07:12:18+00:00",
+    "confidence": 67,
     "size_usd": 9.75,
-    "verdict": "Buy CINU at $9.75 (confidence 64/100). mint/freeze closed, sell route, LP locked; 66/100 price below VWAP (cooled off, not chasing) + full-body red candle (flush) + RSI 14 (oversold) | timing: buy now. Cost passes cost gate.",
+    "verdict": "Buy CINU at $9.75 (confidence 67/100). mint/freeze closed, sell route, LP locked; -11.5% in 5m, steady. Cost passes cost gate.",
     "scan_verdict": "candidate",
     "regime": {
       "risk_off": false,
       "reason": "risk-on",
-      "sol_chg1h": -0.35
+      "sol_chg1h": -0.15
     },
     "paused": false,
     "cost": {
       "ok": true,
-      "rt_cost_pct": 6.547,
-      "impact_pct": 0.0474,
+      "rt_cost_pct": 6.556,
+      "impact_pct": 0.0557,
       "min_sensible_size": 3.64,
       "reason": "passes cost gate",
       "priority_fee": "n/a \u2014 Fomo pays network/priority fees itself",
@@ -44,7 +44,7 @@
         "id": "liquidity",
         "label": "Liquidity depth",
         "status": "warn",
-        "value": "$41,145 below $60k rule",
+        "value": "$35,039 below $60k rule",
         "pts": 5.06,
         "max": 11.25
       },
@@ -52,16 +52,16 @@
         "id": "pressure",
         "label": "Buy pressure",
         "status": "warn",
-        "value": "60% buys in 5m",
+        "value": "61% buys in 5m",
         "pts": 6.19,
         "max": 11.25
       },
       {
         "id": "chart",
         "label": "Chart steadiness",
-        "status": "warn",
-        "value": "-17.6% in 5m",
-        "pts": 4.5,
+        "status": "pass",
+        "value": "-11.5% in 5m, steady",
+        "pts": 7.5,
         "max": 7.5
       },
       {
@@ -76,7 +76,7 @@
         "id": "cost",
         "label": "Cost gate",
         "status": "warn",
-        "value": "RT 6.55%, impact 0.05% (tight)",
+        "value": "RT 6.56%, impact 0.06% (tight)",
         "pts": 4.5,
         "max": 7.5
       },
@@ -84,7 +84,7 @@
         "id": "chart_signals",
         "label": "Chart signals (1m)",
         "status": "pass",
-        "value": "66/100 price below VWAP (cooled off, not chasing) + full-body red candle (flush) + RSI 14 (oversold) | timing: buy now",
+        "value": "66/100 price below VWAP (cooled off, not chasing) + full-body red candle (flush) + RSI 1 (oversold) | timing: buy now",
         "pts": 16.5,
         "max": 25
       },
@@ -151,40 +151,23 @@
       "timing_why": [
         "cooled off below VWAP (entries here beat chasing in the backtest)"
       ],
-      "exit_hints": [],
-      "summary": "price below VWAP (cooled off, not chasing) + full-body red candle (flush) + RSI 14 (oversold)",
-      "bars": 170,
+      "exit_hints": [
+        "big red volume candle (check the rug detector: dev / LP?)"
+      ],
+      "summary": "price below VWAP (cooled off, not chasing) + full-body red candle (flush) + RSI 1 (oversold)",
+      "bars": 223,
       "tf": "1m",
       "signals": [
         "price below VWAP (cooled off, not chasing)",
         "full-body red candle (flush)",
-        "RSI 14 (oversold)",
+        "RSI 1 (oversold)",
         "lower highs",
-        "EMA9 below EMA20 and price below EMA20 (downtrend)"
+        "EMA9 below EMA20 and price below EMA20 (downtrend)",
+        "red candle on 11.9x volume (selling)"
       ]
     },
     "wicks": {
       "last": [
-        {
-          "t": 1795740060,
-          "upper_ratio": 0.0,
-          "lower_ratio": 0.0,
-          "v": 1.4941236903941983,
-          "near_recent_high": false,
-          "near_support": true,
-          "upper_rejection_near_high": false,
-          "lower_defense": false
-        },
-        {
-          "t": 1795757280,
-          "upper_ratio": 1.06,
-          "lower_ratio": 0.0,
-          "v": 153.83233939018604,
-          "near_recent_high": true,
-          "near_support": true,
-          "upper_rejection_near_high": false,
-          "lower_defense": false
-        },
         {
           "t": 1795757340,
           "upper_ratio": 0.42,
@@ -254,17 +237,47 @@
           "near_support": false,
           "upper_rejection_near_high": false,
           "lower_defense": false
+        },
+        {
+          "t": 1795761600,
+          "upper_ratio": 0.0,
+          "lower_ratio": 0.0,
+          "v": 5.97518140051779,
+          "near_recent_high": false,
+          "near_support": true,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
+        },
+        {
+          "t": 1795763220,
+          "upper_ratio": 0.0,
+          "lower_ratio": 0.0,
+          "v": 3.0048407451364954,
+          "near_recent_high": false,
+          "near_support": true,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
+        },
+        {
+          "t": 1795763340,
+          "upper_ratio": 0.0,
+          "lower_ratio": 0.0,
+          "v": 1.7950049750144974,
+          "near_recent_high": false,
+          "near_support": true,
+          "upper_rejection_near_high": false,
+          "lower_defense": false
         }
       ],
       "upper_rejection_near_high_last5": 0,
       "lower_defense_last5": 0,
       "defending_low": null,
       "wick_noise": "low",
-      "wick_noise_low_volume": false,
+      "wick_noise_low_volume": true,
       "size_halve": false,
       "block_upper_rejection": false,
       "favor_lower_defense": false,
-      "read": "no strong rejection wicks in the last 5 bars; wick noise is low.",
+      "read": "no strong rejection wicks in the last 5 bars; wick noise is low on below-average volume.",
       "recent_high": 0.0018998175680928924,
       "recent_low": 7.078839103319298e-05
     },
@@ -341,7 +354,7 @@
       "penalty": 0,
       "hard_no": false,
       "hard_no_reason": null,
-      "updated": "2026-11-27T06:37:01+00:00"
+      "updated": "2026-11-27T07:10:42+00:00"
     },
     "x_social": {
       "quality_posts": 0,
