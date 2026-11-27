@@ -2,27 +2,29 @@
   "CvXQ9qEriGgTbMWyF8L1U7oqn9ev8A49N1dzNE8cpump": {
     "mint": "CvXQ9qEriGgTbMWyF8L1U7oqn9ev8A49N1dzNE8cpump",
     "symbol": "CINU",
-    "updated": "2026-11-27T13:53:08+00:00",
-    "confidence": 64,
-    "size_usd": 9.75,
-    "verdict": "Buy CINU at $9.75 (confidence 64/100). -3.6% in 5m, steady; 66/100 price below VWAP (cooled off, not chasing) + full-body red candle (flush) + RSI 0 (oversold) | timing: buy now. Cost passes cost gate.",
+    "updated": "2026-11-27T14:14:39+00:00",
+    "confidence": 58,
+    "size_usd": 0.0,
+    "verdict": "Do not buy CINU (confidence 58/100). Cost gate: round-trip cost 12.87% > 10%; price impact 6.37% > 4%.",
     "scan_verdict": "candidate",
     "regime": {
       "risk_off": false,
       "reason": "risk-on",
-      "sol_chg1h": 0.52
+      "sol_chg1h": -0.02
     },
     "paused": false,
     "cost": {
-      "ok": true,
-      "rt_cost_pct": 6.551,
-      "impact_pct": 0.0511,
+      "ok": false,
+      "rt_cost_pct": 14.354,
+      "impact_pct": 6.3595,
       "min_sensible_size": 3.64,
-      "reason": "passes cost gate",
+      "reason": "round-trip cost 14.35% > 10%; price impact 6.36% > 4%",
       "priority_fee": "n/a \u2014 Fomo pays network/priority fees itself",
-      "source": "estimated size/liquidity (no Jupiter route)"
+      "source": "lite-api.jup.ag"
     },
-    "notes": [],
+    "notes": [
+      "buzz +5 from 2 sources in 30m (cap +10)"
+    ],
     "checks": [
       {
         "id": "safety",
@@ -44,7 +46,7 @@
         "id": "liquidity",
         "label": "Liquidity depth",
         "status": "warn",
-        "value": "$38,158 below $60k rule",
+        "value": "$35,952 below $60k rule",
         "pts": 5.06,
         "max": 11.25
       },
@@ -52,15 +54,15 @@
         "id": "pressure",
         "label": "Buy pressure",
         "status": "warn",
-        "value": "58% buys in 5m",
-        "pts": 6.19,
+        "value": "100% buys in 5m on 1 txns / $0 vol (sample too small; need \u226520 txns and \u2265$2,000 in 5m)",
+        "pts": 0.0,
         "max": 11.25
       },
       {
         "id": "chart",
         "label": "Chart steadiness",
         "status": "pass",
-        "value": "-3.6% in 5m, steady",
+        "value": "-4.4% in 5m, steady",
         "pts": 7.5,
         "max": 7.5
       },
@@ -75,9 +77,9 @@
       {
         "id": "cost",
         "label": "Cost gate",
-        "status": "warn",
-        "value": "RT 6.55%, impact 0.05% (tight)",
-        "pts": 4.5,
+        "status": "fail",
+        "value": "round-trip cost 12.87% > 10%; price impact 6.37% > 4%",
+        "pts": 0.0,
         "max": 7.5
       },
       {
@@ -115,34 +117,20 @@
       {
         "id": "buzz",
         "label": "Buzz sources",
-        "status": "warn",
-        "value": "dexscreener"
+        "status": "pass",
+        "value": "dexscreener, telegram (+5 conf)"
       },
       {
         "id": "exit_profile",
         "label": "Exit profile",
         "status": "pass",
-        "value": "risk_shot let-winners-run: first partial 50% at +50%, stop to BE+fees, runner trails 20% from peak, exit on hesitation"
+        "value": "standard exit: \u221212% stop, TP_HALF +40%, 15m time, 15% trail after +20%"
       }
     ],
-    "exit_profile": "risk_shot",
+    "exit_profile": "standard",
     "exit_plan": {
-      "profile": "risk_shot",
-      "strategy": "risk_shot",
-      "let_winners_run": true,
-      "hard_pct": -40.0,
-      "trailing_pct": -20.0,
-      "trail_arm_pct": 50.0,
-      "time_stop_min": 45,
-      "extend_time_on_new_high_min": 5,
-      "take_profit_partial": {
-        "at_gain_pct": 50,
-        "sell_fraction": 0.5
-      },
-      "runner_uncapped": true,
-      "hesitate": true,
-      "why": "risk_shot let-winners-run: first partial 50% at +50%, stop to BE+fees, runner trails 20% from peak, exit on hesitation",
-      "max_loss_usd": 4.875
+      "profile": "standard",
+      "why": "standard exit: \u221212% stop, TP_HALF +40%, 15m time, 15% trail after +20%"
     },
     "chart": {
       "score": 66,
@@ -287,6 +275,7 @@
         "symbol": "CINU",
         "description": null,
         "telegram_call_text": [
+          "$CINU",
           "$CINU"
         ],
         "news_hooks": [],
@@ -334,10 +323,11 @@
         },
         "x_posts": 0,
         "x_posts_checked": "x_social.json",
-        "telegram_mentions": 1,
+        "telegram_mentions": 2,
         "reddit_mentions": 0,
         "buzz_kinds": [
-          "dexscreener"
+          "dexscreener",
+          "telegram"
         ],
         "dexscreener_boosts": 100,
         "paid_promotion": true,
@@ -355,7 +345,7 @@
       "penalty": 0,
       "hard_no": false,
       "hard_no_reason": null,
-      "updated": "2026-11-27T13:53:07+00:00"
+      "updated": "2026-11-27T14:14:38+00:00"
     },
     "x_social": {
       "quality_posts": 0,
@@ -369,8 +359,7 @@
         "x_cas": [],
         "official": null
       }
-    },
-    "strategy": "risk_shot"
+    }
   },
   "63jDWWFwp25ChLvsofbVRMprRbhiXuWoWVxrwFfypump": {
     "mint": "63jDWWFwp25ChLvsofbVRMprRbhiXuWoWVxrwFfypump",
