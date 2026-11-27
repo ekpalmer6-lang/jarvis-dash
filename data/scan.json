@@ -1,6 +1,6 @@
 {
   "meta": {
-    "scanned_at_utc": "2026-11-27T12:23:27+00:00",
+    "scanned_at_utc": "2026-11-27T12:33:27+00:00",
     "rules": {
       "max_age_h": 6.0,
       "min_liq": 60000,
@@ -12,92 +12,98 @@
       "spike_x": 5.0,
       "min_buy_ratio": 0.7
     },
-    "mints_discovered": 233,
-    "with_pairs": 205,
-    "evaluated": 11,
+    "mints_discovered": 220,
+    "with_pairs": 191,
+    "evaluated": 6,
     "timing": {
-      "tier1_ms": 1110,
+      "tier1_ms": 873,
       "sources": {
         "watchlist": {
-          "ms": 1,
+          "ms": 2,
           "mints": 90,
           "error": null,
           "merged": 91
         },
         "gt_trending_pools": {
-          "ms": 102,
+          "ms": 98,
           "mints": 0,
           "error": "429"
         },
         "gt_new_pools": {
-          "ms": 163,
-          "mints": 33,
-          "error": null
+          "ms": 105,
+          "mints": 19,
+          "error": "429"
         },
         "pumpportal_ws": {
-          "ms": 227,
+          "ms": 224,
           "mints": 0,
-          "error": "WebSocketBadStatusException: Handshake status 502 Bad Gateway -+-+- {'server': 'nginx/1.22.1', 'date': 'Fri, 27 Nov 2026 12:23:27 GMT', 'content-type': 'text/html', 'content-length': '157', 'connection': 'keep-alive'} -+-+- <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.22.1</center>\r\n</body>\r\n</html>\r\n",
+          "error": "WebSocketBadStatusException: Handshake status 502 Bad Gateway -+-+- {'server': 'nginx/1.22.1', 'date': 'Fri, 27 Nov 2026 12:33:27 GMT', 'content-type': 'text/html', 'content-length': '157', 'connection': 'keep-alive'} -+-+- <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.22.1</center>\r\n</body>\r\n</html>\r\n",
           "messages": 0
         },
         "dexscreener_lists": {
-          "ms": 314,
-          "mints": 34,
+          "ms": 365,
+          "mints": 33,
           "error": null
         },
         "dexscreener_search": {
-          "ms": 401,
-          "mints": 90,
+          "ms": 423,
+          "mints": 92,
           "error": null
         }
       },
       "dexscreener_pairs": {
-        "ms": 244,
-        "cached": 175,
-        "fetched": 58,
+        "ms": 285,
+        "cached": 158,
+        "fetched": 62,
         "chunks": [
           {
-            "ms": 235,
+            "ms": 167,
             "chunk": 30,
-            "got": 2,
+            "got": 1,
             "error": null
           },
           {
-            "ms": 198,
-            "chunk": 28,
-            "got": 28,
+            "ms": 274,
+            "chunk": 30,
+            "got": 30,
+            "error": null
+          },
+          {
+            "ms": 149,
+            "chunk": 2,
+            "got": 2,
             "error": null
           }
         ]
       },
       "rpc_mint_auth": {
-        "ms": 0,
-        "cached": 11,
-        "fetched": 0,
+        "ms": 158,
+        "cached": 4,
+        "fetched": 2,
         "error": null
       },
       "rugcheck_summary": {
-        "ms": 460,
-        "cached": 9,
-        "fetched": 2,
+        "ms": 0,
+        "cached": 6,
+        "fetched": 0,
         "skipped_budget": 0,
         "errors": 0
       },
-      "mints_discovered": 233,
-      "with_pairs": 205,
-      "cheap_rows": 11,
-      "movers": 4,
+      "mints_discovered": 220,
+      "with_pairs": 191,
+      "cheap_rows": 6,
+      "movers": 2,
       "feeds_running": false,
       "tier2_ms": 0,
       "tier2_tokens": 0,
       "tier2_skipped": true,
-      "cycle_s": 3.2
+      "cycle_s": 1.2
     },
-    "movers": 4,
+    "movers": 2,
     "regime": {
       "risk_off": false,
       "reason": "risk-on",
-      "sol_chg1h": -0.3,
+      "sol_chg1h": -0.31,
       "threshold_boost": 0,
       "tiers": {
         "no": 50,
@@ -116,7 +122,7 @@
       "consecutive_losses": 0,
       "day_window_et": "2026-11-27T08:00:00+08:00 \u2192 2026-11-28T08:00:00+08:00",
       "day_window_awst": "2026-11-27T08:00:00+08:00 \u2192 2026-11-28T08:00:00+08:00",
-      "updated": "2026-11-27T12:23:28+00:00",
+      "updated": "2026-11-27T12:33:28+00:00",
       "fear_greed": 12.0,
       "fear_greed_label": "Extreme Fear",
       "entries_today": 0,
@@ -124,19 +130,21 @@
       "entry_cap_active": false
     },
     "scanloop": {
-      "cycle_s": 3.2,
+      "cycle_s": 1.2,
       "buy_ready": 0,
       "api": {
-        "ok": 220,
-        "http429": 3,
+        "ok": 213,
+        "http429": 1,
         "error": 0,
         "skipped": 2,
-        "attempted": 223,
-        "failed": 3,
-        "error_rate": 0.0135,
+        "attempted": 214,
+        "failed": 1,
+        "error_rate": 0.0047,
         "window_s": 300
       },
-      "backoff": {}
+      "backoff": {
+        "api.geckoterminal.com": 0.9
+      }
     }
   },
   "rows": [
@@ -145,24 +153,24 @@
       "name": "Vault",
       "mint": "4tqzkSWA9tiWYhzYpSt81We3cVNkrEbkD1tzjFDZpump",
       "dex": "pumpswap",
-      "age_h": 1.08,
-      "mc_usd": 122621,
-      "liq_usd": 22600,
-      "liq_to_mc": 0.2,
-      "vol5m": 15812,
-      "vol1h": 267003,
-      "vol6h": 289193,
-      "vol24h": 289193,
-      "buys5m": 325,
-      "sells5m": 232,
-      "buys1h": 5059,
-      "sells1h": 3487,
-      "buy_ratio5m": 0.58,
-      "spike_5m_vs_1h": 0.48,
-      "chg5m": -6.58,
-      "chg1h": 62.99,
-      "chg6h": 327,
-      "chg24h": 327,
+      "age_h": 1.25,
+      "mc_usd": 134267,
+      "liq_usd": 26166,
+      "liq_to_mc": 0.192,
+      "vol5m": 11318,
+      "vol1h": 253307,
+      "vol6h": 323855,
+      "vol24h": 323855,
+      "buys5m": 234,
+      "sells5m": 192,
+      "buys1h": 4876,
+      "sells1h": 3409,
+      "buy_ratio5m": 0.55,
+      "spike_5m_vs_1h": 0.57,
+      "chg5m": 17.11,
+      "chg1h": 99.99,
+      "chg6h": 367,
+      "chg24h": 367,
       "boosts": 0,
       "socials": 1,
       "websites": [
@@ -181,7 +189,7 @@
       "url": "https://dexscreener.com/solana/gkoxmesnhaitjcfwhessrgub2uq2ctppgunht6xcrvw",
       "pair": "GKoXmesnHAitjcfWhESsrGub2uq2CtpPGunhT6XcrVw",
       "rc_score": 1,
-      "holders": 2050,
+      "holders": 2131,
       "mint_auth": false,
       "freeze_auth": false,
       "rugged": false,
@@ -189,46 +197,46 @@
       "launchpad": "pump_fun",
       "token_program": "Token-2022",
       "risks": "",
-      "top10_pct": 12.31,
+      "top10_pct": 13.51,
       "dev_pct": 0.0,
       "insiders_in_top10": 0,
       "lp_locked_pct": 100,
       "_nonpool": [
         {
+          "address": "E6prakJW98PeDLHaBsKr8z1MzVFkgRU5AMny1Ad8DuEf",
+          "amount": 21290840159155,
+          "decimals": 6,
+          "pct": 2.229525776443756,
+          "uiAmount": 21290840.159155,
+          "uiAmountString": "21290840.159155",
+          "owner": "BJzgtasBwXDra52PJ2iULEASHhee8cztXzp9p7Cp22qk",
+          "insider": false
+        },
+        {
+          "address": "Hy4JfsPXZc62to7hoRZtaMHUNojqCiwGbz8tRhyWDchJ",
+          "amount": 17798894824500,
+          "decimals": 6,
+          "pct": 1.8638576264154845,
+          "uiAmount": 17798894.8245,
+          "uiAmountString": "17798894.8245",
+          "owner": "FiUuaA4QVJkUnyeUzm3aksysHT6rDPaMMtezVWDr9TNs",
+          "insider": false
+        },
+        {
           "address": "EFtMknGLC5jfZZtLWKkeAAwQie9hgSLAfQXPUSrGhaqQ",
           "amount": 15028026943123,
           "decimals": 6,
-          "pct": 1.5668895593937007,
+          "pct": 1.5736989798580954,
           "uiAmount": 15028026.943123,
           "uiAmountString": "15028026.943123",
           "owner": "AacB5VFnFSPUKfuyfV8dg9AdwGCfBCTRGiePFypq72xT",
           "insider": false
         },
         {
-          "address": "F1p3gU18r5uhCzLGLSYtkgZsSXFgybgHaa2omqaeYohZ",
-          "amount": 14824438157708,
-          "decimals": 6,
-          "pct": 1.5456624785877011,
-          "uiAmount": 14824438.157708,
-          "uiAmountString": "14824438.157708",
-          "owner": "DT8u94smdhsAaWMdexW46gDAUHbw73AwENzUFSiZudwu",
-          "insider": false
-        },
-        {
-          "address": "Hy4JfsPXZc62to7hoRZtaMHUNojqCiwGbz8tRhyWDchJ",
-          "amount": 13336670421249,
-          "decimals": 6,
-          "pct": 1.3905411348555372,
-          "uiAmount": 13336670.421249,
-          "uiAmountString": "13336670.421249",
-          "owner": "FiUuaA4QVJkUnyeUzm3aksysHT6rDPaMMtezVWDr9TNs",
-          "insider": false
-        },
-        {
           "address": "CWFbTvhWiWUBXe388vuvVkNPLENKyVwvqQXi2pNtMzqf",
           "amount": 11677716949456,
           "decimals": 6,
-          "pct": 1.2175711977965742,
+          "pct": 1.2228625434318992,
           "uiAmount": 11677716.949456,
           "uiAmountString": "11677716.949456",
           "owner": "3dTeQyAMSYoj1FwT2iyRK2tASjgDvu3tFxRSnE2TCyvN",
@@ -238,7 +246,7 @@
           "address": "9muQ78FbNHyGDKAYXsrrogc1g3L7XCDfCgqKA23kt6hi",
           "amount": 11246008756045,
           "decimals": 6,
-          "pct": 1.1725593633408238,
+          "pct": 1.1776550956319625,
           "uiAmount": 11246008.756045,
           "uiAmountString": "11246008.756045",
           "owner": "DpjHAoVEryHyrq1rLweqFeooS6XwuapFY8jL1nz8dUv5",
@@ -248,7 +256,7 @@
           "address": "6RbL1jtM6TEbwnUViMXaoVHPk37D8kB5GyC1QWUXUNfC",
           "amount": 10990615538359,
           "decimals": 6,
-          "pct": 1.1459309198434369,
+          "pct": 1.150910929704109,
           "uiAmount": 10990615.538359,
           "uiAmountString": "10990615.538359",
           "owner": "HbTVA7t5toTHWxEqkQgtbc5evifxJ9oGSSDrVJmmdZSF",
@@ -258,7 +266,7 @@
           "address": "9m4dBmSDiQD11zH7W5SrJtvJfkrDPzYPQsCkRWWggKxN",
           "amount": 10918303779837,
           "decimals": 6,
-          "pct": 1.1383913712467817,
+          "pct": 1.1433386155840646,
           "uiAmount": 10918303.779837,
           "uiAmountString": "10918303.779837",
           "owner": "7Jet3Czob92MGUxfd6sm4CNuhmSLCYNYD2wPeboaoqHF",
@@ -268,7 +276,7 @@
           "address": "HNegDMppgFT2A1Z3ieMixm2dZ4B8J1TbDytWSLZvBmXe",
           "amount": 10436375901654,
           "decimals": 6,
-          "pct": 1.0881434069888218,
+          "pct": 1.0928722827027,
           "uiAmount": 10436375.901654,
           "uiAmountString": "10436375.901654",
           "owner": "AgytU4H5KZHwPE8qWuXYSJY3FYuWPQ9dsESEpvAZTwwi",
@@ -278,7 +286,7 @@
           "address": "28uMbR5mpRPd6UrFKo26EuJQDwUr6iRC2iZzEgTiWatf",
           "amount": 10000000000000,
           "decimals": 6,
-          "pct": 1.0426448963153658,
+          "pct": 1.0471760436776687,
           "uiAmount": 10000000,
           "uiAmountString": "10000000",
           "owner": "887ymmBYn1NhDBJFFDAgNDWgtBDY8w6vSQqcTxysLVUr",
@@ -288,7 +296,7 @@
           "address": "5dvXL1tmWUrd7rG15UXnBFsHMuPtqYmYaMrpdN6sMjJu",
           "amount": 9580580395473,
           "decimals": 6,
-          "pct": 0.9989143253078974,
+          "pct": 1.0032554274667251,
           "uiAmount": 9580580.395473,
           "uiAmountString": "9580580.395473",
           "owner": "DZRk6ZRKQfyhzW9QwUWnXWSWWzmoM6AXDAVBtpPpcGNi",
@@ -298,73 +306,83 @@
           "address": "2K2Xt99CH8qZhqxq3WX3F4EaC8NLU8QsZSdCWJmFkmie",
           "amount": 8542253434944,
           "decimals": 6,
-          "pct": 0.8906536946976765,
+          "pct": 0.8945243156096634,
           "uiAmount": 8542253.434944,
           "uiAmountString": "8542253.434944",
           "owner": "HvPg6ejToBvrS3ic6v6JsNGPzapkfq58yJdVWmZheSzr",
           "insider": false
         },
         {
+          "address": "GjGVfAvMFfcwT7t7YfiefAajmTVFLxKAaMa3JpCDS44S",
+          "amount": 8302595256454,
+          "decimals": 6,
+          "pct": 0.869427885291048,
+          "uiAmount": 8302595.256454,
+          "uiAmountString": "8302595.256454",
+          "owner": "6Z5udwZJfVe9ikA8ob3bDbyhtWwQ2DBZG4PWxNdzp3UN",
+          "insider": false
+        },
+        {
           "address": "28Sw3Grxr65eBN4itEc5UHCF6Bges72bvQ7tXg2HoDok",
           "amount": 8236548440292,
           "decimals": 6,
-          "pct": 0.8587795194524741,
+          "pct": 0.862511620926445,
           "uiAmount": 8236548.440292,
           "uiAmountString": "8236548.440292",
           "owner": "7pTxT24GXRPW3JoEXvncC8A6ou1fUbYCoHhw5YVC2nyw",
           "insider": false
         },
         {
+          "address": "7dHBcr7JyhMUMg6E89k6F2rGqQorau1ip3i5dfJ4w3Ji",
+          "amount": 8155109055548,
+          "decimals": 6,
+          "pct": 0.8539834836548685,
+          "uiAmount": 8155109.055548,
+          "uiAmountString": "8155109.055548",
+          "owner": "89kr8297BNNY7Hof8XBt9WVM6HnDHgwEuyYtJ6pRtuiR",
+          "insider": false
+        },
+        {
           "address": "HvFtA8MJsZmJrVvMeHsmMFBjLH9ZgmBWDkzMg322uwLB",
           "amount": 7652944613500,
           "decimals": 6,
-          "pct": 0.7979303643049945,
+          "pct": 0.8013980262849256,
           "uiAmount": 7652944.6135,
           "uiAmountString": "7652944.6135",
           "owner": "JD8ET3unTf4sCzQQsyKxL9ZKDawRnE6GbH1RZvw2YfRb",
           "insider": false
         },
         {
+          "address": "AmvJiANJDcjc5Fwyhip7uTmZxhYEFkYbB839KXnKr2W",
+          "amount": 7608904183573,
+          "decimals": 6,
+          "pct": 0.7967862179676438,
+          "uiAmount": 7608904.183573,
+          "uiAmountString": "7608904.183573",
+          "owner": "5ooQpBLZ46PC9wuCA12kvuAXyKxk48TEQ6ZH6VZg6wS",
+          "insider": false
+        },
+        {
           "address": "CsRYyEsKmGFC1R4wnsLFWNdtG2spk1ivUqKRehDWrbiR",
           "amount": 7400201756940,
           "decimals": 6,
-          "pct": 0.7715782593577495,
+          "pct": 0.7749313998248963,
           "uiAmount": 7400201.75694,
           "uiAmountString": "7400201.75694",
           "owner": "9gSVVHBL5w42m2AzMMknh3gmVxzU28YwD9BavtvZasJv",
           "insider": false
-        },
-        {
-          "address": "EGVMCWqaL1z7M2Z6q8j4JGSxNAQErqTLLnHagYZMXHZf",
-          "amount": 7391459381211,
-          "decimals": 6,
-          "pct": 0.7706667400141981,
-          "uiAmount": 7391459.381211,
-          "uiAmountString": "7391459.381211",
-          "owner": "HkxT5Tn8wn7J7kdnXTpdUGUVofmX9NwaQpaRzWaxQms7",
-          "insider": false
-        },
-        {
-          "address": "GjGVfAvMFfcwT7t7YfiefAajmTVFLxKAaMa3JpCDS44S",
-          "amount": 7376830399283,
-          "decimals": 6,
-          "pct": 0.7691414566796463,
-          "uiAmount": 7376830.399283,
-          "uiAmountString": "7376830.399283",
-          "owner": "6Z5udwZJfVe9ikA8ob3bDbyhtWwQ2DBZG4PWxNdzp3UN",
-          "insider": false
         }
       ],
       "sell_route": true,
-      "sell_impact_pct_for_$10": 0.0,
+      "sell_impact_pct_for_$10": 0.098,
       "score": 34.8,
       "verdict": "watch",
-      "red_flags": "insider/bundle wallets detected (RugCheck insider graph count 16, 0 in top10) | liquidity $24,548 < $60,000 | 5m vol $10,668 < $25,000",
-      "positives": "top10 12.31% | 2050 holders | sell route exists | fresh (1.08h)",
+      "red_flags": "insider/bundle wallets detected (RugCheck insider graph count 16, 0 in top10) | liquidity $25,791 < $60,000 | 5m vol $12,234 < $25,000",
+      "positives": "top10 13.51% | 2131 holders | sell route exists | fresh (1.25h)",
       "sources": "ds_profile",
       "tier": "2",
-      "move_reason": "vol5m $15812",
-      "vol1m_runrate": 3162,
+      "move_reason": "vol5m $11318, chg5m 17.11%",
+      "vol1m_runrate": 2264,
       "creator": "FH7k1kURD5DMiCUAy6gZvSEgoJjbpCe4sE8Et7zGZwqU",
       "prior_launches": 0,
       "prior_dead": 0,
@@ -372,7 +390,7 @@
       "rug_flag": false,
       "dev_label": "no prior launches on record",
       "insider_wallets": 16,
-      "insider_hold_pct": 5.73,
+      "insider_hold_pct": 5.75,
       "bundle_pct": null,
       "sniper_pct": null,
       "launch_known": false,
@@ -381,16 +399,36 @@
       "sniper_wallets": null,
       "still_holding": null,
       "early_buy_pct": null,
-      "clustered_pct": 1.91,
+      "clustered_pct": 4.15,
       "cluster_count": 1,
-      "clustered_wallets": 2,
-      "largest_cluster_pct": 1.91,
+      "clustered_wallets": 3,
+      "largest_cluster_pct": 4.15,
       "whales_selling": 0,
       "whales_accumulating": 0,
-      "whales": "AacB..72xT 1.57% flat | DT8u..udwu 1.55% flat | FiUu..9TNs 1.39% flat | 3dTe..CyvN 1.22% flat | DpjH..dUv5 1.17% flat",
-      "holder_changes_since_last_scan": "3iiy..r711 -0.78pp; 6Z5u..p3UN +0.77pp; FiUu..9TNs +0.18pp",
+      "whales": "BJzg..22qk 2.23% flat | FiUu..9TNs 1.86% flat | AacB..72xT 1.57% flat | 3dTe..CyvN 1.22% flat | DpjH..dUv5 1.18% flat",
+      "holder_changes_since_last_scan": "no change >= 0.1pp",
       "creator_launch_pct": null,
       "whale_detail": [
+        {
+          "owner": "BJzgtasBwXDra52PJ2iULEASHhee8cztXzp9p7Cp22qk",
+          "pct": 2.23,
+          "insider": false,
+          "recent_net_tokens": 0,
+          "recent_change_pct": 0.0,
+          "txs_checked": 5,
+          "last_tx_unix": 1795782479,
+          "trend": "flat"
+        },
+        {
+          "owner": "FiUuaA4QVJkUnyeUzm3aksysHT6rDPaMMtezVWDr9TNs",
+          "pct": 1.86,
+          "insider": false,
+          "recent_net_tokens": 0,
+          "recent_change_pct": 0.0,
+          "txs_checked": 5,
+          "last_tx_unix": 1795782262,
+          "trend": "flat"
+        },
         {
           "owner": "AacB5VFnFSPUKfuyfV8dg9AdwGCfBCTRGiePFypq72xT",
           "pct": 1.57,
@@ -399,26 +437,6 @@
           "recent_change_pct": 0.0,
           "txs_checked": 4,
           "last_tx_unix": 1795777965,
-          "trend": "flat"
-        },
-        {
-          "owner": "DT8u94smdhsAaWMdexW46gDAUHbw73AwENzUFSiZudwu",
-          "pct": 1.55,
-          "insider": false,
-          "recent_net_tokens": 0,
-          "recent_change_pct": 0.0,
-          "txs_checked": 2,
-          "last_tx_unix": 1795782123,
-          "trend": "flat"
-        },
-        {
-          "owner": "FiUuaA4QVJkUnyeUzm3aksysHT6rDPaMMtezVWDr9TNs",
-          "pct": 1.39,
-          "insider": false,
-          "recent_net_tokens": 0,
-          "recent_change_pct": 0.0,
-          "txs_checked": 5,
-          "last_tx_unix": 1795781907,
           "trend": "flat"
         },
         {
@@ -433,7 +451,7 @@
         },
         {
           "owner": "DpjHAoVEryHyrq1rLweqFeooS6XwuapFY8jL1nz8dUv5",
-          "pct": 1.17,
+          "pct": 1.18,
           "insider": false,
           "recent_net_tokens": 0,
           "recent_change_pct": 0.0,
@@ -445,42 +463,92 @@
       "flow": {
         "pair": "GKoXmesnHAitjcfWhESsrGub2uq2CtpPGunhT6XcrVw",
         "source": "api.geckoterminal.com/pools/.../trades",
-        "windows": {},
-        "error": "HTTP 429"
+        "windows": {
+          "1m": {
+            "trades": 54,
+            "buys": 27,
+            "sells": 27,
+            "buy_usd": 1285.81,
+            "sell_usd": 814.28,
+            "buy_pressure": 0.612,
+            "unique_buyers": 24,
+            "unique_sellers": 21,
+            "large_wallets": 2,
+            "large_wallets_buying": 2,
+            "large_wallets_selling": 0,
+            "large_wallet_net_usd": 477.32,
+            "max_buyer_share": 0.339,
+            "window_complete": true
+          },
+          "5m": {
+            "trades": 300,
+            "buys": 169,
+            "sells": 131,
+            "buy_usd": 5081.63,
+            "sell_usd": 3462.42,
+            "buy_pressure": 0.595,
+            "unique_buyers": 109,
+            "unique_sellers": 87,
+            "large_wallets": 6,
+            "large_wallets_buying": 3,
+            "large_wallets_selling": 3,
+            "large_wallet_net_usd": 726.55,
+            "max_buyer_share": 0.217,
+            "window_complete": false
+          },
+          "15m": {
+            "trades": 300,
+            "buys": 169,
+            "sells": 131,
+            "buy_usd": 5081.63,
+            "sell_usd": 3462.42,
+            "buy_pressure": 0.595,
+            "unique_buyers": 109,
+            "unique_sellers": 87,
+            "large_wallets": 6,
+            "large_wallets_buying": 3,
+            "large_wallets_selling": 3,
+            "large_wallet_net_usd": 726.55,
+            "max_buyer_share": 0.217,
+            "window_complete": false
+          }
+        },
+        "error": null,
+        "trades_returned": 300
       },
-      "flow_5m_buy_pressure": null,
-      "flow_5m_unique_buyers": null,
-      "flow_5m_large_net_usd": null,
-      "flow_5m_large_selling": null,
-      "flow_15m_unique_buyers": null,
-      "flow_15m_max_buyer_share": null,
-      "flow_15m_window_complete": null,
-      "flow_15m_trades": null,
+      "flow_5m_buy_pressure": 0.595,
+      "flow_5m_unique_buyers": 109,
+      "flow_5m_large_net_usd": 726.55,
+      "flow_5m_large_selling": 3,
+      "flow_15m_unique_buyers": 109,
+      "flow_15m_max_buyer_share": 0.217,
+      "flow_15m_window_complete": false,
+      "flow_15m_trades": 300,
       "cluster_ms": 1,
       "cluster_status": "ok",
-      "avg_position_usd": 59.82,
+      "avg_position_usd": 63.01,
       "empty_sol_holders": null,
       "empty_sol_checked": 0,
       "empty_sol_status": "rpc_error",
       "size_usd": 0,
       "size_reason": "verdict watch: rule set not met; launch block not reachable on free RPC (history too long)",
       "_t2_profile": {
-        "launch_ms": 5682,
-        "whale_ms": 644,
+        "launch_ms": 4838,
+        "whale_ms": 626,
         "cluster_ms": 1,
-        "mint_ms": 10105
+        "mint_ms": 8802
       },
-      "_t2_ts": 1795782129.0076613,
+      "_t2_ts": 1795782727.28443,
       "theme_clone": false,
       "theme_leader": true,
       "theme_key": null,
       "theme_reason": null,
       "theme_leader_mint": "4tqzkSWA9tiWYhzYpSt81We3cVNkrEbkD1tzjFDZpump",
-      "theme_leader_liq": 22600,
+      "theme_leader_liq": 26166,
       "chart_signals": {
         "pool": "GKoXmesnHAitjcfWhESsrGub2uq2CtpPGunhT6XcrVw",
-        "score": 47,
-        "verdict": "neutral",
+        "score": 37,
+        "verdict": "unfavorable",
         "timing": "wait_pullback",
         "signals": [
           {
@@ -490,22 +558,34 @@
             "side": "bull"
           },
           {
+            "id": "ema_trend_up",
+            "text": "EMA9 above EMA20 and price above both (uptrend)",
+            "pts": -4.0,
+            "side": "bull"
+          },
+          {
+            "id": "ema_cross_up",
+            "text": "EMA9 just crossed above EMA20",
+            "pts": -4.0,
+            "side": "bull"
+          },
+          {
             "id": "lower_highs",
             "text": "lower highs",
             "pts": 2.0,
             "side": "bear"
           },
           {
-            "id": "ema_trend_down",
-            "text": "EMA9 below EMA20 and price below EMA20 (downtrend)",
-            "pts": 0.0,
-            "side": "bear"
+            "id": "pullback_to_support",
+            "text": "pulled back to EMA20/support and held",
+            "pts": -2.0,
+            "side": "bull"
           }
         ],
         "exit_hints": [],
-        "summary": "lower highs but price above VWAP (most holders in profit, chasing)",
+        "summary": "lower highs but price above VWAP (most holders in profit, chasing), EMA9 above EMA20 and price above both (uptrend), EMA9 just crossed above EMA20",
         "tf": "1m",
-        "bars": 66,
+        "bars": 76,
         "source": "api.geckoterminal.com",
         "error": null,
         "mint": "4tqzkSWA9tiWYhzYpSt81We3cVNkrEbkD1tzjFDZpump",
@@ -513,138 +593,138 @@
           "running: wait for a pullback toward EMA20/VWAP instead of chasing"
         ],
         "meta": {
-          "bars": 66,
-          "vx": 0.29,
-          "rsi": 46.4,
-          "run15_pct": 11.8,
-          "dd30_pct": 31.0,
-          "ema9": 0.00012459744720831592,
-          "ema20": 0.00012834534898172685,
-          "vwap": 0.00010361304326220591,
-          "close": 0.00011913687227688267
+          "bars": 76,
+          "vx": 0.91,
+          "rsi": 62.9,
+          "run15_pct": 63.5,
+          "dd30_pct": 15.7,
+          "ema9": 0.00012639977794674792,
+          "ema20": 0.000124210207332912,
+          "vwap": 0.00010496088361842776,
+          "close": 0.00014552832076193675
         },
-        "chg_1m_pct": -2.682,
+        "chg_1m_pct": 5.063,
         "below_vwap": false,
-        "vwap_5m": 0.00010215812808721779,
+        "vwap_5m": 0.00010386055499501052,
         "below_vwap_5m": false,
-        "mom_1m_up": false,
-        "prev_chg_1m_pct": -0.099,
+        "mom_1m_up": true,
+        "prev_chg_1m_pct": 2.315,
         "wicks": {
           "last": [
             {
-              "t": 1795781520,
-              "upper_ratio": 6.05,
-              "lower_ratio": 8.52,
-              "v": 3281.7988147996825,
-              "near_recent_high": true,
-              "near_support": false,
-              "upper_rejection_near_high": true,
-              "lower_defense": false
-            },
-            {
-              "t": 1795781580,
-              "upper_ratio": 0.08,
-              "lower_ratio": 0.04,
-              "v": 1787.5040749620089,
-              "near_recent_high": false,
-              "near_support": false,
-              "upper_rejection_near_high": false,
-              "lower_defense": false
-            },
-            {
-              "t": 1795781640,
-              "upper_ratio": 0.09,
-              "lower_ratio": 0.24,
-              "v": 8872.992559566297,
+              "t": 1795782120,
+              "upper_ratio": 0.03,
+              "lower_ratio": 1.84,
+              "v": 11434.034482104724,
               "near_recent_high": false,
               "near_support": true,
               "upper_rejection_near_high": false,
               "lower_defense": false
             },
             {
-              "t": 1795781700,
-              "upper_ratio": 0.34,
+              "t": 1795782180,
+              "upper_ratio": 34.56,
+              "lower_ratio": 4.49,
+              "v": 3651.301619391683,
+              "near_recent_high": false,
+              "near_support": true,
+              "upper_rejection_near_high": false,
+              "lower_defense": true
+            },
+            {
+              "t": 1795782240,
+              "upper_ratio": 1.64,
+              "lower_ratio": 2.08,
+              "v": 4190.258877154515,
+              "near_recent_high": false,
+              "near_support": true,
+              "upper_rejection_near_high": false,
+              "lower_defense": true
+            },
+            {
+              "t": 1795782300,
+              "upper_ratio": 8.91,
+              "lower_ratio": 44.3,
+              "v": 1846.0457839184617,
+              "near_recent_high": false,
+              "near_support": true,
+              "upper_rejection_near_high": false,
+              "lower_defense": true
+            },
+            {
+              "t": 1795782360,
+              "upper_ratio": 1.25,
+              "lower_ratio": 0.44,
+              "v": 1191.1219963474687,
+              "near_recent_high": false,
+              "near_support": true,
+              "upper_rejection_near_high": false,
+              "lower_defense": false
+            },
+            {
+              "t": 1795782420,
+              "upper_ratio": 7.16,
+              "lower_ratio": 22.98,
+              "v": 2188.3860405423507,
+              "near_recent_high": false,
+              "near_support": true,
+              "upper_rejection_near_high": false,
+              "lower_defense": true
+            },
+            {
+              "t": 1795782480,
+              "upper_ratio": 0.69,
               "lower_ratio": 0.01,
-              "v": 6445.029515212096,
+              "v": 2859.266668316858,
               "near_recent_high": false,
               "near_support": true,
               "upper_rejection_near_high": false,
               "lower_defense": false
             },
             {
-              "t": 1795781760,
-              "upper_ratio": 0.29,
-              "lower_ratio": 0.73,
-              "v": 2936.053552216266,
-              "near_recent_high": false,
-              "near_support": true,
-              "upper_rejection_near_high": false,
-              "lower_defense": false
-            },
-            {
-              "t": 1795781820,
-              "upper_ratio": 0.58,
-              "lower_ratio": 0.59,
-              "v": 4308.6461836487215,
-              "near_recent_high": false,
-              "near_support": true,
-              "upper_rejection_near_high": false,
-              "lower_defense": false
-            },
-            {
-              "t": 1795781880,
-              "upper_ratio": 10.4,
-              "lower_ratio": 2.34,
-              "v": 2979.0947730379366,
-              "near_recent_high": false,
-              "near_support": true,
-              "upper_rejection_near_high": false,
-              "lower_defense": true
-            },
-            {
-              "t": 1795781940,
-              "upper_ratio": 0.16,
+              "t": 1795782540,
+              "upper_ratio": 0.5,
               "lower_ratio": 0.0,
-              "v": 2269.1413455305906,
+              "v": 4458.786998619292,
               "near_recent_high": false,
-              "near_support": true,
+              "near_support": false,
               "upper_rejection_near_high": false,
               "lower_defense": false
             },
             {
-              "t": 1795782000,
-              "upper_ratio": 34.26,
-              "lower_ratio": 16.6,
-              "v": 1170.217497562488,
+              "t": 1795782600,
+              "upper_ratio": 0.5,
+              "lower_ratio": 2.17,
+              "v": 1940.461773994819,
               "near_recent_high": false,
-              "near_support": true,
+              "near_support": false,
               "upper_rejection_near_high": false,
-              "lower_defense": true
+              "lower_defense": false
             },
             {
-              "t": 1795782060,
-              "upper_ratio": 1.33,
-              "lower_ratio": 0.41,
-              "v": 1166.4428048777067,
+              "t": 1795782660,
+              "upper_ratio": 1.31,
+              "lower_ratio": 0.0,
+              "v": 3326.163529711702,
               "near_recent_high": false,
-              "near_support": true,
+              "near_support": false,
               "upper_rejection_near_high": false,
               "lower_defense": false
             }
           ],
           "upper_rejection_near_high_last5": 0,
-          "lower_defense_last5": 2,
-          "defending_low": 0.00010947857649548762,
+          "lower_defense_last5": 1,
+          "defending_low": 9.59851994333997e-05,
           "wick_noise": "high",
           "wick_noise_low_volume": false,
           "size_halve": false,
           "block_upper_rejection": false,
           "favor_lower_defense": true,
-          "read": "2 lower wick(s) defending support; wick noise is high.",
-          "recent_high": 0.0001726858707839448,
-          "recent_low": 0.00010658638726510764
+          "read": "1 lower wick(s) defending support; wick noise is high.",
+          "recent_high": 0.00016932163834495095,
+          "recent_low": 8.901874739990514e-05
         },
-        "ms": 245
+        "ms": 342
       },
       "x_social": {
         "quality_posts": 0,
@@ -733,14 +813,658 @@
         "penalty": -10,
         "hard_no": false,
         "hard_no_reason": null,
-        "updated": "2026-11-27T12:22:09+00:00"
+        "updated": "2026-11-27T12:32:08+00:00"
       },
-      "confidence": 50,
+      "confidence": 47,
       "confidence_notes": [
         "wicks +5: lower wicks defending support",
         "narrative caution: -10 confidence (website domain is brand-new (0 days old))"
       ],
-      "confidence_raw": 49.69,
+      "confidence_raw": 47.0,
+      "moving": true
+    },
+    {
+      "symbol": "Kibo",
+      "name": "\u30ad\u30dc\u30a6",
+      "mint": "7XSYaJygcuNe6Q3kPvwsJpg4ZrFL1AEUFb8kCuzppump",
+      "dex": "pumpswap",
+      "age_h": 7.01,
+      "mc_usd": 271762,
+      "liq_usd": 38397,
+      "liq_to_mc": 0.143,
+      "vol5m": 5816,
+      "vol1h": 124708,
+      "vol6h": 719656,
+      "vol24h": 987291,
+      "buys5m": 48,
+      "sells5m": 51,
+      "buys1h": 1344,
+      "sells1h": 1230,
+      "buy_ratio5m": 0.48,
+      "spike_5m_vs_1h": 0.44,
+      "chg5m": -4.67,
+      "chg1h": 0.56,
+      "chg6h": 1374,
+      "chg24h": 743,
+      "boosts": 0,
+      "socials": 1,
+      "websites": [
+        {
+          "url": "https://x.com/aws_official/status/2126135650982433123?a=yOBe1J4HLldYgXst4dU&s=20",
+          "label": "Website"
+        }
+      ],
+      "social_links": [
+        {
+          "url": "https://x.com/early404/status/2126184901430980810",
+          "type": "twitter"
+        }
+      ],
+      "description": null,
+      "url": "https://dexscreener.com/solana/hj4afisw1oo8hvmyxl2qjjnav4y25nthse2lcpcreqtu",
+      "pair": "HJ4AFisW1oo8HVmyXL2QjjnAv4Y25NThse2LcpCreqtu",
+      "rc_score": 1,
+      "holders": 3463,
+      "mint_auth": false,
+      "freeze_auth": false,
+      "rugged": false,
+      "insider_networks": 3,
+      "launchpad": "pump_fun",
+      "token_program": "Token-2022",
+      "risks": "",
+      "top10_pct": 16.72,
+      "dev_pct": 0.0,
+      "insiders_in_top10": 0,
+      "lp_locked_pct": 100,
+      "_nonpool": [
+        {
+          "address": "F7p2oVHniszDD7Z2X4pyY6TAkcYZ1iEVrboReUeCKiVe",
+          "amount": 35833454682517,
+          "decimals": 6,
+          "pct": 3.6839138450445605,
+          "uiAmount": 35833454.682517,
+          "uiAmountString": "35833454.682517",
+          "owner": "4LZoNAugjYhDVHBrV8jEDTQsxtJCF15PPeyopd6Kv7yp",
+          "insider": false
+        },
+        {
+          "address": "ADEr7wh5aPHRom9yKonCYKB1YMu55NAM4mZRik31RxYF",
+          "amount": 18020175334929,
+          "decimals": 6,
+          "pct": 1.8525920538402427,
+          "uiAmount": 18020175.334929,
+          "uiAmountString": "18020175.334929",
+          "owner": "73R2CY8TwH2gW16vcj1QUPJ1bC4i5jurrW44w6oNms9S",
+          "insider": false
+        },
+        {
+          "address": "E5EwxBSinfLyVSpmFRhBC9rFJeLSpwwf8MCLLQcRchap",
+          "amount": 15547590603925,
+          "decimals": 6,
+          "pct": 1.5983941484388542,
+          "uiAmount": 15547590.603925,
+          "uiAmountString": "15547590.603925",
+          "owner": "21X9UukbAT8Zi3X5NoHCzwm47fVzwt9JQivhiYh5va1D",
+          "insider": false
+        },
+        {
+          "address": "J6xBtuJzRUWGccNf9BDXuu7Uf4oWWpymStakZWoKcMu",
+          "amount": 15162440120347,
+          "decimals": 6,
+          "pct": 1.5587981560499076,
+          "uiAmount": 15162440.120347,
+          "uiAmountString": "15162440.120347",
+          "owner": "BJzgtasBwXDra52PJ2iULEASHhee8cztXzp9p7Cp22qk",
+          "insider": false
+        },
+        {
+          "address": "DXJ61h6aV8qLNFLpdqYKibnazRA7AELjUB2TXFjbAm82",
+          "amount": 14999978993306,
+          "decimals": 6,
+          "pct": 1.5420960880944032,
+          "uiAmount": 14999978.993306,
+          "uiAmountString": "14999978.993306",
+          "owner": "DSBfmPFyhPqER7xmh3J1mDTjD2vbcfxuVhDSPXp8GSuP",
+          "insider": false
+        },
+        {
+          "address": "4WcYjpZadfnw3vMTXvnqBMexKzJRQR4yVtfAiCL245Ar",
+          "amount": 14436239044588,
+          "decimals": 6,
+          "pct": 1.484139928955212,
+          "uiAmount": 14436239.044588,
+          "uiAmountString": "14436239.044588",
+          "owner": "AV17tjgFRSDu6jLPhfYSMxtJztoEjKG7NZ1objKUGTSj",
+          "insider": false
+        },
+        {
+          "address": "BGe9r2xACGnHWG1L7PEdow13cuNyjFg2Fky2C4HWEg6g",
+          "amount": 14224123793736,
+          "decimals": 6,
+          "pct": 1.462333091844973,
+          "uiAmount": 14224123.793736,
+          "uiAmountString": "14224123.793736",
+          "owner": "9bGowR83rZH7C7CG5UNxHjKNgKoDPJQqQAuuBZi4dNGc",
+          "insider": false
+        },
+        {
+          "address": "DUhuTXzmFFt4CM1FV4psrxpLPs3YQaLZ7fNY8Bvawz9L",
+          "amount": 13427847263069,
+          "decimals": 6,
+          "pct": 1.380470649002156,
+          "uiAmount": 13427847.263069,
+          "uiAmountString": "13427847.263069",
+          "owner": "EV1DzUAJoRyDRfR4anmqtKDQ5qHSLFkMsjuZZHKDhJ3b",
+          "insider": false
+        },
+        {
+          "address": "2BKuB2D4htL7Ju4knw2q7Jyi2Cd2uXiCxEodkstN7EuM",
+          "amount": 10606254040186,
+          "decimals": 6,
+          "pct": 1.0903923846830303,
+          "uiAmount": 10606254.040186,
+          "uiAmountString": "10606254.040186",
+          "owner": "EkG4EfE8sBr22eZH8U5oCZPofcXfpiV4JXdaeCV3teXW",
+          "insider": false
+        },
+        {
+          "address": "68fAT53k5wVwvsZeXM25jefKtSmWyufWWqAaEcquoJAV",
+          "amount": 10376053447186,
+          "decimals": 6,
+          "pct": 1.0667262559437345,
+          "uiAmount": 10376053.447186,
+          "uiAmountString": "10376053.447186",
+          "owner": "6btcCbEdYnCUyuzV3JEMDpw9YbbF1tPFzNSN2Sfwg5eT",
+          "insider": false
+        },
+        {
+          "address": "8bzjDvC9YZ4uc7Hwob6TmBhmTB3wGGuXSNgGX8g83kxe",
+          "amount": 10141212278750,
+          "decimals": 6,
+          "pct": 1.0425830456545542,
+          "uiAmount": 10141212.27875,
+          "uiAmountString": "10141212.27875",
+          "owner": "7Cd1vo4qqx1SKu5tYo4AGoUrStMAKhqThUTgzSYvFKKr",
+          "insider": false
+        },
+        {
+          "address": "5R8KsNF9gc9XAPxAFeuDWGy6NNbR5pSMZE15BrhrFJp4",
+          "amount": 10116156686762,
+          "decimals": 6,
+          "pct": 1.0400071666878685,
+          "uiAmount": 10116156.686762,
+          "uiAmountString": "10116156.686762",
+          "owner": "H1RQiK9fpdiCQZucoiFbSQN2U9X2dCakoSFeKKgfMUaC",
+          "insider": false
+        },
+        {
+          "address": "7AmMpE6sTVp4edve9567JPWX76UyfkRaFrvuNTFC3XMA",
+          "amount": 10007356496826,
+          "decimals": 6,
+          "pct": 1.0288217945377403,
+          "uiAmount": 10007356.496826,
+          "uiAmountString": "10007356.496826",
+          "owner": "GhMxDMDe3YgkHDLYeCPrJ5CKi1N8kVYtSRpKDViG28ue",
+          "insider": false
+        },
+        {
+          "address": "JDJ7CHk9vrFdeePKxFVbJFujJnhHSkHX4oY64ivprxyR",
+          "amount": 9871029248819,
+          "decimals": 6,
+          "pct": 1.0148064605198668,
+          "uiAmount": 9871029.248819,
+          "uiAmountString": "9871029.248819",
+          "owner": "FhM7YXFGbXBqMbJpBZRwGKuiQyzZZeUWxbBBV5FvoHuM",
+          "insider": false
+        },
+        {
+          "address": "BqTFFAaAXR7WJdxag8GqQjUcw1XKcEJcdQj8Y2BZapEw",
+          "amount": 9284251226909,
+          "decimals": 6,
+          "pct": 0.9544818365606601,
+          "uiAmount": 9284251.226909,
+          "uiAmountString": "9284251.226909",
+          "owner": "Cb1KRVoNKnkowLuZnDq1yqerL3eaC4qKto87tTDUwioW",
+          "insider": false
+        },
+        {
+          "address": "2odWfAFoTP8XQNzzncsHhyauKgGsE6FcnaqiWCqAQL4S",
+          "amount": 8491124734286,
+          "decimals": 6,
+          "pct": 0.8729432382610369,
+          "uiAmount": 8491124.734286,
+          "uiAmountString": "8491124.734286",
+          "owner": "AjpoFd8a6UJN5kaRCqA9FSVGRsMfqz5nwsCr4CgR1qro",
+          "insider": false
+        },
+        {
+          "address": "DP8gRjDmnHf1UVEfgm5rcwPGv3RR6x1SKzqFbS1HXnYQ",
+          "amount": 7954493413496,
+          "decimals": 6,
+          "pct": 0.8177740236302369,
+          "uiAmount": 7954493.413496,
+          "uiAmountString": "7954493.413496",
+          "owner": "CtTqJD71iFEoF6PNwDfKDnUKzDfJWnRHtomRspZiVpJM",
+          "insider": false
+        },
+        {
+          "address": "EXNJJ444vR4U1S7cMB16qNXU8T1WoMsDRcj7UY52hCDk",
+          "amount": 7935547996417,
+          "decimals": 6,
+          "pct": 0.8158263106649133,
+          "uiAmount": 7935547.996417,
+          "uiAmountString": "7935547.996417",
+          "owner": "BQAL7pQ6yxgwCLk1GVfJvbQENw2TfRpP8nwLVxkCVCKk",
+          "insider": false
+        },
+        {
+          "address": "BKL1jRdAoXmLq78AebbSXq77VBpAeMUDGKYmsRrJSu9Q",
+          "amount": 7576599586895,
+          "decimals": 6,
+          "pct": 0.7789240631085262,
+          "uiAmount": 7576599.586895,
+          "uiAmountString": "7576599.586895",
+          "owner": "DnL1KUY1dQ7h2PgytvRrmRbA7U6y11H68XTYwJBnwCQV",
+          "insider": false
+        }
+      ],
+      "sell_route": true,
+      "sell_impact_pct_for_$10": 0.454,
+      "score": 29.8,
+      "verdict": "watch",
+      "red_flags": "insider/bundle wallets detected (RugCheck insider graph count 39, 0 in top10) | older than 6.0h (7.01h) | liquidity $38,932 < $60,000 | 5m vol $4,632 < $25,000",
+      "positives": "top10 16.72% | 3463 holders | sell route exists",
+      "sources": "ds_search,feed_telegram,gt_trending_pools",
+      "tier": "2",
+      "move_reason": "vol5m $5816",
+      "vol1m_runrate": 1163,
+      "creator": "BF7XxfmTBfPgtCZmaCqWxB3v6TTXXByTqLJArUkj1kTu",
+      "prior_launches": 0,
+      "prior_dead": 0,
+      "prior_best_mc": 0,
+      "rug_flag": false,
+      "dev_label": "no prior launches on record",
+      "insider_wallets": 39,
+      "insider_hold_pct": 12.1,
+      "bundle_pct": null,
+      "sniper_pct": null,
+      "launch_known": false,
+      "launch_wallets": 0,
+      "launch_wallets_still_holding_pct": null,
+      "sniper_wallets": null,
+      "still_holding": null,
+      "early_buy_pct": null,
+      "clustered_pct": 0,
+      "cluster_count": 0,
+      "clustered_wallets": 0,
+      "largest_cluster_pct": 0,
+      "whales_selling": 0,
+      "whales_accumulating": 0,
+      "whales": "4LZo..v7yp 3.68% flat | 73R2..ms9S 1.85% flat | 21X9..va1D 1.6% flat | BJzg..22qk 1.56% flat | DSBf..GSuP 1.54% flat",
+      "holder_changes_since_last_scan": "no change >= 0.1pp",
+      "creator_launch_pct": null,
+      "whale_detail": [
+        {
+          "owner": "4LZoNAugjYhDVHBrV8jEDTQsxtJCF15PPeyopd6Kv7yp",
+          "pct": 3.68,
+          "insider": false,
+          "recent_net_tokens": 0,
+          "recent_change_pct": 0.0,
+          "txs_checked": 5,
+          "last_tx_unix": 1795767454,
+          "trend": "flat"
+        },
+        {
+          "owner": "73R2CY8TwH2gW16vcj1QUPJ1bC4i5jurrW44w6oNms9S",
+          "pct": 1.85,
+          "insider": false,
+          "recent_net_tokens": 0,
+          "recent_change_pct": 0.0,
+          "txs_checked": 5,
+          "last_tx_unix": 1795772499,
+          "trend": "flat"
+        },
+        {
+          "owner": "21X9UukbAT8Zi3X5NoHCzwm47fVzwt9JQivhiYh5va1D",
+          "pct": 1.6,
+          "insider": false,
+          "recent_net_tokens": 0,
+          "recent_change_pct": 0.0,
+          "txs_checked": 5,
+          "last_tx_unix": 1795779832,
+          "trend": "flat"
+        },
+        {
+          "owner": "BJzgtasBwXDra52PJ2iULEASHhee8cztXzp9p7Cp22qk",
+          "pct": 1.56,
+          "insider": false,
+          "recent_net_tokens": 0,
+          "recent_change_pct": 0.0,
+          "txs_checked": 5,
+          "last_tx_unix": 1795782136,
+          "trend": "flat"
+        },
+        {
+          "owner": "DSBfmPFyhPqER7xmh3J1mDTjD2vbcfxuVhDSPXp8GSuP",
+          "pct": 1.54,
+          "insider": false,
+          "recent_net_tokens": 0,
+          "recent_change_pct": 0.0,
+          "txs_checked": 3,
+          "last_tx_unix": 1795763795,
+          "trend": "flat"
+        }
+      ],
+      "flow": {
+        "pair": "HJ4AFisW1oo8HVmyXL2QjjnAv4Y25NThse2LcpCreqtu",
+        "source": "api.geckoterminal.com/pools/.../trades",
+        "windows": {},
+        "error": "HTTP 429"
+      },
+      "flow_5m_buy_pressure": null,
+      "flow_5m_unique_buyers": null,
+      "flow_5m_large_net_usd": null,
+      "flow_5m_large_selling": null,
+      "flow_15m_unique_buyers": null,
+      "flow_15m_max_buyer_share": null,
+      "flow_15m_window_complete": null,
+      "flow_15m_trades": null,
+      "cluster_ms": 1,
+      "cluster_status": "ok",
+      "avg_position_usd": 78.48,
+      "empty_sol_holders": null,
+      "empty_sol_checked": 0,
+      "empty_sol_status": "rpc_error",
+      "size_usd": 0,
+      "size_reason": "verdict watch: rule set not met; launch block not reachable on free RPC (history too long)",
+      "_t2_profile": {
+        "launch_ms": 5176,
+        "whale_ms": 818,
+        "cluster_ms": 1,
+        "mint_ms": 9814
+      },
+      "_t2_ts": 1795782728.2987502,
+      "theme_clone": false,
+      "theme_leader": true,
+      "theme_key": null,
+      "theme_reason": null,
+      "theme_leader_mint": "7XSYaJygcuNe6Q3kPvwsJpg4ZrFL1AEUFb8kCuzppump",
+      "theme_leader_liq": 38397,
+      "chart_signals": {
+        "pool": "HJ4AFisW1oo8HVmyXL2QjjnAv4Y25NThse2LcpCreqtu",
+        "score": 38,
+        "verdict": "unfavorable",
+        "timing": "avoid_entry",
+        "signals": [
+          {
+            "id": "near_resistance",
+            "text": "just under resistance (swing high / round MC)",
+            "pts": -8.0,
+            "side": "bear"
+          },
+          {
+            "id": "above_vwap",
+            "text": "price above VWAP (most holders in profit, chasing)",
+            "pts": -5.0,
+            "side": "bull"
+          },
+          {
+            "id": "bear_marubozu",
+            "text": "full-body red candle (flush)",
+            "pts": 5.0,
+            "side": "bear"
+          },
+          {
+            "id": "ema_trend_up",
+            "text": "EMA9 above EMA20 and price above both (uptrend)",
+            "pts": -4.0,
+            "side": "bull"
+          }
+        ],
+        "exit_hints": [],
+        "summary": "full-body red candle (flush) but just under resistance (swing high / round MC), price above VWAP (most holders in profit, chasing), EMA9 above EMA20 and price above both (uptrend)",
+        "tf": "1m",
+        "bars": 240,
+        "source": "api.geckoterminal.com",
+        "error": null,
+        "mint": "7XSYaJygcuNe6Q3kPvwsJpg4ZrFL1AEUFb8kCuzppump",
+        "timing_why": [
+          "right under resistance"
+        ],
+        "meta": {
+          "bars": 240,
+          "vx": 0.02,
+          "rsi": 58.1,
+          "run15_pct": 37.4,
+          "dd30_pct": 12.3,
+          "ema9": 0.00027050474269438627,
+          "ema20": 0.0002569572716428893,
+          "vwap": 0.00017565612557844093,
+          "close": 0.0002719257963090661
+        },
+        "chg_1m_pct": -1.353,
+        "below_vwap": false,
+        "vwap_5m": 0.0001751670850007553,
+        "below_vwap_5m": false,
+        "mom_1m_up": false,
+        "prev_chg_1m_pct": 2.482,
+        "wicks": {
+          "last": [
+            {
+              "t": 1795782120,
+              "upper_ratio": 3.17,
+              "lower_ratio": 0.72,
+              "v": 6307.48325963137,
+              "near_recent_high": true,
+              "near_support": false,
+              "upper_rejection_near_high": true,
+              "lower_defense": false
+            },
+            {
+              "t": 1795782180,
+              "upper_ratio": 5.82,
+              "lower_ratio": 8.5,
+              "v": 3695.439498096568,
+              "near_recent_high": true,
+              "near_support": false,
+              "upper_rejection_near_high": true,
+              "lower_defense": false
+            },
+            {
+              "t": 1795782240,
+              "upper_ratio": 0.13,
+              "lower_ratio": 0.02,
+              "v": 2333.422592064912,
+              "near_recent_high": false,
+              "near_support": false,
+              "upper_rejection_near_high": false,
+              "lower_defense": false
+            },
+            {
+              "t": 1795782300,
+              "upper_ratio": 0.26,
+              "lower_ratio": 0.68,
+              "v": 883.7411411691577,
+              "near_recent_high": false,
+              "near_support": false,
+              "upper_rejection_near_high": false,
+              "lower_defense": false
+            },
+            {
+              "t": 1795782360,
+              "upper_ratio": 0.5,
+              "lower_ratio": 0.53,
+              "v": 2753.599338677788,
+              "near_recent_high": false,
+              "near_support": false,
+              "upper_rejection_near_high": false,
+              "lower_defense": false
+            },
+            {
+              "t": 1795782420,
+              "upper_ratio": 1.02,
+              "lower_ratio": 0.13,
+              "v": 771.9390377844563,
+              "near_recent_high": false,
+              "near_support": false,
+              "upper_rejection_near_high": false,
+              "lower_defense": false
+            },
+            {
+              "t": 1795782480,
+              "upper_ratio": 1.58,
+              "lower_ratio": 2.86,
+              "v": 2082.695723061168,
+              "near_recent_high": false,
+              "near_support": false,
+              "upper_rejection_near_high": false,
+              "lower_defense": false
+            },
+            {
+              "t": 1795782540,
+              "upper_ratio": 0.28,
+              "lower_ratio": 0.0,
+              "v": 553.649210004034,
+              "near_recent_high": false,
+              "near_support": false,
+              "upper_rejection_near_high": false,
+              "lower_defense": false
+            },
+            {
+              "t": 1795782600,
+              "upper_ratio": 0.0,
+              "lower_ratio": 1.18,
+              "v": 1172.4384239025533,
+              "near_recent_high": false,
+              "near_support": false,
+              "upper_rejection_near_high": false,
+              "lower_defense": false
+            },
+            {
+              "t": 1795782660,
+              "upper_ratio": 0.0,
+              "lower_ratio": 0.0,
+              "v": 33.430263307010236,
+              "near_recent_high": false,
+              "near_support": false,
+              "upper_rejection_near_high": false,
+              "lower_defense": false
+            }
+          ],
+          "upper_rejection_near_high_last5": 0,
+          "lower_defense_last5": 0,
+          "defending_low": null,
+          "wick_noise": "medium",
+          "wick_noise_low_volume": false,
+          "size_halve": false,
+          "block_upper_rejection": false,
+          "favor_lower_defense": false,
+          "read": "no strong rejection wicks in the last 5 bars; wick noise is medium.",
+          "recent_high": 0.0003100893933941284,
+          "recent_low": 0.00019796607341875805
+        },
+        "ms": 175
+      },
+      "x_social": {
+        "quality_posts": 0,
+        "authors": 0,
+        "impressions": 0,
+        "buzz_ok": false,
+        "trend": null,
+        "copycat": {
+          "copycat": false,
+          "reason": null,
+          "x_cas": [],
+          "official": null
+        }
+      },
+      "buzz": {
+        "n_kinds": 0,
+        "kinds": [],
+        "boost": 0,
+        "window_min": 30,
+        "sources": []
+      },
+      "narrative": {
+        "claimed": {
+          "name": "\u30ad\u30dc\u30a6",
+          "symbol": "Kibo",
+          "description": null,
+          "telegram_call_text": [
+            "$Kibo",
+            "$KIBO",
+            "$125K"
+          ],
+          "news_hooks": [],
+          "brands": [],
+          "hype_phrases": [],
+          "fomo_url": "https://dexscreener.com/solana/hj4afisw1oo8hvmyxl2qjjnav4y25nthse2lcpcreqtu",
+          "pump_url": null,
+          "dexscreener_url": "https://dexscreener.com/solana/hj4afisw1oo8hvmyxl2qjjnav4y25nthse2lcpcreqtu",
+          "websites": [
+            {
+              "label": "Website",
+              "url": "https://x.com/aws_official/status/2126135650982433123?a=yOBe1J4HLldYgXst4dU&s=20"
+            }
+          ],
+          "socials": [
+            {
+              "type": "twitter",
+              "url": "https://x.com/early404/status/2126184901430980810"
+            }
+          ]
+        },
+        "reality": {
+          "website_resolves": [
+            {
+              "url": "https://x.com/aws_official/status/2126135650982433123?a=yOBe1J4HLldYgXst4dU&s=20",
+              "host": "x.com",
+              "ok": false,
+              "status": null,
+              "age_days": null,
+              "age_note": null,
+              "borrowed": true
+            }
+          ],
+          "domain_age": [],
+          "x_handle": "early404",
+          "x_handle_resolves": {
+            "ok": false,
+            "borrowed": true,
+            "url": "https://x.com/early404/status/2126184901430980810"
+          },
+          "x_posts": 0,
+          "x_posts_checked": "x_social.json",
+          "telegram_mentions": 3,
+          "reddit_mentions": 0,
+          "buzz_kinds": [],
+          "dexscreener_boosts": 0,
+          "paid_promotion": false,
+          "notes": [],
+          "x_authors": 0,
+          "x_impressions": 0
+        },
+        "flags": [
+          "listed website is a tweet (https://x.com/aws_official/status/2126135650982433123?a=yOBe1J4HLldYgXst4dU&s=20)",
+          "X link is a tweet, not an official profile (https://x.com/early404/status/2126184901430980810)",
+          "influencer-only call so far (single social lane, possible exit liquidity)"
+        ],
+        "severe": [
+          "listed website is someone else's tweet, not a project site (borrowed socials)",
+          "official X/social link is someone else's tweet, not a project account (borrowed socials)"
+        ],
+        "narrative_match": 2,
+        "severity": "hard_no",
+        "penalty": -10,
+        "hard_no": true,
+        "hard_no_reason": "listed website is someone else's tweet, not a project site (borrowed socials); official X/social link is someone else's tweet, not a project account (borrowed socials)",
+        "updated": "2026-11-27T12:32:08+00:00"
+      },
+      "confidence": 45,
+      "confidence_notes": [
+        "narrative hard_no: -10 confidence (listed website is a tweet (https://x.com/aws_official/status/2126135650982433123?a=yOBe1J4HLldYgXst4dU&s=20); X link is a tweet, not an official profile (https://x.com/early404/status/2126184901430980810))"
+      ],
+      "confidence_raw": 45.25,
       "moving": true
     },
     {
@@ -748,24 +1472,24 @@
       "name": "Cate Inu ",
       "mint": "CvXQ9qEriGgTbMWyF8L1U7oqn9ev8A49N1dzNE8cpump",
       "dex": "pumpswap",
-      "age_h": 13.96,
-      "mc_usd": 145431,
-      "liq_usd": 33538,
-      "liq_to_mc": 0.231,
-      "vol5m": 70,
-      "vol1h": 1584,
-      "vol6h": 43575,
-      "vol24h": 204241,
-      "buys5m": 2,
+      "age_h": 14.12,
+      "mc_usd": 142350,
+      "liq_usd": 33088,
+      "liq_to_mc": 0.232,
+      "vol5m": 192,
+      "vol1h": 2079,
+      "vol6h": 39354,
+      "vol24h": 204856,
+      "buys5m": 6,
       "sells5m": 3,
-      "buys1h": 37,
-      "sells1h": 17,
-      "buy_ratio5m": 0.4,
-      "spike_5m_vs_1h": 0.53,
-      "chg5m": 1.64,
-      "chg1h": 54.09,
-      "chg6h": -25.8,
-      "chg24h": 217,
+      "buys1h": 44,
+      "sells1h": 22,
+      "buy_ratio5m": 0.67,
+      "spike_5m_vs_1h": 1.11,
+      "chg5m": -2.21,
+      "chg1h": 44.2,
+      "chg6h": -34.65,
+      "chg24h": 211,
       "boosts": 100,
       "socials": 2,
       "websites": [
@@ -788,7 +1512,7 @@
       "url": "https://dexscreener.com/solana/yauaveovue4y2kpfnqht11c5jgwoyyidqazeagvgyg4",
       "pair": "YAuaVEoVUE4y2KPFNQht11c5jgwoyYiDqaZeagVgyG4",
       "rc_score": 1,
-      "holders": 1951,
+      "holders": 1950,
       "mint_auth": false,
       "freeze_auth": false,
       "rugged": false,
@@ -796,7 +1520,7 @@
       "launchpad": "pump_fun",
       "token_program": "Token-2022",
       "risks": "",
-      "top10_pct": 23.92,
+      "top10_pct": 23.93,
       "dev_pct": 0.0,
       "insiders_in_top10": 0,
       "lp_locked_pct": 100,
@@ -893,11 +1617,11 @@
         },
         {
           "address": "556tb2kjiYa2opoX1wYXmiscB5YHP9EjaCpj6RkLZ1Ee",
-          "amount": 12891113970738,
+          "amount": 12965947938580,
           "decimals": 6,
-          "pct": 1.3254574902342144,
-          "uiAmount": 12891113.970738,
-          "uiAmountString": "12891113.970738",
+          "pct": 1.3331518790531542,
+          "uiAmount": 12965947.93858,
+          "uiAmountString": "12965947.93858",
           "owner": "AsR2KtHxmwVqP58o6w2V8zqfjDtsAJwYtw7FDWs15AgQ",
           "insider": false
         },
@@ -973,35 +1697,35 @@
         },
         {
           "address": "6KBuVHvSXFy6ueqjcDvBRTfSerVFkLKeib7r6LATLjWL",
-          "amount": 7885864428428,
+          "amount": 7886167689315,
           "decimals": 6,
-          "pct": 0.8108203912677889,
-          "uiAmount": 7885864.428428,
-          "uiAmountString": "7885864.428428",
+          "pct": 0.8108515723910869,
+          "uiAmount": 7886167.689315,
+          "uiAmountString": "7886167.689315",
           "owner": "5RL56TB1Aa6PDTDwXggojcrBgtJt9WJVVu5U86c4nPKD",
           "insider": false
         },
         {
-          "address": "6Vr1JfNNap2aTppLq13g69YjjPencCiMxAPdgNXcRu7W",
-          "amount": 5992742086047,
+          "address": "5WTfde45rh3sR97jqx8Zj8Q3usvHUYLb93RMGwGxhPsQ",
+          "amount": 7759473477123,
           "decimals": 6,
-          "pct": 0.6161705577208604,
-          "uiAmount": 5992742.086047,
-          "uiAmountString": "5992742.086047",
-          "owner": "5MznEkckMckkEgGX6R7XLTN3XhFQmH41kx2QhcbcghmF",
+          "pct": 0.7978249407981622,
+          "uiAmount": 7759473.477123,
+          "uiAmountString": "7759473.477123",
+          "owner": "67VCGv5f7CF4iw2XwKhV4hB43WRHyCn8RmSWzypsjFV",
           "insider": false
         }
       ],
       "sell_route": true,
-      "sell_impact_pct_for_$10": 1.618,
+      "sell_impact_pct_for_$10": 1.26,
       "score": 29.8,
       "verdict": "watch",
-      "red_flags": "insider/bundle wallets detected (RugCheck insider graph count 23, 0 in top10) | older than 6.0h (13.96h) | liquidity $33,538 < $60,000 | 5m vol $70 < $25,000",
-      "positives": "top10 23.92% | 1951 holders | sell route exists",
+      "red_flags": "insider/bundle wallets detected (RugCheck insider graph count 23, 0 in top10) | older than 6.0h (14.12h) | liquidity $33,088 < $60,000 | 5m vol $192 < $25,000",
+      "positives": "top10 23.93% | 1950 holders | sell route exists",
       "sources": "ds_boost,ds_boost_top,ds_search,feed_dexscreener+telegram",
       "tier": "2",
       "move_reason": "",
-      "vol1m_runrate": 14,
+      "vol1m_runrate": 38,
       "creator": "Fra46JTHnKrNt7YD4PdHKPcAEBpKCzi5VF4jLzmatKK4",
       "prior_launches": 0,
       "prior_dead": 0,
@@ -1018,10 +1742,10 @@
       "sniper_wallets": null,
       "still_holding": null,
       "early_buy_pct": null,
-      "clustered_pct": 6.79,
+      "clustered_pct": 7.58,
       "cluster_count": 1,
-      "clustered_wallets": 2,
-      "largest_cluster_pct": 6.79,
+      "clustered_wallets": 3,
+      "largest_cluster_pct": 7.58,
       "whales_selling": 0,
       "whales_accumulating": 2,
       "whales": "2M2v..ENNZ 5.28% accumulating | C1sr..7WQA 2.88% flat | 4s9s..cR1n 2.77% flat | 6Wym..XqDo 2.69% accumulating | CddE..LJuN 2.44% flat",
@@ -1145,25 +1869,25 @@
       "flow_15m_trades": 0,
       "cluster_ms": 1,
       "cluster_status": "ok",
-      "avg_position_usd": 74.54,
+      "avg_position_usd": 73.0,
       "empty_sol_holders": null,
       "empty_sol_checked": 0,
       "empty_sol_status": "rpc_error",
       "size_usd": 0,
       "size_reason": "verdict watch: rule set not met; launch block not reachable on free RPC (history too long); only 0 unique buyers in 15m (need 30) (15m feed may be truncated)",
       "_t2_profile": {
-        "launch_ms": 6298,
-        "whale_ms": 850,
+        "launch_ms": 4249,
+        "whale_ms": 757,
         "cluster_ms": 1,
-        "mint_ms": 11020
+        "mint_ms": 8648
       },
-      "_t2_ts": 1795782189.9416125,
+      "_t2_ts": 1795782787.456294,
       "theme_clone": false,
       "theme_leader": true,
       "theme_key": null,
       "theme_reason": null,
       "theme_leader_mint": "CvXQ9qEriGgTbMWyF8L1U7oqn9ev8A49N1dzNE8cpump",
-      "theme_leader_liq": 33538,
+      "theme_leader_liq": 33088,
       "chart_signals": {
         "pool": "2soH2gSzQMNPZnUSo3YqJuG2sxQqWk9wgBnjTJzDj2ZW",
         "score": 58,
@@ -1359,7 +2083,7 @@
           "recent_high": 0.0018998175680928924,
           "recent_low": 7.078839103319298e-05
         },
-        "ms": 1054
+        "ms": 954
       },
       "x_social": {
         "quality_posts": 0,
@@ -1386,13 +2110,13 @@
             "kind": "dexscreener",
             "source": "token-boosts/top/v1",
             "url": "https://api.dexscreener.com/token-boosts/top/v1",
-            "t": "2026-11-27T12:21:32+00:00"
+            "t": "2026-11-27T12:31:33+00:00"
           },
           {
             "kind": "dexscreener",
             "source": "token-boosts/latest/v1",
             "url": "https://api.dexscreener.com/token-boosts/latest/v1",
-            "t": "2026-11-27T12:21:32+00:00"
+            "t": "2026-11-27T12:31:33+00:00"
           }
         ]
       },
@@ -1470,7 +2194,7 @@
         "penalty": 0,
         "hard_no": false,
         "hard_no_reason": null,
-        "updated": "2026-11-27T12:23:11+00:00"
+        "updated": "2026-11-27T12:33:08+00:00"
       },
       "confidence": 54,
       "confidence_notes": [],
@@ -1478,386 +2202,41 @@
       "moving": false
     },
     {
-      "mint": "7XSYaJygcuNe6Q3kPvwsJpg4ZrFL1AEUFb8kCuzppump",
-      "symbol": "Kibo",
-      "name": "\u30ad\u30dc\u30a6",
+      "mint": "32rBxcFjCFnyqZ41CEPM5AL67X1dcw8w83vZt6Kxpump",
+      "symbol": "PAIR",
+      "name": "Paircoin",
       "dex": "pumpswap",
-      "pair": "HJ4AFisW1oo8HVmyXL2QjjnAv4Y25NThse2LcpCreqtu",
-      "url": "https://dexscreener.com/solana/hj4afisw1oo8hvmyxl2qjjnav4y25nthse2lcpcreqtu",
-      "age_h": 6.87,
-      "liq_usd": 39894,
-      "vol5m": 9124,
-      "vol1h": 120225,
-      "vol6h": 705658,
-      "vol24h": 967839,
-      "vol1m_runrate": 1825,
-      "buys5m": 65,
-      "sells5m": 102,
-      "buy_ratio5m": 0.39,
-      "chg5m": 41.72,
-      "chg1h": 36.2,
-      "chg6h": 1635,
+      "pair": "qkiYfkcm2QGfpNbEpuXvA5wiXq4F6ZdUWnZk2Y19cym",
+      "url": "https://dexscreener.com/solana/qkiyfkcm2qgfpnbepuxva5wixq4f6zduwnzk2y19cym",
+      "age_h": 23.13,
+      "liq_usd": 15896,
+      "vol5m": 173,
+      "vol1h": 3825,
+      "vol6h": 30198,
+      "vol24h": 2678948,
+      "vol1m_runrate": 35,
+      "buys5m": 4,
+      "sells5m": 3,
+      "buy_ratio5m": 0.57,
+      "chg5m": -1.28,
+      "chg1h": 15.5,
+      "chg6h": -13.05,
       "mint_auth_open": false,
       "freeze_auth_set": false,
-      "lp_locked_pct": 81.0,
+      "lp_locked_pct": 91.7,
       "rc_score_summary": 1,
-      "websites": [
-        {
-          "url": "https://x.com/aws_official/status/2126135650982433123?a=yOBe1J4HLldYgXst4dU&s=20",
-          "label": "Website"
-        }
-      ],
+      "websites": [],
       "social_links": [
         {
-          "url": "https://x.com/early404/status/2126184901430980810",
+          "url": "https://x.com/packletack/status/2125941964868649205",
           "type": "twitter"
-        }
-      ],
-      "description": null,
-      "tier1_flags": [],
-      "moving": true,
-      "move_reason": "vol5m $9124, chg5m 41.72%",
-      "sources": "ds_search,feed_telegram",
-      "tier": "1",
-      "verdict": "watch",
-      "score": 0,
-      "size_usd": 0,
-      "size_reason": "vol5m $9124, chg5m 41.72%",
-      "red_flags": "",
-      "theme_clone": false,
-      "theme_leader": true,
-      "theme_key": null,
-      "theme_reason": null,
-      "theme_leader_mint": "7XSYaJygcuNe6Q3kPvwsJpg4ZrFL1AEUFb8kCuzppump",
-      "theme_leader_liq": 39894,
-      "chart_signals": {
-        "pool": "HJ4AFisW1oo8HVmyXL2QjjnAv4Y25NThse2LcpCreqtu",
-        "score": 36,
-        "verdict": "unfavorable",
-        "timing": "avoid_entry",
-        "signals": [
-          {
-            "id": "above_vwap",
-            "text": "price above VWAP (most holders in profit, chasing)",
-            "pts": -5.0,
-            "side": "bull"
-          },
-          {
-            "id": "ema_trend_up",
-            "text": "EMA9 above EMA20 and price above both (uptrend)",
-            "pts": -4.0,
-            "side": "bull"
-          },
-          {
-            "id": "ema_cross_up",
-            "text": "EMA9 just crossed above EMA20",
-            "pts": -4.0,
-            "side": "bull"
-          },
-          {
-            "id": "upper_rejection_at_res",
-            "text": "long upper rejection wick at resistance (sell pressure)",
-            "pts": -1.0,
-            "side": "bear"
-          },
-          {
-            "id": "breakout_vol",
-            "text": "breakout above the 20-bar high on 3.9x volume",
-            "pts": 0.0,
-            "side": "bull"
-          }
-        ],
-        "exit_hints": [],
-        "summary": "but price above VWAP (most holders in profit, chasing), EMA9 above EMA20 and price above both (uptrend), EMA9 just crossed above EMA20",
-        "tf": "1m",
-        "bars": 239,
-        "source": "api.geckoterminal.com",
-        "error": null,
-        "mint": "7XSYaJygcuNe6Q3kPvwsJpg4ZrFL1AEUFb8kCuzppump",
-        "timing_why": [
-          "long upper rejection wick at resistance"
-        ],
-        "meta": {
-          "bars": 239,
-          "vx": 3.93,
-          "rsi": 70.3,
-          "run15_pct": 46.8,
-          "dd30_pct": 6.4,
-          "ema9": 0.0002383161786462643,
-          "ema20": 0.00022822169884558583,
-          "vwap": 0.0001696255815679686,
-          "close": 0.00029011089606357
-        },
-        "chg_1m_pct": 2.222,
-        "below_vwap": false,
-        "vwap_5m": 0.00016978732209789108,
-        "below_vwap_5m": false,
-        "mom_1m_up": true,
-        "prev_chg_1m_pct": 32.254,
-        "wicks": {
-          "last": [
-            {
-              "t": 1795781580,
-              "upper_ratio": 0.96,
-              "lower_ratio": 0.0,
-              "v": 1115.159965937712,
-              "near_recent_high": false,
-              "near_support": true,
-              "upper_rejection_near_high": false,
-              "lower_defense": false
-            },
-            {
-              "t": 1795781640,
-              "upper_ratio": 0.0,
-              "lower_ratio": 1.88,
-              "v": 1112.2761292664147,
-              "near_recent_high": false,
-              "near_support": true,
-              "upper_rejection_near_high": false,
-              "lower_defense": false
-            },
-            {
-              "t": 1795781700,
-              "upper_ratio": 1.69,
-              "lower_ratio": 2.4,
-              "v": 556.0374318166687,
-              "near_recent_high": false,
-              "near_support": true,
-              "upper_rejection_near_high": false,
-              "lower_defense": true
-            },
-            {
-              "t": 1795781760,
-              "upper_ratio": 0.99,
-              "lower_ratio": 0.74,
-              "v": 254.2960905776478,
-              "near_recent_high": false,
-              "near_support": true,
-              "upper_rejection_near_high": false,
-              "lower_defense": false
-            },
-            {
-              "t": 1795781820,
-              "upper_ratio": 0.33,
-              "lower_ratio": 0.22,
-              "v": 1511.1793650925451,
-              "near_recent_high": false,
-              "near_support": true,
-              "upper_rejection_near_high": false,
-              "lower_defense": false
-            },
-            {
-              "t": 1795781880,
-              "upper_ratio": 0.15,
-              "lower_ratio": 0.0,
-              "v": 577.5211379705867,
-              "near_recent_high": false,
-              "near_support": true,
-              "upper_rejection_near_high": false,
-              "lower_defense": false
-            },
-            {
-              "t": 1795781940,
-              "upper_ratio": 12.03,
-              "lower_ratio": 36.67,
-              "v": 533.4860799647165,
-              "near_recent_high": false,
-              "near_support": true,
-              "upper_rejection_near_high": false,
-              "lower_defense": true
-            },
-            {
-              "t": 1795782000,
-              "upper_ratio": 0.41,
-              "lower_ratio": 0.0,
-              "v": 857.0716820451491,
-              "near_recent_high": false,
-              "near_support": true,
-              "upper_rejection_near_high": false,
-              "lower_defense": false
-            },
-            {
-              "t": 1795782060,
-              "upper_ratio": 0.05,
-              "lower_ratio": 0.02,
-              "v": 5945.4939585570055,
-              "near_recent_high": false,
-              "near_support": true,
-              "upper_rejection_near_high": false,
-              "lower_defense": false
-            },
-            {
-              "t": 1795782120,
-              "upper_ratio": 3.17,
-              "lower_ratio": 0.72,
-              "v": 6307.48325963137,
-              "near_recent_high": true,
-              "near_support": false,
-              "upper_rejection_near_high": true,
-              "lower_defense": false
-            }
-          ],
-          "upper_rejection_near_high_last5": 1,
-          "lower_defense_last5": 1,
-          "defending_low": 0.0002030810802188095,
-          "wick_noise": "high",
-          "wick_noise_low_volume": false,
-          "size_halve": false,
-          "block_upper_rejection": false,
-          "favor_lower_defense": true,
-          "read": "1 long upper rejection wick(s) near the recent high in the last 5 bars; 1 lower wick(s) defending support; wick noise is high.",
-          "recent_high": 0.0003100893933941284,
-          "recent_low": 0.00019758706521543133
-        },
-        "ms": 102
-      },
-      "x_social": {
-        "quality_posts": 0,
-        "authors": 0,
-        "impressions": 0,
-        "buzz_ok": false,
-        "trend": null,
-        "copycat": {
-          "copycat": false,
-          "reason": null,
-          "x_cas": [],
-          "official": null
-        }
-      },
-      "buzz": {
-        "n_kinds": 0,
-        "kinds": [],
-        "boost": 0,
-        "window_min": 30,
-        "sources": []
-      },
-      "narrative": {
-        "claimed": {
-          "name": "\u30ad\u30dc\u30a6",
-          "symbol": "Kibo",
-          "description": null,
-          "telegram_call_text": [
-            "$Kibo",
-            "$KIBO",
-            "$125K"
-          ],
-          "news_hooks": [],
-          "brands": [],
-          "hype_phrases": [],
-          "fomo_url": "https://dexscreener.com/solana/hj4afisw1oo8hvmyxl2qjjnav4y25nthse2lcpcreqtu",
-          "pump_url": null,
-          "dexscreener_url": "https://dexscreener.com/solana/hj4afisw1oo8hvmyxl2qjjnav4y25nthse2lcpcreqtu",
-          "websites": [
-            {
-              "label": "Website",
-              "url": "https://x.com/aws_official/status/2126135650982433123?a=yOBe1J4HLldYgXst4dU&s=20"
-            }
-          ],
-          "socials": [
-            {
-              "type": "twitter",
-              "url": "https://x.com/early404/status/2126184901430980810"
-            }
-          ]
-        },
-        "reality": {
-          "website_resolves": [
-            {
-              "url": "https://x.com/aws_official/status/2126135650982433123?a=yOBe1J4HLldYgXst4dU&s=20",
-              "host": "x.com",
-              "ok": false,
-              "status": null,
-              "age_days": null,
-              "age_note": null,
-              "borrowed": true
-            }
-          ],
-          "domain_age": [],
-          "x_handle": "early404",
-          "x_handle_resolves": {
-            "ok": false,
-            "borrowed": true,
-            "url": "https://x.com/early404/status/2126184901430980810"
-          },
-          "x_posts": 0,
-          "x_posts_checked": "x_social.json",
-          "telegram_mentions": 3,
-          "reddit_mentions": 0,
-          "buzz_kinds": [],
-          "dexscreener_boosts": 0,
-          "paid_promotion": false,
-          "notes": [],
-          "x_authors": 0,
-          "x_impressions": 0
-        },
-        "flags": [
-          "listed website is a tweet (https://x.com/aws_official/status/2126135650982433123?a=yOBe1J4HLldYgXst4dU&s=20)",
-          "X link is a tweet, not an official profile (https://x.com/early404/status/2126184901430980810)",
-          "influencer-only call so far (single social lane, possible exit liquidity)"
-        ],
-        "severe": [
-          "listed website is someone else's tweet, not a project site (borrowed socials)",
-          "official X/social link is someone else's tweet, not a project account (borrowed socials)"
-        ],
-        "narrative_match": 2,
-        "severity": "hard_no",
-        "penalty": -10,
-        "hard_no": true,
-        "hard_no_reason": "listed website is someone else's tweet, not a project site (borrowed socials); official X/social link is someone else's tweet, not a project account (borrowed socials)",
-        "updated": "2026-11-27T12:23:28+00:00"
-      },
-      "confidence": 44,
-      "confidence_notes": [
-        "wicks +5: lower wicks defending support",
-        "narrative hard_no: -10 confidence (listed website is a tweet (https://x.com/aws_official/status/2126135650982433123?a=yOBe1J4HLldYgXst4dU&s=20); X link is a tweet, not an official profile (https://x.com/early404/status/2126184901430980810))"
-      ],
-      "confidence_raw": 43.56
-    },
-    {
-      "mint": "HpKjCnvJbgZ2ymjDvae5ZZ29t21FqECWN8ohWCFcpump",
-      "symbol": "SHIA",
-      "name": "Satoshia Coin",
-      "dex": "pumpswap",
-      "pair": "5cbwmsUeBXRkGA2UBgHdQYSGcSxo85dc5MVENaZgdbpP",
-      "url": "https://dexscreener.com/solana/5cbwmsuebxrkga2ubghdqysgcsxo85dc5mvenazgdbpp",
-      "age_h": 15.3,
-      "liq_usd": 15767,
-      "vol5m": 75,
-      "vol1h": 82,
-      "vol6h": 622,
-      "vol24h": 8814,
-      "vol1m_runrate": 15,
-      "buys5m": 0,
-      "sells5m": 2,
-      "buy_ratio5m": 0.0,
-      "chg5m": -1.68,
-      "chg1h": -3.2,
-      "chg6h": 1.34,
-      "mint_auth_open": false,
-      "freeze_auth_set": false,
-      "lp_locked_pct": 100,
-      "rc_score_summary": 45,
-      "websites": [
-        {
-          "url": "https://satoshiacoin.com/",
-          "label": "Website"
-        }
-      ],
-      "social_links": [
-        {
-          "url": "https://x.com/satoshiacoin",
-          "type": "twitter"
-        },
-        {
-          "url": "https://t.me/satoshiacoinchat",
-          "type": "telegram"
         }
       ],
       "description": null,
       "tier1_flags": [],
       "moving": false,
       "move_reason": "",
-      "sources": "ds_boost,ds_boost_top",
+      "sources": "feed_geckoterminal+telegram",
       "tier": "1",
       "verdict": "watch",
       "score": 0,
@@ -1868,1344 +2247,26 @@
       "theme_leader": true,
       "theme_key": null,
       "theme_reason": null,
-      "theme_leader_mint": "HpKjCnvJbgZ2ymjDvae5ZZ29t21FqECWN8ohWCFcpump",
-      "theme_leader_liq": 15767,
+      "theme_leader_mint": "32rBxcFjCFnyqZ41CEPM5AL67X1dcw8w83vZt6Kxpump",
+      "theme_leader_liq": 15896,
       "chart_signals": {
-        "pool": "5cbwmsUeBXRkGA2UBgHdQYSGcSxo85dc5MVENaZgdbpP",
-        "score": 47,
-        "verdict": "neutral",
+        "pool": "qkiYfkcm2QGfpNbEpuXvA5wiXq4F6ZdUWnZk2Y19cym",
+        "score": 26,
+        "verdict": "unfavorable",
         "timing": "avoid_entry",
         "signals": [
           {
             "id": "near_resistance",
-            "text": "just under resistance (prior high)",
+            "text": "just under resistance (swing high / round MC)",
             "pts": -8.0,
             "side": "bear"
           },
           {
-            "id": "above_vwap",
-            "text": "price above VWAP (most holders in profit, chasing)",
-            "pts": -5.0,
-            "side": "bull"
-          },
-          {
-            "id": "bear_marubozu",
-            "text": "full-body red candle (flush)",
-            "pts": 5.0,
+            "id": "volume_fade_at_high",
+            "text": "volume fading near the high",
+            "pts": -7.0,
             "side": "bear"
           },
-          {
-            "id": "rsi_oversold",
-            "text": "RSI 7 (oversold)",
-            "pts": 3.0,
-            "side": "bull"
-          },
-          {
-            "id": "lower_highs",
-            "text": "lower highs",
-            "pts": 2.0,
-            "side": "bear"
-          },
-          {
-            "id": "ema_trend_down",
-            "text": "EMA9 below EMA20 and price below EMA20 (downtrend)",
-            "pts": 0.0,
-            "side": "bear"
-          }
-        ],
-        "exit_hints": [],
-        "summary": "full-body red candle (flush) + RSI 7 (oversold) + lower highs but just under resistance (prior high), price above VWAP (most holders in profit, chasing)",
-        "tf": "1m",
-        "bars": 916,
-        "source": "api.geckoterminal.com",
-        "error": null,
-        "mint": "HpKjCnvJbgZ2ymjDvae5ZZ29t21FqECWN8ohWCFcpump",
-        "timing_why": [
-          "right under resistance"
-        ],
-        "meta": {
-          "bars": 916,
-          "vx": 0.8,
-          "rsi": 7.4,
-          "run15_pct": 0.0,
-          "dd30_pct": 3.2,
-          "ema9": 5.755104746449808e-05,
-          "ema20": 5.7873888540111774e-05,
-          "vwap": 4.5538024665857806e-05,
-          "close": 5.656558251096721e-05
-        },
-        "chg_1m_pct": -0.824,
-        "below_vwap": false,
-        "vwap_5m": 4.6553767532470096e-05,
-        "below_vwap_5m": false,
-        "mom_1m_up": false,
-        "prev_chg_1m_pct": 0.0,
-        "wicks": {
-          "last": [
-            {
-              "t": 1795776000,
-              "upper_ratio": 0.0,
-              "lower_ratio": 0.0,
-              "v": 3.0755399211904635,
-              "near_recent_high": true,
-              "near_support": false,
-              "upper_rejection_near_high": false,
-              "lower_defense": false
-            },
-            {
-              "t": 1795776180,
-              "upper_ratio": 0.0,
-              "lower_ratio": 0.0,
-              "v": 2.9590267020741914,
-              "near_recent_high": true,
-              "near_support": false,
-              "upper_rejection_near_high": false,
-              "lower_defense": false
-            },
-            {
-              "t": 1795776720,
-              "upper_ratio": 0.0,
-              "lower_ratio": 0.0,
-              "v": 1.8826140974745014,
-              "near_recent_high": true,
-              "near_support": false,
-              "upper_rejection_near_high": false,
-              "lower_defense": false
-            },
-            {
-              "t": 1795778100,
-              "upper_ratio": 0.0,
-              "lower_ratio": 0.0,
-              "v": 31.94823595562604,
-              "near_recent_high": true,
-              "near_support": false,
-              "upper_rejection_near_high": false,
-              "lower_defense": false
-            },
-            {
-              "t": 1795778160,
-              "upper_ratio": 0.0,
-              "lower_ratio": 0.0,
-              "v": 1.8380768223384603,
-              "near_recent_high": true,
-              "near_support": false,
-              "upper_rejection_near_high": false,
-              "lower_defense": false
-            },
-            {
-              "t": 1795778220,
-              "upper_ratio": 0.0,
-              "lower_ratio": 0.0,
-              "v": 2.957192261889975,
-              "near_recent_high": true,
-              "near_support": false,
-              "upper_rejection_near_high": false,
-              "lower_defense": false
-            },
-            {
-              "t": 1795780260,
-              "upper_ratio": 0.0,
-              "lower_ratio": 0.0,
-              "v": 2.9005670653952755,
-              "near_recent_high": true,
-              "near_support": false,
-              "upper_rejection_near_high": false,
-              "lower_defense": false
-            },
-            {
-              "t": 1795780380,
-              "upper_ratio": 0.0,
-              "lower_ratio": 0.0,
-              "v": 2.9579893072696524,
-              "near_recent_high": true,
-              "near_support": false,
-              "upper_rejection_near_high": false,
-              "lower_defense": false
-            },
-            {
-              "t": 1795781880,
-              "upper_ratio": 0.0,
-              "lower_ratio": 0.0,
-              "v": 71.65310210645754,
-              "near_recent_high": true,
-              "near_support": false,
-              "upper_rejection_near_high": false,
-              "lower_defense": false
-            },
-            {
-              "t": 1795782000,
-              "upper_ratio": 0.0,
-              "lower_ratio": 0.0,
-              "v": 2.87359875289143,
-              "near_recent_high": false,
-              "near_support": false,
-              "upper_rejection_near_high": false,
-              "lower_defense": false
-            }
-          ],
-          "upper_rejection_near_high_last5": 0,
-          "lower_defense_last5": 0,
-          "defending_low": null,
-          "wick_noise": "low",
-          "wick_noise_low_volume": false,
-          "size_halve": false,
-          "block_upper_rejection": false,
-          "favor_lower_defense": false,
-          "read": "no strong rejection wicks in the last 5 bars; wick noise is low.",
-          "recent_high": 5.901813803805971e-05,
-          "recent_low": 5.442099185559456e-05
-        },
-        "ms": 48
-      },
-      "x_social": {
-        "quality_posts": 0,
-        "authors": 0,
-        "impressions": 0,
-        "buzz_ok": false,
-        "trend": null,
-        "copycat": {
-          "copycat": false,
-          "reason": null,
-          "x_cas": [],
-          "official": null
-        }
-      },
-      "buzz": {
-        "n_kinds": 1,
-        "kinds": [
-          "dexscreener"
-        ],
-        "boost": 0,
-        "window_min": 30,
-        "sources": [
-          {
-            "kind": "dexscreener",
-            "source": "token-boosts/top/v1",
-            "url": "https://api.dexscreener.com/token-boosts/top/v1",
-            "t": "2026-11-27T12:21:32+00:00"
-          },
-          {
-            "kind": "dexscreener",
-            "source": "token-boosts/latest/v1",
-            "url": "https://api.dexscreener.com/token-boosts/latest/v1",
-            "t": "2026-11-27T12:21:32+00:00"
-          }
-        ]
-      },
-      "narrative": {
-        "claimed": {
-          "name": "Satoshia Coin",
-          "symbol": "SHIA",
-          "description": null,
-          "telegram_call_text": [],
-          "news_hooks": [],
-          "brands": [],
-          "hype_phrases": [],
-          "fomo_url": "https://dexscreener.com/solana/5cbwmsuebxrkga2ubghdqysgcsxo85dc5mvenazgdbpp",
-          "pump_url": null,
-          "dexscreener_url": "https://dexscreener.com/solana/5cbwmsuebxrkga2ubghdqysgcsxo85dc5mvenazgdbpp",
-          "websites": [
-            {
-              "label": "Website",
-              "url": "https://satoshiacoin.com/"
-            }
-          ],
-          "socials": [
-            {
-              "type": "twitter",
-              "url": "https://x.com/satoshiacoin"
-            },
-            {
-              "type": "telegram",
-              "url": "https://t.me/satoshiacoinchat"
-            }
-          ]
-        },
-        "reality": {
-          "website_resolves": [
-            {
-              "url": "https://satoshiacoin.com/",
-              "host": "satoshiacoin.com",
-              "ok": true,
-              "status": 200,
-              "age_days": 5,
-              "age_note": "registered 5d ago (2026-11-21)",
-              "error": null
-            }
-          ],
-          "domain_age": [],
-          "x_handle": "satoshiacoin",
-          "x_handle_resolves": {
-            "ok": true,
-            "status": 200,
-            "error": null,
-            "url": "https://x.com/satoshiacoin"
-          },
-          "x_posts": 0,
-          "x_posts_checked": "x_social.json",
-          "telegram_mentions": 0,
-          "reddit_mentions": 0,
-          "buzz_kinds": [
-            "dexscreener"
-          ],
-          "dexscreener_boosts": 0,
-          "paid_promotion": false,
-          "notes": [
-            "X URL responded; existence still confirmed via x_results when available"
-          ],
-          "x_authors": 0,
-          "x_impressions": 0
-        },
-        "flags": [
-          "website domain is brand-new (5 days old)"
-        ],
-        "severe": [],
-        "narrative_match": 59,
-        "severity": "caution",
-        "penalty": -10,
-        "hard_no": false,
-        "hard_no_reason": null,
-        "updated": "2026-11-27T12:23:28+00:00"
-      },
-      "confidence": 42,
-      "confidence_notes": [
-        "narrative caution: -10 confidence (website domain is brand-new (5 days old))"
-      ],
-      "confidence_raw": 41.5
-    },
-    {
-      "symbol": "Salecat",
-      "name": "Cat on Sale",
-      "mint": "BFLRy1dMqALUz7WFoaXHXdZSJdqEJZnndD7yqz56pump",
-      "dex": "pumpswap",
-      "age_h": 0.67,
-      "mc_usd": 51880,
-      "liq_usd": 17496,
-      "liq_to_mc": 0.308,
-      "vol5m": 27260,
-      "vol1h": 201266,
-      "vol6h": 189887,
-      "vol24h": 189887,
-      "buys5m": 843,
-      "sells5m": 424,
-      "buys1h": 5533,
-      "sells1h": 3062,
-      "buy_ratio5m": 0.67,
-      "spike_5m_vs_1h": 1.29,
-      "chg5m": 12.2,
-      "chg1h": 99.88,
-      "chg6h": 71.02,
-      "chg24h": 71.02,
-      "boosts": 0,
-      "socials": 1,
-      "websites": [],
-      "social_links": [
-        {
-          "url": "https://x.com/0xAliix/status/2126278947591917987",
-          "type": "twitter"
-        }
-      ],
-      "description": null,
-      "url": "https://dexscreener.com/solana/h56ahqeblsqdbkxnfx2dherkvmcwtxcgdah1enccjbr3",
-      "pair": "H56AHqebLsQDBKxNfX2dhERkVMCWtxCGdah1eNcCJbR3",
-      "rc_score": 1,
-      "holders": 683,
-      "mint_auth": false,
-      "freeze_auth": false,
-      "rugged": false,
-      "insider_networks": 10,
-      "launchpad": "pump_fun",
-      "token_program": "Token-2022",
-      "risks": "",
-      "top10_pct": 7.24,
-      "dev_pct": 0.0,
-      "insiders_in_top10": 0,
-      "lp_locked_pct": 100,
-      "_nonpool": [
-        {
-          "address": "CTgemSvrECMU2mqTeHH5ZntoUoSms5z6zGzjB2PMb6MX",
-          "amount": 10326922738047,
-          "decimals": 6,
-          "pct": 1.0803692979884014,
-          "uiAmount": 9681490.06692,
-          "uiAmountString": "10326922.738047",
-          "owner": "2bGWFeGXj6GQSFeZEjNdqSXsPb5crYndYrWUCzyu7u8f",
-          "insider": false
-        },
-        {
-          "address": "76suWvgL8QRxdkZUTLmKqqVs4iDLG5zAkuhHjdaEgJE5",
-          "amount": 7369707122993,
-          "decimals": 6,
-          "pct": 0.7709949529799447,
-          "uiAmount": 7369707.122993,
-          "uiAmountString": "7369707.122993",
-          "owner": "EsqvA3oA6uEX1DNHH8JnQKhUgeRKCGV8rVQpmmBE2S2R",
-          "insider": false
-        },
-        {
-          "address": "33cscGQ5rwA6mPbvnQh2kqTGK3tgLTFA7wDRf8Hhr8as",
-          "amount": 6665677442439,
-          "decimals": 6,
-          "pct": 0.6973416420143426,
-          "uiAmount": 6665677.442439,
-          "uiAmountString": "6665677.442439",
-          "owner": "Fr6fN89EcGviYaKT93cX7TnoY9UMYuUTN1j1Y8GAvLRq",
-          "insider": false
-        },
-        {
-          "address": "2pGxeUz3W5mwNrqeZ4MdnjpdvDiKxPaNSaCHJgGgoZDq",
-          "amount": 6588745229839,
-          "decimals": 6,
-          "pct": 0.6892932424448233,
-          "uiAmount": 6588745.229839,
-          "uiAmountString": "6588745.229839",
-          "owner": "CKqVpbBfzjF6VRuGKsEKgSrL46NBLBTHCe2qLFajVKKL",
-          "insider": false
-        },
-        {
-          "address": "4vHCJU7nY9viCEtVTvkENZ3WQkJMDw4FAjPvCeGqv3W2",
-          "amount": 6584663523970,
-          "decimals": 6,
-          "pct": 0.6888662275618669,
-          "uiAmount": 6584663.52397,
-          "uiAmountString": "6584663.52397",
-          "owner": "7ToyKFMQHCzt27PD4ufbEH7RXPicEeSdJ7zjNhGAdwpa",
-          "insider": false
-        },
-        {
-          "address": "7TFTiExmG2FaXhExpNuFs9EJU8moUANAAGPemru7t9Av",
-          "amount": 6467962718829,
-          "decimals": 6,
-          "pct": 0.6766573663044516,
-          "uiAmount": 6467962.718829,
-          "uiAmountString": "6467962.718829",
-          "owner": "HRJjqMjs2aWDDgkdzGovDKxJeKr2uMhQNkZ1zqnhdAt9",
-          "insider": false
-        },
-        {
-          "address": "DNpPis3hY4Ne9XosZuLKBmzEA4TQa3Y4wePibqFQrDR8",
-          "amount": 6313491638346,
-          "decimals": 6,
-          "pct": 0.6604971008493727,
-          "uiAmount": 6313491.638346,
-          "uiAmountString": "6313491.638346",
-          "owner": "5gqABEQH3YKgvNA6pjuePqf8gR4wATquahPyWETDZiWB",
-          "insider": false
-        },
-        {
-          "address": "HGHzuvMfXJUTNsbcEk6RKpSaXyh6PwE3Y4UyhSJSj5Q3",
-          "amount": 6301131248172,
-          "decimals": 6,
-          "pct": 0.6592039967569069,
-          "uiAmount": 6301131.248172,
-          "uiAmountString": "6301131.248172",
-          "owner": "2hoPzowjcVL5vURUEszN6fW8KMvQ7ZEfKgNaj4hZ1pdr",
-          "insider": false
-        },
-        {
-          "address": "9BCMcV82Rr6FKHksPqxPy2P1kiiPMEgmZ94brpYRbZRm",
-          "amount": 6295339638267,
-          "decimals": 6,
-          "pct": 0.6585980972371754,
-          "uiAmount": 6295339.638267,
-          "uiAmountString": "6295339.638267",
-          "owner": "n8M2QkUZRoYMTu6x9dC5To5RCpYmHq7MqLkmUsHSpKk",
-          "insider": false
-        },
-        {
-          "address": "3dnpVtjsQNsrseib6cE9jZv98hGaGZVy7ceUQJoF2YtR",
-          "amount": 6262001385001,
-          "decimals": 6,
-          "pct": 0.6551103568724247,
-          "uiAmount": 6262001.385001,
-          "uiAmountString": "6262001.385001",
-          "owner": "HLjmCUdvSCEiShPPMdgb1awUMjfft4jgjAb7LcBRFhjt",
-          "insider": false
-        },
-        {
-          "address": "5bqKrpyxDtxvGAtbDLh4fMVHQXb3HXW3gL1RqkMoDcza",
-          "amount": 6247524655657,
-          "decimals": 6,
-          "pct": 0.6535958482123645,
-          "uiAmount": 6247524.655657,
-          "uiAmountString": "6247524.655657",
-          "owner": "FuLmiV3JVd9GexDja28EUFC2qCtECvAHftWuUSMThg3A",
-          "insider": false
-        },
-        {
-          "address": "Hvb3bheS3ZWtUSospR249a6Bdq88LWV1mRifQLtSWfha",
-          "amount": 6200631248023,
-          "decimals": 6,
-          "pct": 0.6486900113845963,
-          "uiAmount": 6200631.248023,
-          "uiAmountString": "6200631.248023",
-          "owner": "D5euuvwQvHCk55Kgk3JLBFkZStv9W6FF6jvxZng9EFcF",
-          "insider": false
-        },
-        {
-          "address": "CLHjn5aCsM52pqMrk9xc2MHHCbHgJXMjytG8r5hx2xD8",
-          "amount": 6148975341101,
-          "decimals": 6,
-          "pct": 0.6432859372655301,
-          "uiAmount": 6148975.341101,
-          "uiAmountString": "6148975.341101",
-          "owner": "HBMKH9Jhm3D7KFtKQUdVX1aDPYZJXyptfv2iSXfUFkZw",
-          "insider": false
-        },
-        {
-          "address": "H88mms8rZ3z6xZPQDXM8gQ54SJb47Lb65DX1qitJLAmK",
-          "amount": 6065969927727,
-          "decimals": 6,
-          "pct": 0.6346021790491821,
-          "uiAmount": 6065969.927727,
-          "uiAmountString": "6065969.927727",
-          "owner": "78icTcdbyGbpoDw5oUasFf5uac5DeLtcwnUm3uKikZca",
-          "insider": false
-        },
-        {
-          "address": "8FWgH58yY9wohSVLa63nRvL3VE8pGV7soT9YWRhgQyFd",
-          "amount": 6003105635300,
-          "decimals": 6,
-          "pct": 0.6280255198448218,
-          "uiAmount": 6003105.6353,
-          "uiAmountString": "6003105.6353",
-          "owner": "EJoJTCq8SaunDnQo5rQ8wthkB6AaS1mLBQTFtXTU5me4",
-          "insider": false
-        },
-        {
-          "address": "GQdezHW6LfAefy7r2TrAfQq14asaSnFrwHVPeab7JnGR",
-          "amount": 5998803125583,
-          "decimals": 6,
-          "pct": 0.6275754051765462,
-          "uiAmount": 5998803.125583,
-          "uiAmountString": "5998803.125583",
-          "owner": "8T9GQU3r36in2zvNCLXwKC6LSUXF88aozYEUMACg91JT",
-          "insider": false
-        },
-        {
-          "address": "9NgVyNedpoijEUVDbp5pTjhELdzKLaoH2YjjHX4jLPBR",
-          "amount": 5975097453160,
-          "decimals": 6,
-          "pct": 0.6250953943036438,
-          "uiAmount": 5975097.45316,
-          "uiAmountString": "5975097.45316",
-          "owner": "DvxF7cj7LpuvAjoqufyykM7im3Szwxq2fFSYeJvRzAes",
-          "insider": false
-        },
-        {
-          "address": "3u7VSD5njbHgxjA1wBfyzJ5zuDmMmJXZu25VydxLthKK",
-          "amount": 5943652250462,
-          "decimals": 6,
-          "pct": 0.6218056987742314,
-          "uiAmount": 5943652.250462,
-          "uiAmountString": "5943652.250462",
-          "owner": "4EpDiJ9yRjBDTZxufu2yfbZdCc1x6x14YbK4r5URrQoU",
-          "insider": false
-        },
-        {
-          "address": "CcKuLcoNsjRU6qQJxudkwFDcQQUx6W6GrADqKq4C2FEw",
-          "amount": 5929280728651,
-          "decimals": 6,
-          "pct": 0.6203021965864236,
-          "uiAmount": 5929280.728651,
-          "uiAmountString": "5929280.728651",
-          "owner": "GTgr8qppkF1jzCN9pGJb37PjVjuu34xLSFEVkSjUygNa",
-          "insider": false
-        },
-        {
-          "address": "FqmVRqzybYz5qwCa2JA9kBMGZ8u2vB9xVnjxQbEvwYm4",
-          "amount": 5872336073553,
-          "decimals": 6,
-          "pct": 0.614344830717329,
-          "uiAmount": 5872336.073553,
-          "uiAmountString": "5872336.073553",
-          "owner": "84e6wnazbQrZimaanoRbKPDRZxPFXbELPHXmCBQwsKDm",
-          "insider": false
-        }
-      ],
-      "sell_route": true,
-      "sell_impact_pct_for_$10": 0.29,
-      "score": 20,
-      "verdict": "avoid",
-      "red_flags": "insider networks hold 99.68% | insider/bundle wallets detected (RugCheck insider graph count 51, 0 in top10) | liquidity $15,976 < $60,000 | 5m vol $20,413 < $25,000",
-      "positives": "top10 7.24% | 683 holders | sell route exists | fresh (0.67h)",
-      "sources": "ds_profile",
-      "tier": "2",
-      "move_reason": "vol5m $27260, chg5m 12.2%",
-      "vol1m_runrate": 5452,
-      "creator": "Fegn8kbjEkwKAdxs9DPRHYaHH119o12pMV7zsd9L1Hc2",
-      "prior_launches": 0,
-      "prior_dead": 0,
-      "prior_best_mc": 0,
-      "rug_flag": false,
-      "dev_label": "no prior launches on record",
-      "insider_wallets": 51,
-      "insider_hold_pct": 99.68,
-      "bundle_pct": 0.06,
-      "sniper_pct": 0.0,
-      "launch_known": true,
-      "launch_wallets": 3,
-      "launch_wallets_still_holding_pct": 0,
-      "sniper_wallets": 0,
-      "still_holding": 0,
-      "early_buy_pct": 0.06,
-      "clustered_pct": 12.24,
-      "cluster_count": 1,
-      "clustered_wallets": 18,
-      "largest_cluster_pct": 12.24,
-      "whales_selling": 1,
-      "whales_accumulating": 4,
-      "whales": "2bGW..7u8f 1.08% selling | Esqv..2S2R 0.77% accumulating | Fr6f..vLRq 0.7% accumulating | CKqV..VKKL 0.69% accumulating | 7Toy..dwpa 0.69% accumulating",
-      "holder_changes_since_last_scan": "Esqv..2S2R +0.77pp; Fr6f..vLRq +0.70pp; 7Toy..dwpa +0.69pp; CKqV..VKKL +0.69pp; HRJj..dAt9 +0.68pp",
-      "creator_launch_pct": null,
-      "whale_detail": [
-        {
-          "owner": "2bGWFeGXj6GQSFeZEjNdqSXsPb5crYndYrWUCzyu7u8f",
-          "pct": 1.08,
-          "insider": false,
-          "recent_net_tokens": -3227163,
-          "recent_change_pct": -23.8,
-          "txs_checked": 5,
-          "last_tx_unix": 1795782122,
-          "trend": "selling"
-        },
-        {
-          "owner": "EsqvA3oA6uEX1DNHH8JnQKhUgeRKCGV8rVQpmmBE2S2R",
-          "pct": 0.77,
-          "insider": false,
-          "recent_net_tokens": 1123758,
-          "recent_change_pct": 18.0,
-          "txs_checked": 5,
-          "last_tx_unix": 1795782071,
-          "trend": "accumulating"
-        },
-        {
-          "owner": "Fr6fN89EcGviYaKT93cX7TnoY9UMYuUTN1j1Y8GAvLRq",
-          "pct": 0.7,
-          "insider": false,
-          "recent_net_tokens": 1667590,
-          "recent_change_pct": 33.4,
-          "txs_checked": 5,
-          "last_tx_unix": 1795782061,
-          "trend": "accumulating"
-        },
-        {
-          "owner": "CKqVpbBfzjF6VRuGKsEKgSrL46NBLBTHCe2qLFajVKKL",
-          "pct": 0.69,
-          "insider": false,
-          "recent_net_tokens": 1261395,
-          "recent_change_pct": 23.7,
-          "txs_checked": 5,
-          "last_tx_unix": 1795782105,
-          "trend": "accumulating"
-        },
-        {
-          "owner": "7ToyKFMQHCzt27PD4ufbEH7RXPicEeSdJ7zjNhGAdwpa",
-          "pct": 0.69,
-          "insider": false,
-          "recent_net_tokens": 1571139,
-          "recent_change_pct": 31.3,
-          "txs_checked": 5,
-          "last_tx_unix": 1795782087,
-          "trend": "accumulating"
-        }
-      ],
-      "flow": {
-        "pair": "H56AHqebLsQDBKxNfX2dhERkVMCWtxCGdah1eNcCJbR3",
-        "source": "api.geckoterminal.com/pools/.../trades",
-        "windows": {},
-        "error": "HTTP 429"
-      },
-      "flow_5m_buy_pressure": null,
-      "flow_5m_unique_buyers": null,
-      "flow_5m_large_net_usd": null,
-      "flow_5m_large_selling": null,
-      "flow_15m_unique_buyers": null,
-      "flow_15m_max_buyer_share": null,
-      "flow_15m_window_complete": null,
-      "flow_15m_trades": null,
-      "cluster_ms": 500,
-      "cluster_status": "ok",
-      "avg_position_usd": 75.96,
-      "empty_sol_holders": null,
-      "empty_sol_checked": 0,
-      "empty_sol_status": "rpc_error",
-      "size_usd": 0,
-      "size_reason": "verdict avoid: rule set not met; too bundled: 12.24% held by linked wallets",
-      "_t2_profile": {
-        "launch_ms": 3717,
-        "whale_ms": 701,
-        "cluster_ms": 500,
-        "mint_ms": 8697
-      },
-      "_t2_ts": 1795782127.6010044,
-      "theme_clone": false,
-      "theme_leader": true,
-      "theme_key": null,
-      "theme_reason": null,
-      "theme_leader_mint": "BFLRy1dMqALUz7WFoaXHXdZSJdqEJZnndD7yqz56pump",
-      "theme_leader_liq": 17496,
-      "chart_signals": {
-        "pool": "H56AHqebLsQDBKxNfX2dhERkVMCWtxCGdah1eNcCJbR3",
-        "score": 46,
-        "verdict": "neutral",
-        "timing": "wait_pullback",
-        "signals": [
-          {
-            "id": "above_vwap",
-            "text": "price above VWAP (most holders in profit, chasing)",
-            "pts": -5.0,
-            "side": "bull"
-          },
-          {
-            "id": "ema_trend_down",
-            "text": "EMA9 below EMA20 and price below EMA20 (downtrend)",
-            "pts": 0.0,
-            "side": "bear"
-          },
-          {
-            "id": "ema_cross_down",
-            "text": "EMA9 just crossed below EMA20",
-            "pts": 0.0,
-            "side": "bear"
-          }
-        ],
-        "exit_hints": [],
-        "summary": "but price above VWAP (most holders in profit, chasing)",
-        "tf": "1m",
-        "bars": 40,
-        "source": "api.geckoterminal.com",
-        "error": null,
-        "mint": "BFLRy1dMqALUz7WFoaXHXdZSJdqEJZnndD7yqz56pump",
-        "timing_why": [
-          "running: wait for a pullback toward EMA20/VWAP instead of chasing"
-        ],
-        "meta": {
-          "bars": 40,
-          "vx": 1.57,
-          "rsi": 49.6,
-          "run15_pct": 5.4,
-          "dd30_pct": 29.7,
-          "ema9": 5.573019982534796e-05,
-          "ema20": 5.666966255902927e-05,
-          "vwap": 5.2976385267637436e-05,
-          "close": 5.380546138197946e-05
-        },
-        "chg_1m_pct": 2.759,
-        "below_vwap": false,
-        "vwap_5m": 5.38154761670291e-05,
-        "below_vwap_5m": true,
-        "mom_1m_up": true,
-        "prev_chg_1m_pct": -4.466,
-        "wicks": {
-          "last": [
-            {
-              "t": 1795781520,
-              "upper_ratio": 3.39,
-              "lower_ratio": 0.82,
-              "v": 5819.562484215183,
-              "near_recent_high": true,
-              "near_support": false,
-              "upper_rejection_near_high": true,
-              "lower_defense": false
-            },
-            {
-              "t": 1795781580,
-              "upper_ratio": 0.06,
-              "lower_ratio": 0.0,
-              "v": 5911.498391018418,
-              "near_recent_high": false,
-              "near_support": false,
-              "upper_rejection_near_high": false,
-              "lower_defense": false
-            },
-            {
-              "t": 1795781640,
-              "upper_ratio": 0.71,
-              "lower_ratio": 0.65,
-              "v": 3615.424042915999,
-              "near_recent_high": false,
-              "near_support": true,
-              "upper_rejection_near_high": false,
-              "lower_defense": false
-            },
-            {
-              "t": 1795781700,
-              "upper_ratio": 0.19,
-              "lower_ratio": 0.79,
-              "v": 1785.7463142469378,
-              "near_recent_high": false,
-              "near_support": true,
-              "upper_rejection_near_high": false,
-              "lower_defense": false
-            },
-            {
-              "t": 1795781760,
-              "upper_ratio": 0.72,
-              "lower_ratio": 0.85,
-              "v": 1925.6125885498086,
-              "near_recent_high": false,
-              "near_support": true,
-              "upper_rejection_near_high": false,
-              "lower_defense": false
-            },
-            {
-              "t": 1795781820,
-              "upper_ratio": 0.76,
-              "lower_ratio": 1.8,
-              "v": 4506.368623545618,
-              "near_recent_high": false,
-              "near_support": true,
-              "upper_rejection_near_high": false,
-              "lower_defense": false
-            },
-            {
-              "t": 1795781880,
-              "upper_ratio": 90.72,
-              "lower_ratio": 112.37,
-              "v": 4663.694062111295,
-              "near_recent_high": false,
-              "near_support": true,
-              "upper_rejection_near_high": false,
-              "lower_defense": true
-            },
-            {
-              "t": 1795781940,
-              "upper_ratio": 1.91,
-              "lower_ratio": 0.18,
-              "v": 5067.437196303464,
-              "near_recent_high": false,
-              "near_support": true,
-              "upper_rejection_near_high": false,
-              "lower_defense": false
-            },
-            {
-              "t": 1795782000,
-              "upper_ratio": 0.44,
-              "lower_ratio": 0.54,
-              "v": 6763.561053693533,
-              "near_recent_high": false,
-              "near_support": true,
-              "upper_rejection_near_high": false,
-              "lower_defense": false
-            },
-            {
-              "t": 1795782060,
-              "upper_ratio": 2.04,
-              "lower_ratio": 0.83,
-              "v": 6769.551726689299,
-              "near_recent_high": false,
-              "near_support": true,
-              "upper_rejection_near_high": false,
-              "lower_defense": false
-            }
-          ],
-          "upper_rejection_near_high_last5": 0,
-          "lower_defense_last5": 1,
-          "defending_low": 5.219528647505324e-05,
-          "wick_noise": "high",
-          "wick_noise_low_volume": false,
-          "size_halve": false,
-          "block_upper_rejection": false,
-          "favor_lower_defense": true,
-          "read": "1 lower wick(s) defending support; wick noise is high.",
-          "recent_high": 7.656963693171705e-05,
-          "recent_low": 5.104715690566852e-05
-        },
-        "ms": 223
-      },
-      "x_social": {
-        "quality_posts": 0,
-        "authors": 0,
-        "impressions": 0,
-        "buzz_ok": false,
-        "trend": null,
-        "copycat": {
-          "copycat": false,
-          "reason": null,
-          "x_cas": [],
-          "official": null
-        }
-      },
-      "buzz": {
-        "n_kinds": 0,
-        "kinds": [],
-        "boost": 0,
-        "window_min": 30,
-        "sources": []
-      },
-      "narrative": {
-        "claimed": {
-          "name": "Cat on Sale",
-          "symbol": "Salecat",
-          "description": null,
-          "telegram_call_text": [],
-          "news_hooks": [],
-          "brands": [],
-          "hype_phrases": [],
-          "fomo_url": "https://dexscreener.com/solana/h56ahqeblsqdbkxnfx2dherkvmcwtxcgdah1enccjbr3",
-          "pump_url": null,
-          "dexscreener_url": "https://dexscreener.com/solana/h56ahqeblsqdbkxnfx2dherkvmcwtxcgdah1enccjbr3",
-          "websites": [],
-          "socials": [
-            {
-              "type": "twitter",
-              "url": "https://x.com/0xAliix/status/2126278947591917987"
-            }
-          ]
-        },
-        "reality": {
-          "website_resolves": [],
-          "domain_age": [],
-          "x_handle": "0xAliix",
-          "x_handle_resolves": {
-            "ok": false,
-            "borrowed": true,
-            "url": "https://x.com/0xAliix/status/2126278947591917987"
-          },
-          "x_posts": 0,
-          "x_posts_checked": "x_social.json",
-          "telegram_mentions": 0,
-          "reddit_mentions": 0,
-          "buzz_kinds": [],
-          "dexscreener_boosts": 0,
-          "paid_promotion": false,
-          "notes": [],
-          "x_authors": 0,
-          "x_impressions": 0
-        },
-        "flags": [
-          "no website listed on DexScreener",
-          "X link is a tweet, not an official profile (https://x.com/0xAliix/status/2126278947591917987)"
-        ],
-        "severe": [
-          "official X/social link is someone else's tweet, not a project account (borrowed socials)"
-        ],
-        "narrative_match": 30,
-        "severity": "hard_no",
-        "penalty": -10,
-        "hard_no": true,
-        "hard_no_reason": "official X/social link is someone else's tweet, not a project account (borrowed socials)",
-        "updated": "2026-11-27T12:22:10+00:00"
-      },
-      "confidence": 45,
-      "confidence_notes": [
-        "wicks +5: lower wicks defending support",
-        "narrative hard_no: -10 confidence (no website listed on DexScreener; X link is a tweet, not an official profile (https://x.com/0xAliix/status/2126278947591917987))",
-        "safety/avoid cap 45",
-        "bundle/sniper cap 50"
-      ],
-      "confidence_raw": 44.94,
-      "moving": true
-    },
-    {
-      "symbol": "PAIR",
-      "name": "Paircoin",
-      "mint": "32rBxcFjCFnyqZ41CEPM5AL67X1dcw8w83vZt6Kxpump",
-      "dex": "pumpswap",
-      "age_h": 22.96,
-      "mc_usd": 41140,
-      "liq_usd": 15970,
-      "liq_to_mc": 0.388,
-      "vol5m": 558,
-      "vol1h": 3273,
-      "vol6h": 30201,
-      "vol24h": 2678042,
-      "buys5m": 5,
-      "sells5m": 6,
-      "buys1h": 55,
-      "sells1h": 87,
-      "buy_ratio5m": 0.45,
-      "spike_5m_vs_1h": 2.05,
-      "chg5m": 8.65,
-      "chg1h": 13.64,
-      "chg6h": -12.23,
-      "chg24h": 44,
-      "boosts": 0,
-      "socials": 1,
-      "websites": [],
-      "social_links": [
-        {
-          "url": "https://x.com/packletack/status/2125941964868649205",
-          "type": "twitter"
-        }
-      ],
-      "description": null,
-      "url": "https://dexscreener.com/solana/qkiyfkcm2qgfpnbepuxva5wixq4f6zduwnzk2y19cym",
-      "pair": "qkiYfkcm2QGfpNbEpuXvA5wiXq4F6ZdUWnZk2Y19cym",
-      "rc_score": 1,
-      "holders": 7805,
-      "mint_auth": false,
-      "freeze_auth": false,
-      "rugged": false,
-      "insider_networks": 3,
-      "launchpad": "pump_fun",
-      "token_program": "Token-2022",
-      "risks": "",
-      "top10_pct": 23.87,
-      "dev_pct": 0.0,
-      "insiders_in_top10": 0,
-      "lp_locked_pct": 100,
-      "_nonpool": [
-        {
-          "address": "kKR4F8T9S4TuQYCS97cGwVbj8uM6pHHMSop61Umc7sU",
-          "amount": 50617712151279,
-          "decimals": 6,
-          "pct": 5.297628274142024,
-          "uiAmount": 50617712.151279,
-          "uiAmountString": "50617712.151279",
-          "owner": "7XRTZnbGJ9njZuGwa7fxwnphVyWZgNsqkzXZTMSYse9A",
-          "insider": false
-        },
-        {
-          "address": "a6yhscumS8Svbwdnfti9s1JzdzdvTh1W6esBkj8jrxT",
-          "amount": 46380373355566,
-          "decimals": 6,
-          "pct": 4.854150193896137,
-          "uiAmount": 46380373.355566,
-          "uiAmountString": "46380373.355566",
-          "owner": "46UH53ypbbFoGUAi2geM337MaBfPKpkd9LzMo5qB4BR8",
-          "insider": false
-        },
-        {
-          "address": "9GPpc5mSG8tL8Pv3oq4Eo614HAoJtQxHXz5rtiLgBJw3",
-          "amount": 20305080729766,
-          "decimals": 6,
-          "pct": 2.1251211327224455,
-          "uiAmount": 20305080.729766,
-          "uiAmountString": "20305080.729766",
-          "owner": "AnT48w6LhrLw3NqjNXim9kLt71yq7T8rHeALdiA1Rruj",
-          "insider": false
-        },
-        {
-          "address": "9ekC9U5qhuQU8eKZ2EPfhMEpWgXwF3QsA5CSjcxFtWeJ",
-          "amount": 19770349997695,
-          "decimals": 6,
-          "pct": 2.069156441216719,
-          "uiAmount": 19770349.997695,
-          "uiAmountString": "19770349.997695",
-          "owner": "5bL23dfUKnyceBfx2r1nZAkug2bjYPHxVLZZsFUiS5cW",
-          "insider": false
-        },
-        {
-          "address": "9QbFQCYuZcDT9uEXvAASUrcRmEFd3HmP2LNW7nSoaj7r",
-          "amount": 17884346581889,
-          "decimals": 6,
-          "pct": 1.8717681240434418,
-          "uiAmount": 17884346.581889,
-          "uiAmountString": "17884346.581889",
-          "owner": "GrnnUMHpLHWutkqARjp6F6xsZQt3nPHWGRWJmiEDDRj2",
-          "insider": false
-        },
-        {
-          "address": "CzxR84XadY6TnmkwU7vWYDKNapXUdUDZpnHzmMwzKrC",
-          "amount": 16850232461046,
-          "decimals": 6,
-          "pct": 1.7635381789820277,
-          "uiAmount": 16850232.461046,
-          "uiAmountString": "16850232.461046",
-          "owner": "fBdSgudNkgZVoJhxUcASfkvy859e5AYp88mf5HGGUAy",
-          "insider": false
-        },
-        {
-          "address": "FLWegsFmi7aKXiH2MsXZo34GUbHJXb4xWWqXeMTAyadn",
-          "amount": 16305980739164,
-          "decimals": 6,
-          "pct": 1.7065770247229113,
-          "uiAmount": 16305980.739164,
-          "uiAmountString": "16305980.739164",
-          "owner": "6sAFaCPkdUgC3MG6XRF6ubmVhk6Wx6WsYJWUNj4RwqPJ",
-          "insider": false
-        },
-        {
-          "address": "HSRMYdFfKrgZykC93gZVzxNCe1YpSJMrWwCv3xXPbgtx",
-          "amount": 15000010948064,
-          "decimals": 6,
-          "pct": 1.569894780574271,
-          "uiAmount": 15000010.948064,
-          "uiAmountString": "15000010.948064",
-          "owner": "9HLf144Ay1CML1muPSvzq7XS3D9v3fj6HbhsGhwq4HPz",
-          "insider": false
-        },
-        {
-          "address": "2Q6fhoR5bCCeQvVn2rEQDM4qJhskKFaDF91ybokAsLPk",
-          "amount": 12506079243430,
-          "decimals": 6,
-          "pct": 1.3088809466664408,
-          "uiAmount": 12506079.24343,
-          "uiAmountString": "12506079.24343",
-          "owner": "H1twPXU1XVCbrJ6w28EJqYXPBH9aWgbnfoB4gFr27iBg",
-          "insider": false
-        },
-        {
-          "address": "EZcNgLL7Kp1mhMxnbdGfN9Mz3mRK5WFzBEKBJg3bW1ow",
-          "amount": 12406771136391,
-          "decimals": 6,
-          "pct": 1.2984874023251043,
-          "uiAmount": 12406771.136391,
-          "uiAmountString": "12406771.136391",
-          "owner": "3YdFCGAytdp168EjePy17bWUFojc33dueBBCLrjYUBtw",
-          "insider": false
-        },
-        {
-          "address": "CK6VKuza4YgxVNY9kQpGfi2wHMPMU4QJGVqJpenmi1AV",
-          "amount": 12286896647639,
-          "decimals": 6,
-          "pct": 1.285941389201023,
-          "uiAmount": 12286896.647639,
-          "uiAmountString": "12286896.647639",
-          "owner": "FfhZW6pjkt8ZGLgJwg8CFE4rJCcpDZgoN8jBqpAgWt34",
-          "insider": false
-        },
-        {
-          "address": "Dj4Q2q4XhhPPQPKVzZokHxrmnnazXHDKEXn9h42r3UP2",
-          "amount": 12122169344230,
-          "decimals": 6,
-          "pct": 1.2687010995282184,
-          "uiAmount": 12122169.34423,
-          "uiAmountString": "12122169.34423",
-          "owner": "HsFaxsqrfGZsm8pzyD9beReWPP24bkhtrTuJPaoJRYzQ",
-          "insider": false
-        },
-        {
-          "address": "J2S721r3kEa3utNiEZRLsPQ8Mg2ZjWPMq6PoJdmxZeaD",
-          "amount": 11458445267471,
-          "decimals": 6,
-          "pct": 1.1992360193057325,
-          "uiAmount": 11458445.267471,
-          "uiAmountString": "11458445.267471",
-          "owner": "FkmVzd3hz13yKe4WwVu3eqiabkbb9WYkJeHjyDZN4nL7",
-          "insider": false
-        },
-        {
-          "address": "3NHrJEGE7i3Qyemdj7P1kK3STo3VPLDHXCSv9giHRMCF",
-          "amount": 10141446101646,
-          "decimals": 6,
-          "pct": 1.0613994454786855,
-          "uiAmount": 10141446.101646,
-          "uiAmountString": "10141446.101646",
-          "owner": "4bfjiivzw8hb674WVXew8J2SMHLcn9t51VCiU68Wq4Nw",
-          "insider": false
-        },
-        {
-          "address": "7PBnTXGucTQ3A9ESZ8mYYNkqc4SBin17aLJNY3yWuVCq",
-          "amount": 9826773762450,
-          "decimals": 6,
-          "pct": 1.0284659719895441,
-          "uiAmount": 9826773.76245,
-          "uiAmountString": "9826773.76245",
-          "owner": "mBvnwELTLkeECC6xq9kATe3Ac9cMzhKNrJqq9JkMSTA",
-          "insider": false
-        },
-        {
-          "address": "3vV6ZtqPuuLbWjrCafKBRsADRXoBvEsQWKxgQvJGAwK9",
-          "amount": 8217858066358,
-          "decimals": 6,
-          "pct": 0.8600775379794442,
-          "uiAmount": 8217858.066358,
-          "uiAmountString": "8217858.066358",
-          "owner": "3ZNyNxiGtQgm8XLFrb1mHQwgH9fxpJztwAhCsTJQ2vpw",
-          "insider": false
-        },
-        {
-          "address": "7vSzPPZupGqyfrgoLrGtVjmxKwZdSRzVcRjdYtxzwFQP",
-          "amount": 7649125276107,
-          "decimals": 6,
-          "pct": 0.8005542054933621,
-          "uiAmount": 7649125.276107,
-          "uiAmountString": "7649125.276107",
-          "owner": "6mxPr5ziCy3ReLFuJciifkCuexdLVRhMh8nrt9nyqerN",
-          "insider": false
-        },
-        {
-          "address": "BC3U9eJVimgbQYQKXwnLu53kn9L6hp64HYqTuk93PmD1",
-          "amount": 7350182904731,
-          "decimals": 6,
-          "pct": 0.7692670237612548,
-          "uiAmount": 7350182.904731,
-          "uiAmountString": "7350182.904731",
-          "owner": "7yPK8Bxr6dgAygJjNxCc3JA2CEaWHGjsXCqedpsuw3tk",
-          "insider": false
-        }
-      ],
-      "sell_route": true,
-      "sell_impact_pct_for_$10": 0.0,
-      "score": 20,
-      "verdict": "avoid",
-      "red_flags": "only 15 unique buyers in 15m (need 30) | largest wallet is 45% of 15m buy volume | avg position $5.27 (MC/holders) below $15, 7805 holders (botted) | top holder sold 3.00% of supply in recent txs | insider/bundle wallets detected (RugCheck insider graph count 39, 0 in top10) | older than 6.0h (22.96h) | liquidity $15,970 < $60,000 | 5m vol $558 < $25,000",
-      "positives": "top10 23.87% | 7805 holders | sell route exists",
-      "sources": "feed_geckoterminal+telegram,gt_trending_pools",
-      "tier": "2",
-      "move_reason": "chg5m 8.65%",
-      "vol1m_runrate": 112,
-      "creator": "m8B1p5iwWcWttMhSbzkznYbrHwzDj1djPkGM1WhS8SS",
-      "prior_launches": 0,
-      "prior_dead": 0,
-      "prior_best_mc": 0,
-      "rug_flag": false,
-      "dev_label": "no prior launches on record",
-      "insider_wallets": 39,
-      "insider_hold_pct": 0.82,
-      "bundle_pct": null,
-      "sniper_pct": null,
-      "launch_known": false,
-      "launch_wallets": 0,
-      "launch_wallets_still_holding_pct": null,
-      "sniper_wallets": null,
-      "still_holding": null,
-      "early_buy_pct": null,
-      "clustered_pct": 12.0,
-      "cluster_count": 3,
-      "clustered_wallets": 7,
-      "largest_cluster_pct": 5.62,
-      "whales_selling": 1,
-      "whales_accumulating": 0,
-      "whales": "7XRT..se9A 5.3% flat | 46UH..4BR8 4.85% flat | AnT4..Rruj 2.13% flat | 5bL2..S5cW 2.07% flat | Grnn..DRj2 1.87% selling",
-      "holder_changes_since_last_scan": "9HLf..4HPz +1.57pp; 7mxk..cSNT -0.77pp",
-      "creator_launch_pct": null,
-      "whale_detail": [
-        {
-          "owner": "7XRTZnbGJ9njZuGwa7fxwnphVyWZgNsqkzXZTMSYse9A",
-          "pct": 5.3,
-          "insider": false,
-          "recent_net_tokens": 0,
-          "recent_change_pct": 0.0,
-          "txs_checked": 5,
-          "last_tx_unix": 1795750208,
-          "trend": "flat"
-        },
-        {
-          "owner": "46UH53ypbbFoGUAi2geM337MaBfPKpkd9LzMo5qB4BR8",
-          "pct": 4.85,
-          "insider": false,
-          "recent_net_tokens": 0,
-          "recent_change_pct": 0.0,
-          "txs_checked": 5,
-          "last_tx_unix": 1795776876,
-          "trend": "flat"
-        },
-        {
-          "owner": "AnT48w6LhrLw3NqjNXim9kLt71yq7T8rHeALdiA1Rruj",
-          "pct": 2.13,
-          "insider": false,
-          "recent_net_tokens": 0,
-          "recent_change_pct": 0.0,
-          "txs_checked": 5,
-          "last_tx_unix": 1795780746,
-          "trend": "flat"
-        },
-        {
-          "owner": "5bL23dfUKnyceBfx2r1nZAkug2bjYPHxVLZZsFUiS5cW",
-          "pct": 2.07,
-          "insider": false,
-          "recent_net_tokens": 0,
-          "recent_change_pct": 0.0,
-          "txs_checked": 5,
-          "last_tx_unix": 1795780589,
-          "trend": "flat"
-        },
-        {
-          "owner": "GrnnUMHpLHWutkqARjp6F6xsZQt3nPHWGRWJmiEDDRj2",
-          "pct": 1.87,
-          "insider": false,
-          "recent_net_tokens": -28634117,
-          "recent_change_pct": -61.6,
-          "txs_checked": 5,
-          "last_tx_unix": 1795781742,
-          "trend": "selling"
-        }
-      ],
-      "flow": {
-        "pair": "qkiYfkcm2QGfpNbEpuXvA5wiXq4F6ZdUWnZk2Y19cym",
-        "source": "api.geckoterminal.com/pools/.../trades",
-        "windows": {
-          "1m": {
-            "trades": 2,
-            "buys": 0,
-            "sells": 2,
-            "buy_usd": 0,
-            "sell_usd": 9.47,
-            "buy_pressure": 0.0,
-            "unique_buyers": 0,
-            "unique_sellers": 2,
-            "large_wallets": 0,
-            "large_wallets_buying": 0,
-            "large_wallets_selling": 0,
-            "large_wallet_net_usd": 0,
-            "max_buyer_share": null,
-            "window_complete": true
-          },
-          "5m": {
-            "trades": 13,
-            "buys": 5,
-            "sells": 8,
-            "buy_usd": 458.86,
-            "sell_usd": 105.04,
-            "buy_pressure": 0.814,
-            "unique_buyers": 5,
-            "unique_sellers": 8,
-            "large_wallets": 1,
-            "large_wallets_buying": 1,
-            "large_wallets_selling": 0,
-            "large_wallet_net_usd": 453.11,
-            "max_buyer_share": 0.987,
-            "window_complete": true
-          },
-          "15m": {
-            "trades": 52,
-            "buys": 15,
-            "sells": 37,
-            "buy_usd": 1448.45,
-            "sell_usd": 376.54,
-            "buy_pressure": 0.794,
-            "unique_buyers": 15,
-            "unique_sellers": 30,
-            "large_wallets": 3,
-            "large_wallets_buying": 3,
-            "large_wallets_selling": 0,
-            "large_wallet_net_usd": 1343.34,
-            "max_buyer_share": 0.451,
-            "window_complete": true
-          }
-        },
-        "error": null,
-        "trades_returned": 300
-      },
-      "flow_5m_buy_pressure": 0.814,
-      "flow_5m_unique_buyers": 5,
-      "flow_5m_large_net_usd": 453.11,
-      "flow_5m_large_selling": 0,
-      "flow_15m_unique_buyers": 15,
-      "flow_15m_max_buyer_share": 0.451,
-      "flow_15m_window_complete": true,
-      "flow_15m_trades": 52,
-      "cluster_ms": 590,
-      "cluster_status": "ok",
-      "avg_position_usd": 5.27,
-      "empty_sol_holders": null,
-      "empty_sol_checked": 0,
-      "empty_sol_status": "rpc_error",
-      "size_usd": 0,
-      "size_reason": "verdict avoid: rule set not met; launch block not reachable on free RPC (history too long); too bundled: 12.0% held by linked wallets",
-      "_t2_profile": {
-        "launch_ms": 4825,
-        "whale_ms": 847,
-        "cluster_ms": 590,
-        "mint_ms": 10089
-      },
-      "_t2_ts": 1795782189.0128284,
-      "theme_clone": false,
-      "theme_leader": true,
-      "theme_key": null,
-      "theme_reason": null,
-      "theme_leader_mint": "32rBxcFjCFnyqZ41CEPM5AL67X1dcw8w83vZt6Kxpump",
-      "theme_leader_liq": 15970,
-      "chart_signals": {
-        "pool": "qkiYfkcm2QGfpNbEpuXvA5wiXq4F6ZdUWnZk2Y19cym",
-        "score": 37,
-        "verdict": "unfavorable",
-        "timing": "wait_pullback",
-        "signals": [
           {
             "id": "above_vwap",
             "text": "price above VWAP (most holders in profit, chasing)",
@@ -3219,139 +2280,50 @@
             "side": "bull"
           },
           {
-            "id": "higher_lows",
-            "text": "higher lows",
-            "pts": -4.0,
-            "side": "bull"
-          },
-          {
-            "id": "breakout_vol",
-            "text": "breakout above the 20-bar high on 2.7x volume",
-            "pts": 0.0,
-            "side": "bull"
-          },
-          {
-            "id": "bull_marubozu",
-            "text": "full-body green candle",
-            "pts": 0.0,
-            "side": "bull"
-          },
-          {
-            "id": "rsi_overbought",
-            "text": "RSI 84 (overbought)",
-            "pts": 0.0,
+            "id": "lower_highs",
+            "text": "lower highs",
+            "pts": 2.0,
             "side": "bear"
+          },
+          {
+            "id": "pullback_to_support",
+            "text": "pulled back to EMA20/support and held",
+            "pts": -2.0,
+            "side": "bull"
           }
         ],
-        "exit_hints": [],
-        "summary": "but price above VWAP (most holders in profit, chasing), EMA9 above EMA20 and price above both (uptrend), higher lows",
+        "exit_hints": [
+          "lower high on fading volume"
+        ],
+        "summary": "lower highs but just under resistance (swing high / round MC), volume fading near the high, price above VWAP (most holders in profit, chasing)",
         "tf": "1m",
-        "bars": 263,
+        "bars": 265,
         "source": "api.geckoterminal.com",
         "error": null,
         "mint": "32rBxcFjCFnyqZ41CEPM5AL67X1dcw8w83vZt6Kxpump",
         "timing_why": [
-          "running: wait for a pullback toward EMA20/VWAP instead of chasing"
+          "right under resistance",
+          "volume fading near the high"
         ],
         "meta": {
-          "bars": 263,
-          "vx": 2.68,
-          "rsi": 84.5,
-          "run15_pct": 36.9,
-          "dd30_pct": 0.0,
-          "ema9": 3.883972215442554e-05,
-          "ema20": 3.6652970232056535e-05,
-          "vwap": 3.737854394433219e-05,
-          "close": 4.35265852428683e-05
+          "bars": 265,
+          "vx": 0.1,
+          "rsi": 61.3,
+          "run15_pct": 9.3,
+          "dd30_pct": 7.8,
+          "ema9": 4.056510017285108e-05,
+          "ema20": 3.9171629618486526e-05,
+          "vwap": 3.736572506506203e-05,
+          "close": 4.052465374300636e-05
         },
-        "chg_1m_pct": 5.403,
+        "chg_1m_pct": 0.265,
         "below_vwap": false,
-        "vwap_5m": 3.730343571987745e-05,
+        "vwap_5m": 3.7255394340840304e-05,
         "below_vwap_5m": false,
         "mom_1m_up": true,
-        "prev_chg_1m_pct": 9.798,
+        "prev_chg_1m_pct": -2.132,
         "wicks": {
           "last": [
-            {
-              "t": 1795781460,
-              "upper_ratio": 0.01,
-              "lower_ratio": 0.0,
-              "v": 13.721567182574194,
-              "near_recent_high": false,
-              "near_support": true,
-              "upper_rejection_near_high": false,
-              "lower_defense": false
-            },
-            {
-              "t": 1795781580,
-              "upper_ratio": 2.25,
-              "lower_ratio": 2.18,
-              "v": 37.833436348769396,
-              "near_recent_high": false,
-              "near_support": true,
-              "upper_rejection_near_high": false,
-              "lower_defense": true
-            },
-            {
-              "t": 1795781640,
-              "upper_ratio": 11.33,
-              "lower_ratio": 0.0,
-              "v": 1.2190186977708795,
-              "near_recent_high": false,
-              "near_support": true,
-              "upper_rejection_near_high": false,
-              "lower_defense": false
-            },
-            {
-              "t": 1795781700,
-              "upper_ratio": 0.15,
-              "lower_ratio": 0.0,
-              "v": 750.0984050212409,
-              "near_recent_high": false,
-              "near_support": true,
-              "upper_rejection_near_high": false,
-              "lower_defense": false
-            },
-            {
-              "t": 1795781760,
-              "upper_ratio": 0.0,
-              "lower_ratio": 0.0,
-              "v": 135.3620169771699,
-              "near_recent_high": false,
-              "near_support": false,
-              "upper_rejection_near_high": false,
-              "lower_defense": false
-            },
-            {
-              "t": 1795781880,
-              "upper_ratio": 3.86,
-              "lower_ratio": 0.0,
-              "v": 32.33995328586645,
-              "near_recent_high": false,
-              "near_support": false,
-              "upper_rejection_near_high": false,
-              "lower_defense": false
-            },
-            {
-              "t": 1795781940,
-              "upper_ratio": 2.02,
-              "lower_ratio": 1.15,
-              "v": 65.4161984158877,
-              "near_recent_high": false,
-              "near_support": false,
-              "upper_rejection_near_high": false,
-              "lower_defense": false
-            },
-            {
-              "t": 1795782000,
-              "upper_ratio": 0.0,
-              "lower_ratio": 10.95,
-              "v": 2.758453937544956,
-              "near_recent_high": false,
-              "near_support": false,
-              "upper_rejection_near_high": false,
-              "lower_defense": false
-            },
             {
               "t": 1795782060,
               "upper_ratio": 0.0,
@@ -3371,21 +2343,101 @@
               "near_support": false,
               "upper_rejection_near_high": false,
               "lower_defense": false
+            },
+            {
+              "t": 1795782180,
+              "upper_ratio": 0.18,
+              "lower_ratio": 0.0,
+              "v": 280.4111151435196,
+              "near_recent_high": true,
+              "near_support": false,
+              "upper_rejection_near_high": false,
+              "lower_defense": false
+            },
+            {
+              "t": 1795782240,
+              "upper_ratio": 0.0,
+              "lower_ratio": 0.0,
+              "v": 25.66783432610798,
+              "near_recent_high": false,
+              "near_support": false,
+              "upper_rejection_near_high": false,
+              "lower_defense": false
+            },
+            {
+              "t": 1795782300,
+              "upper_ratio": 0.1,
+              "lower_ratio": 0.0,
+              "v": 88.8745016278359,
+              "near_recent_high": false,
+              "near_support": false,
+              "upper_rejection_near_high": false,
+              "lower_defense": false
+            },
+            {
+              "t": 1795782360,
+              "upper_ratio": 1.34,
+              "lower_ratio": 0.0,
+              "v": 72.68400636106949,
+              "near_recent_high": false,
+              "near_support": false,
+              "upper_rejection_near_high": false,
+              "lower_defense": false
+            },
+            {
+              "t": 1795782420,
+              "upper_ratio": 0.0,
+              "lower_ratio": 0.0,
+              "v": 8.792871859385798,
+              "near_recent_high": false,
+              "near_support": false,
+              "upper_rejection_near_high": false,
+              "lower_defense": false
+            },
+            {
+              "t": 1795782540,
+              "upper_ratio": 0.0,
+              "lower_ratio": 2.63,
+              "v": 73.86013401068898,
+              "near_recent_high": false,
+              "near_support": false,
+              "upper_rejection_near_high": false,
+              "lower_defense": false
+            },
+            {
+              "t": 1795782600,
+              "upper_ratio": 0.0,
+              "lower_ratio": 0.11,
+              "v": 86.33392187081083,
+              "near_recent_high": false,
+              "near_support": false,
+              "upper_rejection_near_high": false,
+              "lower_defense": false
+            },
+            {
+              "t": 1795782660,
+              "upper_ratio": 0.38,
+              "lower_ratio": 0.0,
+              "v": 12.428326816274328,
+              "near_recent_high": false,
+              "near_support": false,
+              "upper_rejection_near_high": false,
+              "lower_defense": false
             }
           ],
           "upper_rejection_near_high_last5": 0,
           "lower_defense_last5": 0,
-          "defending_low": 3.3993025301746536e-05,
-          "wick_noise": "high",
+          "defending_low": null,
+          "wick_noise": "low",
           "wick_noise_low_volume": false,
           "size_halve": false,
           "block_upper_rejection": false,
           "favor_lower_defense": false,
-          "read": "no strong rejection wicks in the last 5 bars; wick noise is high.",
-          "recent_high": 4.3527533767827896e-05,
-          "recent_low": 3.1783300131170754e-05
+          "read": "no strong rejection wicks in the last 5 bars; wick noise is low.",
+          "recent_high": 4.397013386918041e-05,
+          "recent_low": 3.3701536658750575e-05
         },
-        "ms": 228
+        "ms": 51
       },
       "x_social": {
         "quality_posts": 0,
@@ -3411,7 +2463,7 @@
           {
             "kind": "geckoterminal",
             "source": "trending_pools",
-            "t": "2026-11-27T12:21:32+00:00"
+            "t": "2026-11-27T12:31:33+00:00"
           }
         ]
       },
@@ -3476,39 +2528,37 @@
         "penalty": -10,
         "hard_no": true,
         "hard_no_reason": "official X/social link is someone else's tweet, not a project account (borrowed socials)",
-        "updated": "2026-11-27T12:23:11+00:00"
+        "updated": "2026-11-27T12:33:28+00:00"
       },
-      "confidence": 20,
+      "confidence": 36,
       "confidence_notes": [
-        "narrative hard_no: -10 confidence (no website listed on DexScreener; X link is a tweet, not an official profile (https://x.com/packletack/status/2125941964868649205))",
-        "safety/avoid cap 45"
+        "narrative hard_no: -10 confidence (no website listed on DexScreener; X link is a tweet, not an official profile (https://x.com/packletack/status/2125941964868649205))"
       ],
-      "confidence_raw": 20.25,
-      "moving": true
+      "confidence_raw": 36.25
     },
     {
       "symbol": "monky",
       "name": "monky",
       "mint": "At5hmwDn4YgPDoic1UN7zMdTtCoiXJsMhnKaoazEpump",
       "dex": "pumpswap",
-      "age_h": 2.52,
-      "mc_usd": 2656727,
-      "liq_usd": 2221178,
-      "liq_to_mc": 0.836,
-      "vol5m": 22,
-      "vol1h": 437,
-      "vol6h": 223915,
-      "vol24h": 223915,
-      "buys5m": 22,
+      "age_h": 2.67,
+      "mc_usd": 2653455,
+      "liq_usd": 2215201,
+      "liq_to_mc": 0.835,
+      "vol5m": 0,
+      "vol1h": 377,
+      "vol6h": 223917,
+      "vol24h": 223917,
+      "buys5m": 16,
       "sells5m": 0,
-      "buys1h": 92,
-      "sells1h": 13,
+      "buys1h": 127,
+      "sells1h": 11,
       "buy_ratio5m": 1.0,
-      "spike_5m_vs_1h": 0.6,
-      "chg5m": -0.22,
-      "chg1h": 118689,
-      "chg6h": 8630,
-      "chg24h": 8630,
+      "spike_5m_vs_1h": 0.0,
+      "chg5m": -0.12,
+      "chg1h": 118490,
+      "chg6h": 8619,
+      "chg24h": 8619,
       "boosts": 0,
       "socials": 2,
       "websites": [
@@ -3531,7 +2581,7 @@
       "url": "https://dexscreener.com/solana/4jvqe1gafkddpbfmyb6dqx7waggxvtsbjms5noh49gtt",
       "pair": "4JvqE1GAFKDDpbfmYB6DQX7WAGgXvtsbjms5Noh49GTt",
       "rc_score": 32,
-      "holders": 271,
+      "holders": 270,
       "mint_auth": false,
       "freeze_auth": false,
       "rugged": false,
@@ -3539,7 +2589,7 @@
       "launchpad": "pump_fun",
       "token_program": "Token-2022",
       "risks": "danger:Low Liquidity",
-      "top10_pct": 9.71,
+      "top10_pct": 9.84,
       "dev_pct": 0.0,
       "insiders_in_top10": 0,
       "lp_locked_pct": 100,
@@ -3595,6 +2645,16 @@
           "insider": false
         },
         {
+          "address": "5R9aPSXce6x89UFuFy41Y7yV5cpvGQPSEj5cSpaQxUDi",
+          "amount": 8071652173029,
+          "decimals": 6,
+          "pct": 0.8389698157013536,
+          "uiAmount": 8071652.173029,
+          "uiAmountString": "8071652.173029",
+          "owner": "DktRFSJVoJtfjw83Nk9BE2UMh72jskiwubFrXadNubZV",
+          "insider": false
+        },
+        {
           "address": "CZnXMrgVcCuLoqkpgYSeTF3MS4DQdbegELhiU2ZjvddW",
           "amount": 7572087262569,
           "decimals": 6,
@@ -3602,16 +2662,6 @@
           "uiAmount": 7572087.262569,
           "uiAmountString": "7572087.262569",
           "owner": "J8B7bqz8RCYMBJnuPM5iczC71L4J1H5g1wC6WzEhdKcn",
-          "insider": false
-        },
-        {
-          "address": "5R9aPSXce6x89UFuFy41Y7yV5cpvGQPSEj5cSpaQxUDi",
-          "amount": 6849420637478,
-          "decimals": 6,
-          "pct": 0.7119307233142986,
-          "uiAmount": 6849420.637478,
-          "uiAmountString": "6849420.637478",
-          "owner": "DktRFSJVoJtfjw83Nk9BE2UMh72jskiwubFrXadNubZV",
           "insider": false
         },
         {
@@ -3736,15 +2786,15 @@
         }
       ],
       "sell_route": true,
-      "sell_impact_pct_for_$10": 1.214,
+      "sell_impact_pct_for_$10": 1.973,
       "score": 20,
       "verdict": "avoid",
-      "red_flags": "insider networks hold 55.23% | RugCheck danger: Low Liquidity | insider/bundle wallets detected (RugCheck insider graph count 101, 0 in top10) | only 271 holders | 5m vol $22 < $25,000 | +115935% in 1h: chasing a vertical move",
-      "positives": "top10 9.71% | sell route exists | fresh (2.52h) | liq $2,221,178",
+      "red_flags": "insider networks hold 55.23% | RugCheck danger: Low Liquidity | insider/bundle wallets detected (RugCheck insider graph count 101, 0 in top10) | only 270 holders | 5m vol $0 < $25,000 | +118490% in 1h: chasing a vertical move",
+      "positives": "top10 9.84% | sell route exists | fresh (2.67h) | liq $2,215,201",
       "sources": "ds_profile",
       "tier": "2",
       "move_reason": "",
-      "vol1m_runrate": 4,
+      "vol1m_runrate": 0,
       "creator": "T6uw9HNV9Jk1SbVXEYpUaW3h7Xt8swGFTxkkmq2LzJV",
       "prior_launches": 0,
       "prior_dead": 0,
@@ -3769,25 +2819,37 @@
       "whales_accumulating": null,
       "whales": "",
       "holder_changes_since_last_scan": "",
-      "avg_position_usd": 9803.42,
+      "avg_position_usd": 9827.61,
       "size_usd": 0,
       "size_reason": "verdict avoid: rule set not met",
-      "_t2_ts": 1795782179.5325904,
+      "_t2_ts": 1795782750.5337021,
       "_t2_profile": {
-        "mint_ms": 611
+        "mint_ms": 112
       },
       "theme_clone": false,
       "theme_leader": true,
       "theme_key": null,
       "theme_reason": null,
       "theme_leader_mint": "At5hmwDn4YgPDoic1UN7zMdTtCoiXJsMhnKaoazEpump",
-      "theme_leader_liq": 2221178,
+      "theme_leader_liq": 2215201,
       "chart_signals": {
         "pool": "4JvqE1GAFKDDpbfmYB6DQX7WAGgXvtsbjms5Noh49GTt",
-        "score": 46,
-        "verdict": "neutral",
-        "timing": "buy_now",
+        "score": 35,
+        "verdict": "unfavorable",
+        "timing": "avoid_entry",
         "signals": [
+          {
+            "id": "near_resistance",
+            "text": "just under resistance (prior high)",
+            "pts": -8.0,
+            "side": "bear"
+          },
+          {
+            "id": "volume_fade_at_high",
+            "text": "volume fading near the high",
+            "pts": -7.0,
+            "side": "bear"
+          },
           {
             "id": "below_vwap",
             "text": "price below VWAP (cooled off, not chasing)",
@@ -3801,22 +2863,16 @@
             "side": "bull"
           },
           {
-            "id": "ema_cross_up",
-            "text": "EMA9 just crossed above EMA20",
-            "pts": -4.0,
-            "side": "bull"
-          },
-          {
             "id": "pullback_to_support",
             "text": "pulled back to EMA20/support and held",
             "pts": -2.0,
             "side": "bull"
           },
           {
-            "id": "breakout_vol",
-            "text": "breakout above the 20-bar high on 2.9x volume",
+            "id": "breakout_low_vol",
+            "text": "new 20-bar high on weak volume (0.6x)",
             "pts": 0.0,
-            "side": "bull"
+            "side": "bear"
           },
           {
             "id": "bull_marubozu",
@@ -3825,45 +2881,38 @@
             "side": "bull"
           }
         ],
-        "exit_hints": [],
-        "summary": "price below VWAP (cooled off, not chasing) but EMA9 above EMA20 and price above both (uptrend), EMA9 just crossed above EMA20, pulled back to EMA20/support and held",
+        "exit_hints": [
+          "volume fading at the high"
+        ],
+        "summary": "price below VWAP (cooled off, not chasing) but just under resistance (prior high), volume fading near the high, EMA9 above EMA20 and price above both (uptrend)",
         "tf": "1m",
-        "bars": 149,
+        "bars": 155,
         "source": "api.geckoterminal.com",
         "error": null,
         "mint": "At5hmwDn4YgPDoic1UN7zMdTtCoiXJsMhnKaoazEpump",
         "timing_why": [
-          "cooled off below VWAP (entries here beat chasing in the backtest)"
+          "right under resistance",
+          "volume fading near the high"
         ],
         "meta": {
-          "bars": 149,
-          "vx": 2.87,
-          "rsi": 55.2,
-          "run15_pct": 5.9,
-          "dd30_pct": 4.7,
-          "ema9": 1.8947485302518613e-06,
-          "ema20": 1.8934001571901921e-06,
-          "vwap": 3.545500623996587e-05,
-          "close": 1.9292587168044573e-06
+          "bars": 155,
+          "vx": 0.58,
+          "rsi": 60.5,
+          "run15_pct": 4.3,
+          "dd30_pct": 0.0,
+          "ema9": 1.923672560399235e-06,
+          "ema20": 1.9112368226932354e-06,
+          "vwap": 3.545464992530665e-05,
+          "close": 1.946561126496565e-06
         },
-        "chg_1m_pct": 1.073,
+        "chg_1m_pct": 0.897,
         "below_vwap": true,
-        "vwap_5m": 3.011427454224899e-05,
+        "vwap_5m": 3.011397500890278e-05,
         "below_vwap_5m": true,
         "mom_1m_up": true,
         "prev_chg_1m_pct": 0.0,
         "wicks": {
           "last": [
-            {
-              "t": 1795780800,
-              "upper_ratio": 0.0,
-              "lower_ratio": 0.0,
-              "v": 5.879787430877488,
-              "near_recent_high": false,
-              "near_support": true,
-              "upper_rejection_near_high": false,
-              "lower_defense": false
-            },
             {
               "t": 1795780860,
               "upper_ratio": 0.0,
@@ -3953,6 +3002,16 @@
               "near_support": false,
               "upper_rejection_near_high": false,
               "lower_defense": false
+            },
+            {
+              "t": 1795782360,
+              "upper_ratio": 0.0,
+              "lower_ratio": 0.0,
+              "v": 2.379148394681781,
+              "near_recent_high": false,
+              "near_support": false,
+              "upper_rejection_near_high": false,
+              "lower_defense": false
             }
           ],
           "upper_rejection_near_high_last5": 0,
@@ -3967,7 +3026,7 @@
           "recent_high": 2.280546425384896e-06,
           "recent_low": 1.7685606841349317e-06
         },
-        "ms": 53
+        "ms": 226
       },
       "x_social": {
         "quality_posts": 0,
@@ -4060,217 +3119,36 @@
         "penalty": -10,
         "hard_no": false,
         "hard_no_reason": null,
-        "updated": "2026-11-27T12:23:11+00:00"
+        "updated": "2026-11-27T12:32:31+00:00"
       },
-      "confidence": 41,
+      "confidence": 38,
       "confidence_notes": [
         "narrative caution: -10 confidence (website domain is brand-new (0 days old))",
         "safety/avoid cap 45"
       ],
-      "confidence_raw": 41.25,
+      "confidence_raw": 38.5,
       "moving": false
     },
     {
-      "mint": "BdbUWBbq6vgEFPbTEE7nGUzdu5HT9Pe7nKt6F9moCpur",
-      "symbol": "neet",
-      "name": "NotInEmploymentEducationTraining",
+      "mint": "8NV6aggBdyi5tfkNHk7jGRVr4oAdTXqibynTPM2fbE8S",
+      "symbol": "REPUBLIC",
+      "name": "Republic Pad",
       "dex": "meteora",
-      "pair": "DQNMYJa8aS5N3uzaWDgXuUqejm4KStYr2mdGR2fyJM94",
-      "url": "https://dexscreener.com/solana/dqnmyja8as5n3uzawdgxuuqejm4kstyr2mdgr2fyjm94",
-      "age_h": 0.05,
-      "liq_usd": 33334,
-      "vol5m": 138174,
-      "vol1h": 138174,
-      "vol6h": 138174,
-      "vol24h": 138174,
-      "vol1m_runrate": 27635,
-      "buys5m": 567,
-      "sells5m": 222,
-      "buy_ratio5m": 0.72,
-      "chg5m": 63.89,
-      "chg1h": 63.89,
-      "chg6h": 63.89,
-      "mint_auth_open": false,
-      "freeze_auth_set": false,
-      "lp_locked_pct": 0,
-      "rc_score_summary": 54,
-      "websites": [],
-      "social_links": [],
-      "description": null,
-      "tier1_flags": [
-        "LP 0% locked"
-      ],
-      "moving": false,
-      "move_reason": "LP 0% locked",
-      "sources": "gt_new_pools",
-      "tier": "1",
-      "verdict": "avoid",
-      "score": 0,
-      "size_usd": 0,
-      "size_reason": "LP 0% locked",
-      "red_flags": "LP 0% locked",
-      "theme_clone": false,
-      "theme_leader": true,
-      "theme_key": null,
-      "theme_reason": null,
-      "theme_leader_mint": "BdbUWBbq6vgEFPbTEE7nGUzdu5HT9Pe7nKt6F9moCpur",
-      "theme_leader_liq": 33334,
-      "chart_signals": {
-        "pool": "DQNMYJa8aS5N3uzaWDgXuUqejm4KStYr2mdGR2fyJM94",
-        "score": 50,
-        "verdict": "too_young",
-        "timing": "wait",
-        "signals": [],
-        "exit_hints": [],
-        "summary": "only 3 one-minute bars, chart not readable yet",
-        "tf": "1m",
-        "bars": 3,
-        "source": "api.geckoterminal.com",
-        "error": null,
-        "mint": "BdbUWBbq6vgEFPbTEE7nGUzdu5HT9Pe7nKt6F9moCpur",
-        "chg_1m_pct": 17.043,
-        "below_vwap": null,
-        "vwap_5m": 1.8339897438860535e-05,
-        "below_vwap_5m": false,
-        "mom_1m_up": true,
-        "prev_chg_1m_pct": 26.62,
-        "wicks": {
-          "last": [
-            {
-              "t": 1795782000,
-              "upper_ratio": 0.58,
-              "lower_ratio": 0.01,
-              "v": 22367.302414481608,
-              "near_recent_high": false,
-              "near_support": true,
-              "upper_rejection_near_high": false,
-              "lower_defense": false
-            },
-            {
-              "t": 1795782060,
-              "upper_ratio": 0.1,
-              "lower_ratio": 0.0,
-              "v": 59516.813223794226,
-              "near_recent_high": false,
-              "near_support": true,
-              "upper_rejection_near_high": false,
-              "lower_defense": false
-            },
-            {
-              "t": 1795782120,
-              "upper_ratio": 0.22,
-              "lower_ratio": 0.0,
-              "v": 51478.41160797165,
-              "near_recent_high": true,
-              "near_support": false,
-              "upper_rejection_near_high": false,
-              "lower_defense": false
-            }
-          ],
-          "upper_rejection_near_high_last5": 0,
-          "lower_defense_last5": 0,
-          "defending_low": null,
-          "wick_noise": "low",
-          "wick_noise_low_volume": false,
-          "size_halve": false,
-          "block_upper_rejection": false,
-          "favor_lower_defense": false,
-          "read": "no strong rejection wicks in the last 5 bars; wick noise is low.",
-          "recent_high": 2.1325492538207265e-05,
-          "recent_low": 1.302084999842841e-05
-        },
-        "ms": 593
-      },
-      "x_social": {
-        "quality_posts": 0,
-        "authors": 0,
-        "impressions": 0,
-        "buzz_ok": false,
-        "trend": null,
-        "copycat": {
-          "copycat": false,
-          "reason": null,
-          "x_cas": [],
-          "official": null
-        }
-      },
-      "buzz": {
-        "n_kinds": 0,
-        "kinds": [],
-        "boost": 0,
-        "window_min": 30,
-        "sources": []
-      },
-      "narrative": {
-        "claimed": {
-          "name": "NotInEmploymentEducationTraining",
-          "symbol": "neet",
-          "description": null,
-          "telegram_call_text": [],
-          "news_hooks": [],
-          "brands": [],
-          "hype_phrases": [],
-          "fomo_url": "https://dexscreener.com/solana/dqnmyja8as5n3uzawdgxuuqejm4kstyr2mdgr2fyjm94",
-          "pump_url": null,
-          "dexscreener_url": "https://dexscreener.com/solana/dqnmyja8as5n3uzawdgxuuqejm4kstyr2mdgr2fyjm94",
-          "websites": [],
-          "socials": []
-        },
-        "reality": {
-          "website_resolves": [],
-          "domain_age": [],
-          "x_handle": null,
-          "x_handle_resolves": null,
-          "x_posts": 0,
-          "x_posts_checked": "x_social.json",
-          "telegram_mentions": 0,
-          "reddit_mentions": 0,
-          "buzz_kinds": [],
-          "dexscreener_boosts": 0,
-          "paid_promotion": false,
-          "notes": [],
-          "x_authors": 0,
-          "x_impressions": 0
-        },
-        "flags": [
-          "no website listed on DexScreener",
-          "no X handle listed"
-        ],
-        "severe": [],
-        "narrative_match": 51,
-        "severity": "caution",
-        "penalty": -10,
-        "hard_no": false,
-        "hard_no_reason": null,
-        "updated": "2026-11-27T12:23:29+00:00"
-      },
-      "confidence": 18,
-      "confidence_notes": [
-        "narrative caution: -10 confidence (no website listed on DexScreener; no X handle listed)",
-        "safety/avoid cap 45"
-      ],
-      "confidence_raw": 17.56
-    },
-    {
-      "mint": "6TeiJ9u39oZA53d9xSeppvVUq4MaqV2mfwhMmVHZLNR4",
-      "symbol": "\u30da\u30f3\u30ae\u30f3",
-      "name": "Suica Penguin",
-      "dex": "meteora",
-      "pair": "7zofhyDnjxa4irepjcp27ApUyiX5BipE834ws4Cu2vvK",
-      "url": "https://dexscreener.com/solana/7zofhydnjxa4irepjcp27apuyix5bipe834ws4cu2vvk",
-      "age_h": 0.05,
-      "liq_usd": 24484,
-      "vol5m": 85631,
-      "vol1h": 85631,
-      "vol6h": 85631,
-      "vol24h": 85631,
-      "vol1m_runrate": 17126,
-      "buys5m": 796,
-      "sells5m": 400,
-      "buy_ratio5m": 0.67,
-      "chg5m": 149,
-      "chg1h": 149,
-      "chg6h": 149,
+      "pair": "13GdVy269VZj6sSfDHiZrxFRyJ4RkHdm9EfPzw1K676n",
+      "url": "https://dexscreener.com/solana/13gdvy269vzj6ssfdhizrxfryj4rkhdm9efpzw1k676n",
+      "age_h": 0.04,
+      "liq_usd": 19989,
+      "vol5m": 105269,
+      "vol1h": 105269,
+      "vol6h": 105269,
+      "vol24h": 105269,
+      "vol1m_runrate": 21054,
+      "buys5m": 781,
+      "sells5m": 867,
+      "buy_ratio5m": 0.47,
+      "chg5m": 93.91,
+      "chg1h": 93.91,
+      "chg6h": 93.91,
       "mint_auth_open": false,
       "freeze_auth_set": false,
       "lp_locked_pct": 0,
@@ -4294,10 +3172,10 @@
       "theme_leader": true,
       "theme_key": null,
       "theme_reason": null,
-      "theme_leader_mint": "6TeiJ9u39oZA53d9xSeppvVUq4MaqV2mfwhMmVHZLNR4",
-      "theme_leader_liq": 24484,
+      "theme_leader_mint": "8NV6aggBdyi5tfkNHk7jGRVr4oAdTXqibynTPM2fbE8S",
+      "theme_leader_liq": 19989,
       "chart_signals": {
-        "pool": "7zofhyDnjxa4irepjcp27ApUyiX5BipE834ws4Cu2vvK",
+        "pool": "13GdVy269VZj6sSfDHiZrxFRyJ4RkHdm9EfPzw1K676n",
         "score": 50,
         "verdict": "too_young",
         "timing": "wait",
@@ -4308,40 +3186,40 @@
         "bars": 3,
         "source": "api.geckoterminal.com",
         "error": null,
-        "mint": "6TeiJ9u39oZA53d9xSeppvVUq4MaqV2mfwhMmVHZLNR4",
-        "chg_1m_pct": 23.851,
+        "mint": "8NV6aggBdyi5tfkNHk7jGRVr4oAdTXqibynTPM2fbE8S",
+        "chg_1m_pct": 11.095,
         "below_vwap": null,
-        "vwap_5m": 2.177089684544122e-05,
+        "vwap_5m": 1.1905172014544388e-05,
         "below_vwap_5m": false,
         "mom_1m_up": true,
-        "prev_chg_1m_pct": 34.049,
+        "prev_chg_1m_pct": 61.584,
         "wicks": {
           "last": [
             {
-              "t": 1795782000,
-              "upper_ratio": 0.08,
+              "t": 1795782600,
+              "upper_ratio": 0.31,
               "lower_ratio": 0.0,
-              "v": 7528.722193417858,
+              "v": 1253.1528806361916,
               "near_recent_high": false,
               "near_support": true,
               "upper_rejection_near_high": false,
               "lower_defense": false
             },
             {
-              "t": 1795782060,
-              "upper_ratio": 0.15,
-              "lower_ratio": 0.01,
-              "v": 48210.652716376906,
+              "t": 1795782660,
+              "upper_ratio": 0.2,
+              "lower_ratio": 0.04,
+              "v": 46916.991486891755,
               "near_recent_high": false,
-              "near_support": false,
+              "near_support": true,
               "upper_rejection_near_high": false,
               "lower_defense": false
             },
             {
-              "t": 1795782120,
-              "upper_ratio": 0.05,
-              "lower_ratio": 0.0,
-              "v": 47981.397221358675,
+              "t": 1795782720,
+              "upper_ratio": 1.07,
+              "lower_ratio": 0.44,
+              "v": 18403.405308239293,
               "near_recent_high": true,
               "near_support": false,
               "upper_rejection_near_high": false,
@@ -4357,10 +3235,10 @@
           "block_upper_rejection": false,
           "favor_lower_defense": false,
           "read": "no strong rejection wicks in the last 5 bars; wick noise is low.",
-          "recent_high": 2.7841196447719243e-05,
-          "recent_low": 9.878516648075553e-06
+          "recent_high": 1.4999226259550466e-05,
+          "recent_low": 7.170050634142302e-06
         },
-        "ms": 507
+        "ms": 195
       },
       "x_social": {
         "quality_posts": 0,
@@ -4384,16 +3262,16 @@
       },
       "narrative": {
         "claimed": {
-          "name": "Suica Penguin",
-          "symbol": "\u30da\u30f3\u30ae\u30f3",
+          "name": "Republic Pad",
+          "symbol": "REPUBLIC",
           "description": null,
           "telegram_call_text": [],
           "news_hooks": [],
           "brands": [],
           "hype_phrases": [],
-          "fomo_url": "https://dexscreener.com/solana/7zofhydnjxa4irepjcp27apuyix5bipe834ws4cu2vvk",
+          "fomo_url": "https://dexscreener.com/solana/13gdvy269vzj6ssfdhizrxfryj4rkhdm9efpzw1k676n",
           "pump_url": null,
-          "dexscreener_url": "https://dexscreener.com/solana/7zofhydnjxa4irepjcp27apuyix5bipe834ws4cu2vvk",
+          "dexscreener_url": "https://dexscreener.com/solana/13gdvy269vzj6ssfdhizrxfryj4rkhdm9efpzw1k676n",
           "websites": [],
           "socials": []
         },
@@ -4423,312 +3301,14 @@
         "penalty": -10,
         "hard_no": false,
         "hard_no_reason": null,
-        "updated": "2026-11-27T12:23:29+00:00"
+        "updated": "2026-11-27T12:33:28+00:00"
       },
-      "confidence": 10,
+      "confidence": 4,
       "confidence_notes": [
         "narrative caution: -10 confidence (no website listed on DexScreener; no X handle listed)",
         "safety/avoid cap 45"
       ],
-      "confidence_raw": 9.690000000000001
-    },
-    {
-      "mint": "4QiFXBRGp6LZJpxuSQxryJY7PZRigEyskuy23WrZnFdN",
-      "symbol": "HCAT",
-      "name": "hidden cat",
-      "dex": "meteora",
-      "pair": "6Dd7RTrnXmM5EtZb2xo1uHsYt4oG9rRTQatVz1YCHSWJ",
-      "url": "https://dexscreener.com/solana/6dd7rtrnxmm5etzb2xo1uhsyt4og9rrtqatvz1ychswj",
-      "age_h": 0.03,
-      "liq_usd": 17125,
-      "vol5m": 81650,
-      "vol1h": 81650,
-      "vol6h": 81650,
-      "vol24h": 81650,
-      "vol1m_runrate": 16330,
-      "buys5m": 363,
-      "sells5m": 309,
-      "buy_ratio5m": 0.54,
-      "chg5m": 31.57,
-      "chg1h": 31.57,
-      "chg6h": 31.57,
-      "mint_auth_open": false,
-      "freeze_auth_set": false,
-      "lp_locked_pct": 0,
-      "rc_score_summary": 52,
-      "websites": [],
-      "social_links": [],
-      "description": null,
-      "tier1_flags": [
-        "LP 0% locked"
-      ],
-      "moving": false,
-      "move_reason": "LP 0% locked",
-      "sources": "gt_new_pools",
-      "tier": "1",
-      "verdict": "avoid",
-      "score": 0,
-      "size_usd": 0,
-      "size_reason": "LP 0% locked",
-      "red_flags": "LP 0% locked",
-      "theme_clone": true,
-      "theme_leader": false,
-      "theme_key": "HCAT",
-      "theme_reason": "clone of HCAT (liq $36,267 vs $17,125)",
-      "theme_leader_mint": "C45bynwFi3yobKafxBLHpDQkmDhaHV17LFQSEXRupZJu",
-      "theme_leader_liq": 36267,
-      "theme_leader_symbol": "HCAT",
-      "chart_signals": {
-        "pool": "6Dd7RTrnXmM5EtZb2xo1uHsYt4oG9rRTQatVz1YCHSWJ",
-        "score": 50,
-        "verdict": "too_young",
-        "timing": "wait",
-        "signals": [],
-        "exit_hints": [],
-        "summary": "only 2 one-minute bars, chart not readable yet",
-        "tf": "1m",
-        "bars": 2,
-        "source": "api.geckoterminal.com",
-        "error": null,
-        "mint": "4QiFXBRGp6LZJpxuSQxryJY7PZRigEyskuy23WrZnFdN",
-        "chg_1m_pct": 7.68,
-        "below_vwap": null,
-        "vwap_5m": 9.181745976689909e-06,
-        "below_vwap_5m": false,
-        "mom_1m_up": true,
-        "prev_chg_1m_pct": 16.084,
-        "wicks": {
-          "last": [],
-          "upper_rejection_near_high_last5": 0,
-          "lower_defense_last5": 0,
-          "defending_low": null,
-          "wick_noise": "unknown",
-          "wick_noise_low_volume": false,
-          "size_halve": false,
-          "block_upper_rejection": false,
-          "favor_lower_defense": false,
-          "read": "not enough candles for a wick read"
-        },
-        "ms": 161
-      },
-      "x_social": {
-        "quality_posts": 0,
-        "authors": 0,
-        "impressions": 0,
-        "buzz_ok": false,
-        "trend": null,
-        "copycat": {
-          "copycat": false,
-          "reason": null,
-          "x_cas": [],
-          "official": null
-        }
-      },
-      "buzz": {
-        "n_kinds": 0,
-        "kinds": [],
-        "boost": 0,
-        "window_min": 30,
-        "sources": []
-      },
-      "narrative": {
-        "claimed": {
-          "name": "hidden cat",
-          "symbol": "HCAT",
-          "description": null,
-          "telegram_call_text": [],
-          "news_hooks": [],
-          "brands": [],
-          "hype_phrases": [],
-          "fomo_url": "https://dexscreener.com/solana/6dd7rtrnxmm5etzb2xo1uhsyt4og9rrtqatvz1ychswj",
-          "pump_url": null,
-          "dexscreener_url": "https://dexscreener.com/solana/6dd7rtrnxmm5etzb2xo1uhsyt4og9rrtqatvz1ychswj",
-          "websites": [],
-          "socials": []
-        },
-        "reality": {
-          "website_resolves": [],
-          "domain_age": [],
-          "x_handle": null,
-          "x_handle_resolves": null,
-          "x_posts": 0,
-          "x_posts_checked": "x_social.json",
-          "telegram_mentions": 0,
-          "reddit_mentions": 0,
-          "buzz_kinds": [],
-          "dexscreener_boosts": 0,
-          "paid_promotion": false,
-          "notes": [],
-          "x_authors": 0,
-          "x_impressions": 0
-        },
-        "flags": [
-          "no website listed on DexScreener",
-          "no X handle listed"
-        ],
-        "severe": [],
-        "narrative_match": 51,
-        "severity": "caution",
-        "penalty": -10,
-        "hard_no": false,
-        "hard_no_reason": null,
-        "updated": "2026-11-27T12:23:29+00:00"
-      },
-      "confidence": 10,
-      "confidence_notes": [
-        "narrative caution: -10 confidence (no website listed on DexScreener; no X handle listed)",
-        "safety/avoid cap 45"
-      ],
-      "confidence_raw": 9.690000000000001
-    },
-    {
-      "mint": "C45bynwFi3yobKafxBLHpDQkmDhaHV17LFQSEXRupZJu",
-      "symbol": "HCAT",
-      "name": "hidden cat",
-      "dex": "meteora",
-      "pair": "GzZ4q6xLRTF5meD8NqRgiDNNHfDfFLBtZbZ2DcuAVKwa",
-      "url": "https://dexscreener.com/solana/gzz4q6xlrtf5med8nqrgidnnhfdfflbtzbz2dcuavkwa",
-      "age_h": 0.03,
-      "liq_usd": 36267,
-      "vol5m": 18347,
-      "vol1h": 18347,
-      "vol6h": 18347,
-      "vol24h": 18347,
-      "vol1m_runrate": 3669,
-      "buys5m": 147,
-      "sells5m": 52,
-      "buy_ratio5m": 0.74,
-      "chg5m": 12.09,
-      "chg1h": 12.09,
-      "chg6h": 12.09,
-      "mint_auth_open": false,
-      "freeze_auth_set": false,
-      "lp_locked_pct": 0,
-      "rc_score_summary": 67,
-      "websites": [],
-      "social_links": [],
-      "description": null,
-      "tier1_flags": [
-        "LP 0% locked"
-      ],
-      "moving": false,
-      "move_reason": "LP 0% locked",
-      "sources": "gt_new_pools",
-      "tier": "1",
-      "verdict": "avoid",
-      "score": 0,
-      "size_usd": 0,
-      "size_reason": "LP 0% locked",
-      "red_flags": "LP 0% locked",
-      "theme_clone": false,
-      "theme_leader": true,
-      "theme_key": null,
-      "theme_reason": null,
-      "theme_leader_mint": "C45bynwFi3yobKafxBLHpDQkmDhaHV17LFQSEXRupZJu",
-      "theme_leader_liq": 36267,
-      "chart_signals": {
-        "pool": "GzZ4q6xLRTF5meD8NqRgiDNNHfDfFLBtZbZ2DcuAVKwa",
-        "score": 50,
-        "verdict": "too_young",
-        "timing": "wait",
-        "signals": [],
-        "exit_hints": [],
-        "summary": "only 2 one-minute bars, chart not readable yet",
-        "tf": "1m",
-        "bars": 2,
-        "source": "api.geckoterminal.com",
-        "error": null,
-        "mint": "C45bynwFi3yobKafxBLHpDQkmDhaHV17LFQSEXRupZJu",
-        "ohlcv_note": "ohlcv without currency=usd",
-        "chg_1m_pct": 18.344,
-        "below_vwap": null,
-        "vwap_5m": 1.9347324634934995e-05,
-        "below_vwap_5m": false,
-        "mom_1m_up": true,
-        "prev_chg_1m_pct": 0.007,
-        "wicks": {
-          "last": [],
-          "upper_rejection_near_high_last5": 0,
-          "lower_defense_last5": 0,
-          "defending_low": null,
-          "wick_noise": "unknown",
-          "wick_noise_low_volume": false,
-          "size_halve": false,
-          "block_upper_rejection": false,
-          "favor_lower_defense": false,
-          "read": "not enough candles for a wick read"
-        },
-        "ms": 543
-      },
-      "x_social": {
-        "quality_posts": 0,
-        "authors": 0,
-        "impressions": 0,
-        "buzz_ok": false,
-        "trend": null,
-        "copycat": {
-          "copycat": false,
-          "reason": null,
-          "x_cas": [],
-          "official": null
-        }
-      },
-      "buzz": {
-        "n_kinds": 0,
-        "kinds": [],
-        "boost": 0,
-        "window_min": 30,
-        "sources": []
-      },
-      "narrative": {
-        "claimed": {
-          "name": "hidden cat",
-          "symbol": "HCAT",
-          "description": null,
-          "telegram_call_text": [],
-          "news_hooks": [],
-          "brands": [],
-          "hype_phrases": [],
-          "fomo_url": "https://dexscreener.com/solana/gzz4q6xlrtf5med8nqrgidnnhfdfflbtzbz2dcuavkwa",
-          "pump_url": null,
-          "dexscreener_url": "https://dexscreener.com/solana/gzz4q6xlrtf5med8nqrgidnnhfdfflbtzbz2dcuavkwa",
-          "websites": [],
-          "socials": []
-        },
-        "reality": {
-          "website_resolves": [],
-          "domain_age": [],
-          "x_handle": null,
-          "x_handle_resolves": null,
-          "x_posts": 0,
-          "x_posts_checked": "x_social.json",
-          "telegram_mentions": 0,
-          "reddit_mentions": 0,
-          "buzz_kinds": [],
-          "dexscreener_boosts": 0,
-          "paid_promotion": false,
-          "notes": [],
-          "x_authors": 0,
-          "x_impressions": 0
-        },
-        "flags": [
-          "no website listed on DexScreener",
-          "no X handle listed"
-        ],
-        "severe": [],
-        "narrative_match": 51,
-        "severity": "caution",
-        "penalty": -10,
-        "hard_no": false,
-        "hard_no_reason": null,
-        "updated": "2026-11-27T12:23:30+00:00"
-      },
-      "confidence": 18,
-      "confidence_notes": [
-        "narrative caution: -10 confidence (no website listed on DexScreener; no X handle listed)",
-        "safety/avoid cap 45"
-      ],
-      "confidence_raw": 17.56
+      "confidence_raw": 3.5
     }
   ]
 }
